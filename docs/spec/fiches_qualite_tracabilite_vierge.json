@@ -1,0 +1,3650 @@
+{
+  "file": "SOPROCACAM_FICHES_QUALITE_TRACABILITE_VIERGE.xlsx",
+  "sheets": {
+    "ACCUEIL": {
+      "title": "ACCUEIL",
+      "dimensions": "B2:I21",
+      "max_row": 21,
+      "max_col": 9,
+      "merged_cells": [
+        "F11:G11",
+        "D10:E10",
+        "F10:G10",
+        "H10:I10",
+        "B16:I16",
+        "F6:G6",
+        "H9:I9",
+        "B12:C12",
+        "B18:I18",
+        "D6:E6",
+        "F12:G12",
+        "B21:I21",
+        "H6:I6",
+        "B11:C11",
+        "D11:E11",
+        "B2:I2",
+        "F5:G5",
+        "B14:C14",
+        "B8:I8",
+        "B17:I17",
+        "B13:C13",
+        "H11:I11",
+        "B10:C10",
+        "B19:I19",
+        "B9:C9",
+        "D9:E9",
+        "F9:G9",
+        "D12:E12",
+        "B6:C6",
+        "H12:I12",
+        "B5:C5",
+        "B20:I20",
+        "D5:E5",
+        "H5:I5",
+        "B4:I4"
+      ],
+      "freeze_panes": null,
+      "data_validations": [],
+      "conditional_formatting": [],
+      "formulas": {
+        "=COUNTA(PRODUCTEURS!B#:B#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "B6",
+              "formula": "=COUNTA(PRODUCTEURS!B6:B305)",
+              "cached": 0
+            }
+          ]
+        },
+        "=SUM(LIVRAISONS!J#:J#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "D6",
+              "formula": "=SUM(LIVRAISONS!J6:J1005)",
+              "cached": 0
+            }
+          ]
+        },
+        "='TABLEAU DE BORD'!B#": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "F6",
+              "formula": "='TABLEAU DE BORD'!B10",
+              "cached": 0
+            }
+          ]
+        },
+        "=MARGES!M#": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "H6",
+              "formula": "=MARGES!M6",
+              "cached": 0
+            }
+          ]
+        },
+        "=HYPERLINK(\"#'PARAMETRES'!A#\",\"► PARAMETRES\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "B9",
+              "formula": "=HYPERLINK(\"#'PARAMETRES'!A1\",\"► PARAMETRES\")",
+              "cached": "► PARAMETRES"
+            }
+          ]
+        },
+        "=HYPERLINK(\"#'PRODUCTEURS'!A#\",\"► PRODUCTEURS\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "D9",
+              "formula": "=HYPERLINK(\"#'PRODUCTEURS'!A1\",\"► PRODUCTEURS\")",
+              "cached": "► PRODUCTEURS"
+            }
+          ]
+        },
+        "=HYPERLINK(\"#'PARCELLES'!A#\",\"► PARCELLES\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "F9",
+              "formula": "=HYPERLINK(\"#'PARCELLES'!A1\",\"► PARCELLES\")",
+              "cached": "► PARCELLES"
+            }
+          ]
+        },
+        "=HYPERLINK(\"#'JOURNAL'!A#\",\"► JOURNAL\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "H9",
+              "formula": "=HYPERLINK(\"#'JOURNAL'!A1\",\"► JOURNAL\")",
+              "cached": "► JOURNAL"
+            }
+          ]
+        },
+        "=HYPERLINK(\"#'LIVRAISONS'!A#\",\"► LIVRAISONS\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "B11",
+              "formula": "=HYPERLINK(\"#'LIVRAISONS'!A1\",\"► LIVRAISONS\")",
+              "cached": "► LIVRAISONS"
+            }
+          ]
+        },
+        "=HYPERLINK(\"#'COUTS'!A#\",\"► COUTS\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "D11",
+              "formula": "=HYPERLINK(\"#'COUTS'!A1\",\"► COUTS\")",
+              "cached": "► COUTS"
+            }
+          ]
+        },
+        "=HYPERLINK(\"#'MARGES'!A#\",\"► MARGES\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "F11",
+              "formula": "=HYPERLINK(\"#'MARGES'!A1\",\"► MARGES\")",
+              "cached": "► MARGES"
+            }
+          ]
+        },
+        "=HYPERLINK(\"#'TABLEAU DE BORD'!A#\",\"► TABLEAU DE BORD\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "H11",
+              "formula": "=HYPERLINK(\"#'TABLEAU DE BORD'!A1\",\"► TABLEAU DE BORD\")",
+              "cached": "► TABLEAU DE BORD"
+            }
+          ]
+        },
+        "=HYPERLINK(\"#'GUIDE'!A#\",\"► GUIDE\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "B13",
+              "formula": "=HYPERLINK(\"#'GUIDE'!A1\",\"► GUIDE\")",
+              "cached": "► GUIDE"
+            }
+          ]
+        }
+      },
+      "sample_rows": [
+        {
+          "row": 2,
+          "cells": [
+            {
+              "col": "B",
+              "value": "ACCUEIL — FICHES QUALITÉ & TRAÇABILITÉ\nSOPROCACAM COOP-CA · Boulevard de la Liberté, Akwa – Douala · BP 1030 · Tél. :..."
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "cells": [
+            {
+              "col": "B",
+              "value": "── L'ESSENTIEL"
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "cells": [
+            {
+              "col": "B",
+              "value": "PRODUCTEURS"
+            },
+            {
+              "col": "D",
+              "value": "KG NETS LIVRÉS"
+            },
+            {
+              "col": "F",
+              "value": "TAUX DE REFUS DES LOTS"
+            },
+            {
+              "col": "H",
+              "value": "MARGE GLOBALE (FCFA)"
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "cells": [
+            {
+              "col": "B",
+              "formula": "=COUNTA(PRODUCTEURS!B6:B305)",
+              "cached": 0
+            },
+            {
+              "col": "D",
+              "formula": "=SUM(LIVRAISONS!J6:J1005)",
+              "cached": 0
+            },
+            {
+              "col": "F",
+              "formula": "='TABLEAU DE BORD'!B10",
+              "cached": 0
+            },
+            {
+              "col": "H",
+              "formula": "=MARGES!M6",
+              "cached": 0
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "cells": [
+            {
+              "col": "B",
+              "value": "── OÙ ALLER"
+            }
+          ]
+        }
+      ],
+      "non_empty_cells_in_row1_3": []
+    },
+    "PARAMETRES": {
+      "title": "PARAMETRES",
+      "dimensions": "B2:N36",
+      "max_row": 36,
+      "max_col": 14,
+      "merged_cells": [
+        "B24:C24",
+        "B30:C30",
+        "E36:M36",
+        "B17:C17",
+        "B2:N2",
+        "B4:C4"
+      ],
+      "freeze_panes": null,
+      "data_validations": [],
+      "conditional_formatting": [],
+      "formulas": {},
+      "sample_rows": [
+        {
+          "row": 2,
+          "cells": [
+            {
+              "col": "B",
+              "value": "PARAMÈTRES — FICHES QUALITÉ & TRAÇABILITÉ\nSOPROCACAM COOP-CA · Boulevard de la Liberté, Akwa – Douala · BP 1030 · Tél..."
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "cells": [
+            {
+              "col": "B",
+              "value": "A — MA STRUCTURE"
+            },
+            {
+              "col": "E",
+              "value": "CULTURES"
+            },
+            {
+              "col": "F",
+              "value": "ZONES / VILLAGES"
+            },
+            {
+              "col": "G",
+              "value": "STATUT FONCIER"
+            },
+            {
+              "col": "H",
+              "value": "ACTIVITÉS DU JOURNAL"
+            },
+            {
+              "col": "I",
+              "value": "UNITÉS"
+            },
+            {
+              "col": "J",
+              "value": "GRADES"
+            },
+            {
+              "col": "K",
+              "value": "CATÉGORIES DE COÛTS"
+            },
+            {
+              "col": "L",
+              "value": "CERTIFICATIONS"
+            },
+            {
+              "col": "M",
+              "value": "OUI / NON"
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "cells": [
+            {
+              "col": "B",
+              "value": "Nom de la structure"
+            },
+            {
+              "col": "C",
+              "value": "SOPROCACAM COOP-CA"
+            },
+            {
+              "col": "E",
+              "value": "Cacao"
+            },
+            {
+              "col": "G",
+              "value": "Propriétaire"
+            },
+            {
+              "col": "H",
+              "value": "Désherbage"
+            },
+            {
+              "col": "I",
+              "value": "kg"
+            },
+            {
+              "col": "J",
+              "value": "Grade I"
+            },
+            {
+              "col": "K",
+              "value": "Transport"
+            },
+            {
+              "col": "L",
+              "value": "Aucune"
+            },
+            {
+              "col": "M",
+              "value": "Oui"
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "cells": [
+            {
+              "col": "B",
+              "value": "Responsable"
+            },
+            {
+              "col": "C",
+              "value": "La Direction"
+            },
+            {
+              "col": "E",
+              "value": "Café Robusta"
+            },
+            {
+              "col": "G",
+              "value": "Héritage familial"
+            },
+            {
+              "col": "H",
+              "value": "Taille"
+            },
+            {
+              "col": "I",
+              "value": "L"
+            },
+            {
+              "col": "J",
+              "value": "Grade II"
+            },
+            {
+              "col": "K",
+              "value": "Sacs et emballages"
+            },
+            {
+              "col": "L",
+              "value": "Rainforest Alliance"
+            },
+            {
+              "col": "M",
+              "value": "Non"
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "cells": [
+            {
+              "col": "B",
+              "value": "Ville"
+            },
+            {
+              "col": "C",
+              "value": "Douala"
+            },
+            {
+              "col": "E",
+              "value": "Café Arabica"
+            },
+            {
+              "col": "G",
+              "value": "Location"
+            },
+            {
+              "col": "H",
+              "value": "Fertilisation"
+            },
+            {
+              "col": "I",
+              "value": "sac"
+            },
+            {
+              "col": "J",
+              "value": "Hors standard"
+            },
+            {
+              "col": "K",
+              "value": "Main-d'œuvre"
+            },
+            {
+              "col": "L",
+              "value": "UTZ"
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "cells": [
+            {
+              "col": "B",
+              "value": "Adresse"
+            },
+            {
+              "col": "C",
+              "value": "Boulevard de la Liberté, Akwa – BP 1030"
+            },
+            {
+              "col": "G",
+              "value": "Métayage"
+            },
+            {
+              "col": "H",
+              "value": "Traitement phytosanitaire"
+            },
+            {
+              "col": "I",
+              "value": "g"
+            },
+            {
+              "col": "K",
+              "value": "Fermentation / séchage"
+            },
+            {
+              "col": "L",
+              "value": "Bio"
+            }
+          ]
+        }
+      ],
+      "non_empty_cells_in_row1_3": []
+    },
+    "PRODUCTEURS": {
+      "title": "PRODUCTEURS",
+      "dimensions": "B2:Y305",
+      "max_row": 305,
+      "max_col": 25,
+      "merged_cells": [
+        "B2:Y2",
+        "B4:Y4"
+      ],
+      "freeze_panes": "D6",
+      "data_validations": [
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "\"M,F\"",
+          "formula2": null,
+          "ranges": "D6:D305",
+          "allow_blank": true,
+          "error": null,
+          "error_title": null,
+          "prompt": null,
+          "prompt_title": null
+        },
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "=PARAMETRES!$F$5:$F$34",
+          "formula2": null,
+          "ranges": "E6:E305",
+          "allow_blank": true,
+          "error": null,
+          "error_title": null,
+          "prompt": null,
+          "prompt_title": null
+        },
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "=PARAMETRES!$E$5:$E$34",
+          "formula2": null,
+          "ranges": "I6:I305",
+          "allow_blank": true,
+          "error": null,
+          "error_title": null,
+          "prompt": null,
+          "prompt_title": null
+        },
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "=PARAMETRES!$L$5:$L$34",
+          "formula2": null,
+          "ranges": "J6:J305",
+          "allow_blank": true,
+          "error": null,
+          "error_title": null,
+          "prompt": null,
+          "prompt_title": null
+        },
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "\"Oui,Non\"",
+          "formula2": null,
+          "ranges": "K6:R305",
+          "allow_blank": true,
+          "error": null,
+          "error_title": null,
+          "prompt": null,
+          "prompt_title": null
+        },
+        {
+          "type": "custom",
+          "operator": null,
+          "formula1": "COUNTIF($B$6:$B$305,B6)=1",
+          "formula2": null,
+          "ranges": "B6:B305",
+          "allow_blank": true,
+          "error": "Ce code existe déjà.",
+          "error_title": "Code en double",
+          "prompt": null,
+          "prompt_title": null
+        }
+      ],
+      "conditional_formatting": [
+        {
+          "range": "T6:T305",
+          "rules": [
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "T6=\"Qualifié\""
+              ],
+              "text": null,
+              "priority": 1
+            },
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "T6=\"À compléter\""
+              ],
+              "text": null,
+              "priority": 2
+            },
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "T6=\"Non qualifié\""
+              ],
+              "text": null,
+              "priority": 3
+            }
+          ]
+        },
+        {
+          "range": "K6:R305",
+          "rules": [
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "K6=\"Non\""
+              ],
+              "text": null,
+              "priority": 4
+            }
+          ]
+        }
+      ],
+      "formulas": {
+        "=COUNTA(B#:B#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "D3",
+              "formula": "=COUNTA(B6:B305)",
+              "cached": 0
+            }
+          ]
+        },
+        "=COUNTIF(T#:T#,\"Qualifié\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "G3",
+              "formula": "=COUNTIF(T6:T305,\"Qualifié\")",
+              "cached": 0
+            }
+          ]
+        },
+        "=COUNTIF(T#:T#,\"À compléter\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "J3",
+              "formula": "=COUNTIF(T6:T305,\"À compléter\")",
+              "cached": 0
+            }
+          ]
+        },
+        "=COUNTIF(T#:T#,\"Non qualifié\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "M3",
+              "formula": "=COUNTIF(T6:T305,\"Non qualifié\")",
+              "cached": 0
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",COUNTIF(K#:R#,\"Oui\")/8)": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "S6",
+              "formula": "=IF(B6=\"\",\"\",COUNTIF(K6:R6,\"Oui\")/8)",
+              "cached": null
+            },
+            {
+              "cell": "S7",
+              "formula": "=IF(B7=\"\",\"\",COUNTIF(K7:R7,\"Oui\")/8)",
+              "cached": null
+            },
+            {
+              "cell": "S8",
+              "formula": "=IF(B8=\"\",\"\",COUNTIF(K8:R8,\"Oui\")/8)",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",IF(S#>=seuil_qualifie,\"Qualifié\",IF(S#>=seuil_complete,\"À compléter\",\"Non qualifié\")))": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "T6",
+              "formula": "=IF(B6=\"\",\"\",IF(S6>=seuil_qualifie,\"Qualifié\",IF(S6>=seuil_complete,\"À compléter\",\"Non qualifié\")))",
+              "cached": null
+            },
+            {
+              "cell": "T7",
+              "formula": "=IF(B7=\"\",\"\",IF(S7>=seuil_qualifie,\"Qualifié\",IF(S7>=seuil_complete,\"À compléter\",\"Non qualifié\")))",
+              "cached": null
+            },
+            {
+              "cell": "T8",
+              "formula": "=IF(B8=\"\",\"\",IF(S8>=seuil_qualifie,\"Qualifié\",IF(S8>=seuil_complete,\"À compléter\",\"Non qualifié\")))",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",COUNTIF(PARCELLES!$C$#:$C$#,B#))": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "U6",
+              "formula": "=IF(B6=\"\",\"\",COUNTIF(PARCELLES!$C$6:$C$605,B6))",
+              "cached": null
+            },
+            {
+              "cell": "U7",
+              "formula": "=IF(B7=\"\",\"\",COUNTIF(PARCELLES!$C$6:$C$605,B7))",
+              "cached": null
+            },
+            {
+              "cell": "U8",
+              "formula": "=IF(B8=\"\",\"\",COUNTIF(PARCELLES!$C$6:$C$605,B8))",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",SUMIF(PARCELLES!$C$#:$C$#,B#,PARCELLES!$F$#:$F$#))": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "V6",
+              "formula": "=IF(B6=\"\",\"\",SUMIF(PARCELLES!$C$6:$C$605,B6,PARCELLES!$F$6:$F$605))",
+              "cached": null
+            },
+            {
+              "cell": "V7",
+              "formula": "=IF(B7=\"\",\"\",SUMIF(PARCELLES!$C$6:$C$605,B7,PARCELLES!$F$6:$F$605))",
+              "cached": null
+            },
+            {
+              "cell": "V8",
+              "formula": "=IF(B8=\"\",\"\",SUMIF(PARCELLES!$C$6:$C$605,B8,PARCELLES!$F$6:$F$605))",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",SUMIF(LIVRAISONS!$D$#:$D$#,B#,LIVRAISONS!$J$#:$J$#))": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "W6",
+              "formula": "=IF(B6=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B6,LIVRAISONS!$J$6:$J$1005))",
+              "cached": null
+            },
+            {
+              "cell": "W7",
+              "formula": "=IF(B7=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B7,LIVRAISONS!$J$6:$J$1005))",
+              "cached": null
+            },
+            {
+              "cell": "W8",
+              "formula": "=IF(B8=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B8,LIVRAISONS!$J$6:$J$1005))",
+              "cached": null
+            }
+          ]
+        }
+      },
+      "sample_rows": [
+        {
+          "row": 2,
+          "cells": [
+            {
+              "col": "B",
+              "value": "PRODUCTEURS — FICHE ET QUALIFICATION DE CHAQUE PLANTEUR\nSOPROCACAM COOP-CA · Boulevard de la Liberté, Akwa – Douala ·..."
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "cells": [
+            {
+              "col": "B",
+              "value": "PRODUCTEURS"
+            },
+            {
+              "col": "D",
+              "formula": "=COUNTA(B6:B305)",
+              "cached": 0
+            },
+            {
+              "col": "E",
+              "value": "QUALIFIÉS"
+            },
+            {
+              "col": "G",
+              "formula": "=COUNTIF(T6:T305,\"Qualifié\")",
+              "cached": 0
+            },
+            {
+              "col": "H",
+              "value": "À COMPLÉTER"
+            },
+            {
+              "col": "J",
+              "formula": "=COUNTIF(T6:T305,\"À compléter\")",
+              "cached": 0
+            },
+            {
+              "col": "K",
+              "value": "NON QUALIFIÉS"
+            },
+            {
+              "col": "M",
+              "formula": "=COUNTIF(T6:T305,\"Non qualifié\")",
+              "cached": 0
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "cells": [
+            {
+              "col": "B",
+              "value": "Une ligne = un producteur (code unique, ex. PR-001). Cocher « Oui / Non » sur les 8 critères : le score, le statut, l..."
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "cells": [
+            {
+              "col": "B",
+              "value": "CODE"
+            },
+            {
+              "col": "C",
+              "value": "NOM & PRÉNOMS"
+            },
+            {
+              "col": "D",
+              "value": "SEXE"
+            },
+            {
+              "col": "E",
+              "value": "VILLAGE / ZONE"
+            },
+            {
+              "col": "F",
+              "value": "TÉLÉPHONE"
+            },
+            {
+              "col": "G",
+              "value": "N° CNI"
+            },
+            {
+              "col": "H",
+              "value": "GROUPEMENT / GIC"
+            },
+            {
+              "col": "I",
+              "value": "CULTURE PRINCIPALE"
+            },
+            {
+              "col": "J",
+              "value": "CERTIFICATION"
+            },
+            {
+              "col": "K",
+              "value": "IDENTITÉ VÉRIFIÉE"
+            },
+            {
+              "col": "L",
+              "value": "PARCELLES GÉOLOCALISÉES"
+            },
+            {
+              "col": "M",
+              "value": "ZÉRO DÉFORESTATION"
+            },
+            {
+              "col": "N",
+              "value": "PAS DE TRAVAIL D'ENFANTS"
+            },
+            {
+              "col": "O",
+              "value": "POST-RÉCOLTE CONFORME"
+            },
+            {
+              "col": "P",
+              "value": "CONTRAT / ADHÉSION SIGNÉ"
+            },
+            {
+              "col": "Q",
+              "value": "FORMATION REÇUE"
+            },
+            {
+              "col": "R",
+              "value": "LIVRAISONS TRACÉES"
+            },
+            {
+              "col": "S",
+              "value": "SCORE"
+            },
+            {
+              "col": "T",
+              "value": "STATUT"
+            },
+            {
+              "col": "U",
+              "value": "NB PARCELLES"
+            },
+            {
+              "col": "V",
+              "value": "SUPERFICIE (ha)"
+            },
+            {
+              "col": "W",
+              "value": "KG NETS LIVRÉS"
+            },
+            {
+              "col": "X",
+              "value": "DERNIÈRE VISITE"
+            },
+            {
+              "col": "Y",
+              "value": "AGENT / PISTEUR"
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "cells": [
+            {
+              "col": "S",
+              "formula": "=IF(B6=\"\",\"\",COUNTIF(K6:R6,\"Oui\")/8)",
+              "cached": null
+            },
+            {
+              "col": "T",
+              "formula": "=IF(B6=\"\",\"\",IF(S6>=seuil_qualifie,\"Qualifié\",IF(S6>=seuil_complete,\"À compléter\",\"Non qualifié\")))",
+              "cached": null
+            },
+            {
+              "col": "U",
+              "formula": "=IF(B6=\"\",\"\",COUNTIF(PARCELLES!$C$6:$C$605,B6))",
+              "cached": null
+            },
+            {
+              "col": "V",
+              "formula": "=IF(B6=\"\",\"\",SUMIF(PARCELLES!$C$6:$C$605,B6,PARCELLES!$F$6:$F$605))",
+              "cached": null
+            },
+            {
+              "col": "W",
+              "formula": "=IF(B6=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B6,LIVRAISONS!$J$6:$J$1005))",
+              "cached": null
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "cells": [
+            {
+              "col": "S",
+              "formula": "=IF(B7=\"\",\"\",COUNTIF(K7:R7,\"Oui\")/8)",
+              "cached": null
+            },
+            {
+              "col": "T",
+              "formula": "=IF(B7=\"\",\"\",IF(S7>=seuil_qualifie,\"Qualifié\",IF(S7>=seuil_complete,\"À compléter\",\"Non qualifié\")))",
+              "cached": null
+            },
+            {
+              "col": "U",
+              "formula": "=IF(B7=\"\",\"\",COUNTIF(PARCELLES!$C$6:$C$605,B7))",
+              "cached": null
+            },
+            {
+              "col": "V",
+              "formula": "=IF(B7=\"\",\"\",SUMIF(PARCELLES!$C$6:$C$605,B7,PARCELLES!$F$6:$F$605))",
+              "cached": null
+            },
+            {
+              "col": "W",
+              "formula": "=IF(B7=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B7,LIVRAISONS!$J$6:$J$1005))",
+              "cached": null
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "cells": [
+            {
+              "col": "S",
+              "formula": "=IF(B8=\"\",\"\",COUNTIF(K8:R8,\"Oui\")/8)",
+              "cached": null
+            },
+            {
+              "col": "T",
+              "formula": "=IF(B8=\"\",\"\",IF(S8>=seuil_qualifie,\"Qualifié\",IF(S8>=seuil_complete,\"À compléter\",\"Non qualifié\")))",
+              "cached": null
+            },
+            {
+              "col": "U",
+              "formula": "=IF(B8=\"\",\"\",COUNTIF(PARCELLES!$C$6:$C$605,B8))",
+              "cached": null
+            },
+            {
+              "col": "V",
+              "formula": "=IF(B8=\"\",\"\",SUMIF(PARCELLES!$C$6:$C$605,B8,PARCELLES!$F$6:$F$605))",
+              "cached": null
+            },
+            {
+              "col": "W",
+              "formula": "=IF(B8=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B8,LIVRAISONS!$J$6:$J$1005))",
+              "cached": null
+            }
+          ]
+        }
+      ],
+      "non_empty_cells_in_row1_3": []
+    },
+    "PARCELLES": {
+      "title": "PARCELLES",
+      "dimensions": "B2:O605",
+      "max_row": 605,
+      "max_col": 15,
+      "merged_cells": [
+        "B4:O4",
+        "B2:O2"
+      ],
+      "freeze_panes": "D6",
+      "data_validations": [
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "=PRODUCTEURS!$B$6:$B$305",
+          "formula2": null,
+          "ranges": "C6:C605",
+          "allow_blank": true,
+          "error": "Code producteur inconnu : créer d'abord la fiche dans PRODUCTEURS.",
+          "error_title": "Valeur non valide",
+          "prompt": null,
+          "prompt_title": null
+        },
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "=PARAMETRES!$E$5:$E$34",
+          "formula2": null,
+          "ranges": "E6:E605",
+          "allow_blank": true,
+          "error": null,
+          "error_title": null,
+          "prompt": null,
+          "prompt_title": null
+        },
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "=PARAMETRES!$G$5:$G$34",
+          "formula2": null,
+          "ranges": "L6:L605",
+          "allow_blank": true,
+          "error": null,
+          "error_title": null,
+          "prompt": null,
+          "prompt_title": null
+        },
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "\"Oui,Non\"",
+          "formula2": null,
+          "ranges": "M6:M605",
+          "allow_blank": true,
+          "error": null,
+          "error_title": null,
+          "prompt": null,
+          "prompt_title": null
+        }
+      ],
+      "conditional_formatting": [
+        {
+          "range": "I6:I605",
+          "rules": [
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "I6=\"OK\""
+              ],
+              "text": null,
+              "priority": 1
+            },
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "I6=\"À géolocaliser\""
+              ],
+              "text": null,
+              "priority": 2
+            },
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "I6=\"Hors Cameroun\""
+              ],
+              "text": null,
+              "priority": 3
+            }
+          ]
+        },
+        {
+          "range": "M6:M605",
+          "rules": [
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "M6=\"Oui\""
+              ],
+              "text": null,
+              "priority": 4
+            }
+          ]
+        }
+      ],
+      "formulas": {
+        "=COUNTA(B#:B#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "D3",
+              "formula": "=COUNTA(B6:B605)",
+              "cached": 0
+            }
+          ]
+        },
+        "=SUM(F#:F#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "G3",
+              "formula": "=SUM(F6:F605)",
+              "cached": 0
+            }
+          ]
+        },
+        "=COUNTIF(I#:I#,\"OK\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "J3",
+              "formula": "=COUNTIF(I6:I605,\"OK\")",
+              "cached": 0
+            }
+          ]
+        },
+        "=COUNTIF(I#:I#,\"À géolocaliser\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "M3",
+              "formula": "=COUNTIF(I6:I605,\"À géolocaliser\")",
+              "cached": 0
+            }
+          ]
+        },
+        "=IF(C#=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$#:$C$#,MATCH(C#,PRODUCTEURS!$B$#:$B$#,0)),\"Code inconnu\"))": {
+          "count": 600,
+          "examples": [
+            {
+              "cell": "D6",
+              "formula": "=IF(C6=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(C6,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+              "cached": null
+            },
+            {
+              "cell": "D7",
+              "formula": "=IF(C7=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(C7,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+              "cached": null
+            },
+            {
+              "cell": "D8",
+              "formula": "=IF(C8=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(C8,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",IF(OR(G#=\"\",H#=\"\"),\"À géolocaliser\",IF(AND(G#>=1.6,G#<=13.1,H#>=8.4,H#<=16.2),\"OK\",\"Hors Cameroun\")))": {
+          "count": 600,
+          "examples": [
+            {
+              "cell": "I6",
+              "formula": "=IF(B6=\"\",\"\",IF(OR(G6=\"\",H6=\"\"),\"À géolocaliser\",IF(AND(G6>=1.6,G6<=13.1,H6>=8.4,H6<=16.2),\"OK\",\"Hors Cameroun\")))",
+              "cached": null
+            },
+            {
+              "cell": "I7",
+              "formula": "=IF(B7=\"\",\"\",IF(OR(G7=\"\",H7=\"\"),\"À géolocaliser\",IF(AND(G7>=1.6,G7<=13.1,H7>=8.4,H7<=16.2),\"OK\",\"Hors Cameroun\")))",
+              "cached": null
+            },
+            {
+              "cell": "I8",
+              "formula": "=IF(B8=\"\",\"\",IF(OR(G8=\"\",H8=\"\"),\"À géolocaliser\",IF(AND(G8>=1.6,G8<=13.1,H8>=8.4,H8<=16.2),\"OK\",\"Hors Cameroun\")))",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(I#=\"OK\",HYPERLINK(\"https://www.google.com/maps?q=\"&SUBSTITUTE(G#,\",\",\".\")&\",\"&SUBSTITUTE(H#,\",\",\".\"),\"Voir sur la carte\"),\"\")": {
+          "count": 600,
+          "examples": [
+            {
+              "cell": "J6",
+              "formula": "=IF(I6=\"OK\",HYPERLINK(\"https://www.google.com/maps?q=\"&SUBSTITUTE(G6,\",\",\".\")&\",\"&SUBSTITUTE(H6,\",\",\".\"),\"Voir sur la carte\"),\"\")",
+              "cached": null
+            },
+            {
+              "cell": "J7",
+              "formula": "=IF(I7=\"OK\",HYPERLINK(\"https://www.google.com/maps?q=\"&SUBSTITUTE(G7,\",\",\".\")&\",\"&SUBSTITUTE(H7,\",\",\".\"),\"Voir sur la carte\"),\"\")",
+              "cached": null
+            },
+            {
+              "cell": "J8",
+              "formula": "=IF(I8=\"OK\",HYPERLINK(\"https://www.google.com/maps?q=\"&SUBSTITUTE(G8,\",\",\".\")&\",\"&SUBSTITUTE(H8,\",\",\".\"),\"Voir sur la carte\"),\"\")",
+              "cached": null
+            }
+          ]
+        }
+      },
+      "sample_rows": [
+        {
+          "row": 2,
+          "cells": [
+            {
+              "col": "B",
+              "value": "PARCELLES — CARTOGRAPHIE ET GÉOLOCALISATION\nSOPROCACAM COOP-CA · Boulevard de la Liberté, Akwa – Douala · BP 1030 · T..."
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "cells": [
+            {
+              "col": "B",
+              "value": "PARCELLES"
+            },
+            {
+              "col": "D",
+              "formula": "=COUNTA(B6:B605)",
+              "cached": 0
+            },
+            {
+              "col": "E",
+              "value": "SUPERFICIE (ha)"
+            },
+            {
+              "col": "G",
+              "formula": "=SUM(F6:F605)",
+              "cached": 0
+            },
+            {
+              "col": "H",
+              "value": "GÉOLOCALISÉES"
+            },
+            {
+              "col": "J",
+              "formula": "=COUNTIF(I6:I605,\"OK\")",
+              "cached": 0
+            },
+            {
+              "col": "K",
+              "value": "À GÉOLOCALISER"
+            },
+            {
+              "col": "M",
+              "formula": "=COUNTIF(I6:I605,\"À géolocaliser\")",
+              "cached": 0
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "cells": [
+            {
+              "col": "B",
+              "value": "Une ligne = une parcelle. Saisir les coordonnées GPS en degrés décimaux (ex. 3.52000 / 11.50000). Le contrôle GPS vér..."
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "cells": [
+            {
+              "col": "B",
+              "value": "CODE PARCELLE"
+            },
+            {
+              "col": "C",
+              "value": "CODE PRODUCTEUR"
+            },
+            {
+              "col": "D",
+              "value": "PRODUCTEUR"
+            },
+            {
+              "col": "E",
+              "value": "CULTURE"
+            },
+            {
+              "col": "F",
+              "value": "SUPERFICIE (ha)"
+            },
+            {
+              "col": "G",
+              "value": "LATITUDE (°)"
+            },
+            {
+              "col": "H",
+              "value": "LONGITUDE (°)"
+            },
+            {
+              "col": "I",
+              "value": "CONTRÔLE GPS"
+            },
+            {
+              "col": "J",
+              "value": "CARTE"
+            },
+            {
+              "col": "K",
+              "value": "ANNÉE PLANTATION"
+            },
+            {
+              "col": "L",
+              "value": "STATUT FONCIER"
+            },
+            {
+              "col": "M",
+              "value": "FORÊT CLASSÉE / ZONE PROTÉGÉE ?"
+            },
+            {
+              "col": "N",
+              "value": "DATE DU LEVÉ GPS"
+            },
+            {
+              "col": "O",
+              "value": "OBSERVATIONS"
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "cells": [
+            {
+              "col": "D",
+              "formula": "=IF(C6=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(C6,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+              "cached": null
+            },
+            {
+              "col": "I",
+              "formula": "=IF(B6=\"\",\"\",IF(OR(G6=\"\",H6=\"\"),\"À géolocaliser\",IF(AND(G6>=1.6,G6<=13.1,H6>=8.4,H6<=16.2),\"OK\",\"Hors Cameroun\")))",
+              "cached": null
+            },
+            {
+              "col": "J",
+              "formula": "=IF(I6=\"OK\",HYPERLINK(\"https://www.google.com/maps?q=\"&SUBSTITUTE(G6,\",\",\".\")&\",\"&SUBSTITUTE(H6,\",\",\".\"),\"Voir sur la carte\"),\"\")",
+              "cached": null
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "cells": [
+            {
+              "col": "D",
+              "formula": "=IF(C7=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(C7,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+              "cached": null
+            },
+            {
+              "col": "I",
+              "formula": "=IF(B7=\"\",\"\",IF(OR(G7=\"\",H7=\"\"),\"À géolocaliser\",IF(AND(G7>=1.6,G7<=13.1,H7>=8.4,H7<=16.2),\"OK\",\"Hors Cameroun\")))",
+              "cached": null
+            },
+            {
+              "col": "J",
+              "formula": "=IF(I7=\"OK\",HYPERLINK(\"https://www.google.com/maps?q=\"&SUBSTITUTE(G7,\",\",\".\")&\",\"&SUBSTITUTE(H7,\",\",\".\"),\"Voir sur la carte\"),\"\")",
+              "cached": null
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "cells": [
+            {
+              "col": "D",
+              "formula": "=IF(C8=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(C8,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+              "cached": null
+            },
+            {
+              "col": "I",
+              "formula": "=IF(B8=\"\",\"\",IF(OR(G8=\"\",H8=\"\"),\"À géolocaliser\",IF(AND(G8>=1.6,G8<=13.1,H8>=8.4,H8<=16.2),\"OK\",\"Hors Cameroun\")))",
+              "cached": null
+            },
+            {
+              "col": "J",
+              "formula": "=IF(I8=\"OK\",HYPERLINK(\"https://www.google.com/maps?q=\"&SUBSTITUTE(G8,\",\",\".\")&\",\"&SUBSTITUTE(H8,\",\",\".\"),\"Voir sur la carte\"),\"\")",
+              "cached": null
+            }
+          ]
+        }
+      ],
+      "non_empty_cells_in_row1_3": []
+    },
+    "JOURNAL": {
+      "title": "JOURNAL",
+      "dimensions": "B2:M1005",
+      "max_row": 1005,
+      "max_col": 13,
+      "merged_cells": [
+        "B4:M4",
+        "B2:M2"
+      ],
+      "freeze_panes": "D6",
+      "data_validations": [
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "=PRODUCTEURS!$B$6:$B$305",
+          "formula2": null,
+          "ranges": "D6:D1005",
+          "allow_blank": true,
+          "error": "Code producteur inconnu.",
+          "error_title": "Valeur non valide",
+          "prompt": null,
+          "prompt_title": null
+        },
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "=PARCELLES!$B$6:$B$605",
+          "formula2": null,
+          "ranges": "E6:E1005",
+          "allow_blank": true,
+          "error": "Code parcelle inconnu.",
+          "error_title": "Valeur non valide",
+          "prompt": null,
+          "prompt_title": null
+        },
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "=PARAMETRES!$H$5:$H$34",
+          "formula2": null,
+          "ranges": "F6:F1005",
+          "allow_blank": true,
+          "error": null,
+          "error_title": null,
+          "prompt": null,
+          "prompt_title": null
+        },
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "=PARAMETRES!$I$5:$I$34",
+          "formula2": null,
+          "ranges": "I6:I1005",
+          "allow_blank": true,
+          "error": null,
+          "error_title": null,
+          "prompt": null,
+          "prompt_title": null
+        }
+      ],
+      "conditional_formatting": [
+        {
+          "range": "L6:L1005",
+          "rules": [
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "L6=\"OK\""
+              ],
+              "text": null,
+              "priority": 1
+            },
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "L6=\"Parcelle inconnue\""
+              ],
+              "text": null,
+              "priority": 2
+            },
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "L6=\"Parcelle ≠ producteur\""
+              ],
+              "text": null,
+              "priority": 3
+            }
+          ]
+        }
+      ],
+      "formulas": {
+        "=COUNT(C#:C#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "D3",
+              "formula": "=COUNT(C6:C1005)",
+              "cached": 0
+            }
+          ]
+        },
+        "=COUNTIF(L#:L#,\"Parcelle*\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "G3",
+              "formula": "=COUNTIF(L6:L1005,\"Parcelle*\")",
+              "cached": 0
+            }
+          ]
+        },
+        "=IF(COUNT(C#:C#)=0,\"\",MAX(C#:C#))": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "J3",
+              "formula": "=IF(COUNT(C6:C1005)=0,\"\",MAX(C6:C1005))",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(C#=\"\",\"\",\"JC-\"&TEXT(ROW()-5,\"0000\"))": {
+          "count": 1000,
+          "examples": [
+            {
+              "cell": "B6",
+              "formula": "=IF(C6=\"\",\"\",\"JC-\"&TEXT(ROW()-5,\"0000\"))",
+              "cached": null
+            },
+            {
+              "cell": "B7",
+              "formula": "=IF(C7=\"\",\"\",\"JC-\"&TEXT(ROW()-5,\"0000\"))",
+              "cached": null
+            },
+            {
+              "cell": "B8",
+              "formula": "=IF(C8=\"\",\"\",\"JC-\"&TEXT(ROW()-5,\"0000\"))",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(C#=\"\",\"\",IF(COUNTIF(PARCELLES!$B$#:$B$#,E#)=0,\"Parcelle inconnue\",IF(INDEX(PARCELLES!$C$#:$C$#,MATCH(E#,PARCELLES!$B$#:$B$#,0))<>D#,\"Parcelle ≠ producteur\",\"OK\")))": {
+          "count": 1000,
+          "examples": [
+            {
+              "cell": "L6",
+              "formula": "=IF(C6=\"\",\"\",IF(COUNTIF(PARCELLES!$B$6:$B$605,E6)=0,\"Parcelle inconnue\",IF(INDEX(PARCELLES!$C$6:$C$605,MATCH(E6,PARCELLES!$B$6:$B$605,0))<>D6,\"Parcelle ≠ producteur\",\"OK\")))",
+              "cached": null
+            },
+            {
+              "cell": "L7",
+              "formula": "=IF(C7=\"\",\"\",IF(COUNTIF(PARCELLES!$B$6:$B$605,E7)=0,\"Parcelle inconnue\",IF(INDEX(PARCELLES!$C$6:$C$605,MATCH(E7,PARCELLES!$B$6:$B$605,0))<>D7,\"Parcelle ≠ producteur\",\"OK\")))",
+              "cached": null
+            },
+            {
+              "cell": "L8",
+              "formula": "=IF(C8=\"\",\"\",IF(COUNTIF(PARCELLES!$B$6:$B$605,E8)=0,\"Parcelle inconnue\",IF(INDEX(PARCELLES!$C$6:$C$605,MATCH(E8,PARCELLES!$B$6:$B$605,0))<>D8,\"Parcelle ≠ producteur\",\"OK\")))",
+              "cached": null
+            }
+          ]
+        }
+      },
+      "sample_rows": [
+        {
+          "row": 2,
+          "cells": [
+            {
+              "col": "B",
+              "value": "JOURNAL DU CHAMP — TRAVAUX ET INTERVENTIONS PAR PARCELLE\nSOPROCACAM COOP-CA · Boulevard de la Liberté, Akwa – Douala ..."
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "cells": [
+            {
+              "col": "B",
+              "value": "INTERVENTIONS"
+            },
+            {
+              "col": "D",
+              "formula": "=COUNT(C6:C1005)",
+              "cached": 0
+            },
+            {
+              "col": "E",
+              "value": "À CONTRÔLER"
+            },
+            {
+              "col": "G",
+              "formula": "=COUNTIF(L6:L1005,\"Parcelle*\")",
+              "cached": 0
+            },
+            {
+              "col": "H",
+              "value": "DERNIÈRE SAISIE"
+            },
+            {
+              "col": "J",
+              "formula": "=IF(COUNT(C6:C1005)=0,\"\",MAX(C6:C1005))",
+              "cached": null
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "cells": [
+            {
+              "col": "B",
+              "value": "Une ligne = une intervention (travail, traitement, récolte, visite). La date est obligatoire : elle crée le numéro et..."
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "cells": [
+            {
+              "col": "B",
+              "value": "N°"
+            },
+            {
+              "col": "C",
+              "value": "DATE"
+            },
+            {
+              "col": "D",
+              "value": "CODE PRODUCTEUR"
+            },
+            {
+              "col": "E",
+              "value": "CODE PARCELLE"
+            },
+            {
+              "col": "F",
+              "value": "ACTIVITÉ"
+            },
+            {
+              "col": "G",
+              "value": "INTRANT / PRODUIT"
+            },
+            {
+              "col": "H",
+              "value": "QUANTITÉ"
+            },
+            {
+              "col": "I",
+              "value": "UNITÉ"
+            },
+            {
+              "col": "J",
+              "value": "MAIN-D'ŒUVRE (pers.)"
+            },
+            {
+              "col": "K",
+              "value": "OBSERVATIONS"
+            },
+            {
+              "col": "L",
+              "value": "AGENT"
+            },
+            {
+              "col": "M",
+              "value": "CONTRÔLE"
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "cells": [
+            {
+              "col": "B",
+              "formula": "=IF(C6=\"\",\"\",\"JC-\"&TEXT(ROW()-5,\"0000\"))",
+              "cached": null
+            },
+            {
+              "col": "L",
+              "formula": "=IF(C6=\"\",\"\",IF(COUNTIF(PARCELLES!$B$6:$B$605,E6)=0,\"Parcelle inconnue\",IF(INDEX(PARCELLES!$C$6:$C$605,MATCH(E6,PARCELLES!$B$6:$B$605,0))<>D6,\"Parcelle ≠ producteur\",\"OK\")))",
+              "cached": null
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "cells": [
+            {
+              "col": "B",
+              "formula": "=IF(C7=\"\",\"\",\"JC-\"&TEXT(ROW()-5,\"0000\"))",
+              "cached": null
+            },
+            {
+              "col": "L",
+              "formula": "=IF(C7=\"\",\"\",IF(COUNTIF(PARCELLES!$B$6:$B$605,E7)=0,\"Parcelle inconnue\",IF(INDEX(PARCELLES!$C$6:$C$605,MATCH(E7,PARCELLES!$B$6:$B$605,0))<>D7,\"Parcelle ≠ producteur\",\"OK\")))",
+              "cached": null
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "cells": [
+            {
+              "col": "B",
+              "formula": "=IF(C8=\"\",\"\",\"JC-\"&TEXT(ROW()-5,\"0000\"))",
+              "cached": null
+            },
+            {
+              "col": "L",
+              "formula": "=IF(C8=\"\",\"\",IF(COUNTIF(PARCELLES!$B$6:$B$605,E8)=0,\"Parcelle inconnue\",IF(INDEX(PARCELLES!$C$6:$C$605,MATCH(E8,PARCELLES!$B$6:$B$605,0))<>D8,\"Parcelle ≠ producteur\",\"OK\")))",
+              "cached": null
+            }
+          ]
+        }
+      ],
+      "non_empty_cells_in_row1_3": []
+    },
+    "LIVRAISONS": {
+      "title": "LIVRAISONS",
+      "dimensions": "B2:S1005",
+      "max_row": 1005,
+      "max_col": 19,
+      "merged_cells": [
+        "B2:S2",
+        "B4:S4"
+      ],
+      "freeze_panes": "D6",
+      "data_validations": [
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "=PRODUCTEURS!$B$6:$B$305",
+          "formula2": null,
+          "ranges": "D6:D1005",
+          "allow_blank": true,
+          "error": "Code producteur inconnu.",
+          "error_title": "Valeur non valide",
+          "prompt": null,
+          "prompt_title": null
+        },
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "=PARCELLES!$B$6:$B$605",
+          "formula2": null,
+          "ranges": "F6:F1005",
+          "allow_blank": true,
+          "error": null,
+          "error_title": null,
+          "prompt": null,
+          "prompt_title": null
+        },
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "=PARAMETRES!$E$5:$E$34",
+          "formula2": null,
+          "ranges": "G6:G1005",
+          "allow_blank": true,
+          "error": null,
+          "error_title": null,
+          "prompt": null,
+          "prompt_title": null
+        },
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "=PARAMETRES!$J$5:$J$34",
+          "formula2": null,
+          "ranges": "L6:L1005",
+          "allow_blank": true,
+          "error": null,
+          "error_title": null,
+          "prompt": null,
+          "prompt_title": null
+        }
+      ],
+      "conditional_formatting": [
+        {
+          "range": "N6:N1005",
+          "rules": [
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "N6=\"Accepté\""
+              ],
+              "text": null,
+              "priority": 1
+            },
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "N6=\"À contrôler\""
+              ],
+              "text": null,
+              "priority": 2
+            },
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "N6=\"Refus / à reconditionner\""
+              ],
+              "text": null,
+              "priority": 3
+            },
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "N6=\"Refus\""
+              ],
+              "text": null,
+              "priority": 4
+            }
+          ]
+        },
+        {
+          "range": "R6:R1005",
+          "rules": [
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "R6=\"Qualifié\""
+              ],
+              "text": null,
+              "priority": 5
+            },
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "R6=\"À compléter\""
+              ],
+              "text": null,
+              "priority": 6
+            },
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "R6=\"Non qualifié\""
+              ],
+              "text": null,
+              "priority": 7
+            },
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "R6=\"Producteur inconnu\""
+              ],
+              "text": null,
+              "priority": 8
+            }
+          ]
+        }
+      ],
+      "formulas": {
+        "=COUNTA(B#:B#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "D3",
+              "formula": "=COUNTA(B6:B1005)",
+              "cached": 0
+            }
+          ]
+        },
+        "=SUM(J#:J#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "G3",
+              "formula": "=SUM(J6:J1005)",
+              "cached": 0
+            }
+          ]
+        },
+        "=COUNTIF(N#:N#,\"Refus*\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "J3",
+              "formula": "=COUNTIF(N6:N1005,\"Refus*\")",
+              "cached": 0
+            }
+          ]
+        },
+        "=COUNTIF(N#:N#,\"À contrôler\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "M3",
+              "formula": "=COUNTIF(N6:N1005,\"À contrôler\")",
+              "cached": 0
+            }
+          ]
+        },
+        "=IF(D#=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$#:$C$#,MATCH(D#,PRODUCTEURS!$B$#:$B$#,0)),\"Code inconnu\"))": {
+          "count": 1000,
+          "examples": [
+            {
+              "cell": "E6",
+              "formula": "=IF(D6=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(D6,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+              "cached": null
+            },
+            {
+              "cell": "E7",
+              "formula": "=IF(D7=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(D7,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+              "cached": null
+            },
+            {
+              "cell": "E8",
+              "formula": "=IF(D8=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(D8,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(OR(H#=\"\",I#=\"\"),\"\",H#-I#)": {
+          "count": 1000,
+          "examples": [
+            {
+              "cell": "J6",
+              "formula": "=IF(OR(H6=\"\",I6=\"\"),\"\",H6-I6)",
+              "cached": null
+            },
+            {
+              "cell": "J7",
+              "formula": "=IF(OR(H7=\"\",I7=\"\"),\"\",H7-I7)",
+              "cached": null
+            },
+            {
+              "cell": "J8",
+              "formula": "=IF(OR(H8=\"\",I8=\"\"),\"\",H8-I8)",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(G#=\"\",\"\",IF(LEFT(G#,4)=\"Café\",hum_cafe,hum_cacao))": {
+          "count": 1000,
+          "examples": [
+            {
+              "cell": "M6",
+              "formula": "=IF(G6=\"\",\"\",IF(LEFT(G6,4)=\"Café\",hum_cafe,hum_cacao))",
+              "cached": null
+            },
+            {
+              "cell": "M7",
+              "formula": "=IF(G7=\"\",\"\",IF(LEFT(G7,4)=\"Café\",hum_cafe,hum_cacao))",
+              "cached": null
+            },
+            {
+              "cell": "M8",
+              "formula": "=IF(G8=\"\",\"\",IF(LEFT(G8,4)=\"Café\",hum_cafe,hum_cacao))",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",IF(K#=\"\",\"À contrôler\",IF(K#>M#,\"Refus / à reconditionner\",IF(L#=\"Hors standard\",\"Refus\",\"Accepté\"))))": {
+          "count": 1000,
+          "examples": [
+            {
+              "cell": "N6",
+              "formula": "=IF(B6=\"\",\"\",IF(K6=\"\",\"À contrôler\",IF(K6>M6,\"Refus / à reconditionner\",IF(L6=\"Hors standard\",\"Refus\",\"Accepté\"))))",
+              "cached": null
+            },
+            {
+              "cell": "N7",
+              "formula": "=IF(B7=\"\",\"\",IF(K7=\"\",\"À contrôler\",IF(K7>M7,\"Refus / à reconditionner\",IF(L7=\"Hors standard\",\"Refus\",\"Accepté\"))))",
+              "cached": null
+            },
+            {
+              "cell": "N8",
+              "formula": "=IF(B8=\"\",\"\",IF(K8=\"\",\"À contrôler\",IF(K8>M8,\"Refus / à reconditionner\",IF(L8=\"Hors standard\",\"Refus\",\"Accepté\"))))",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(OR(J#=\"\",P#=\"\"),\"\",J#*P#)": {
+          "count": 1000,
+          "examples": [
+            {
+              "cell": "Q6",
+              "formula": "=IF(OR(J6=\"\",P6=\"\"),\"\",J6*P6)",
+              "cached": null
+            },
+            {
+              "cell": "Q7",
+              "formula": "=IF(OR(J7=\"\",P7=\"\"),\"\",J7*P7)",
+              "cached": null
+            },
+            {
+              "cell": "Q8",
+              "formula": "=IF(OR(J8=\"\",P8=\"\"),\"\",J8*P8)",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(D#=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$T$#:$T$#,MATCH(D#,PRODUCTEURS!$B$#:$B$#,0)),\"Producteur inconnu\"))": {
+          "count": 1000,
+          "examples": [
+            {
+              "cell": "R6",
+              "formula": "=IF(D6=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$T$6:$T$305,MATCH(D6,PRODUCTEURS!$B$6:$B$305,0)),\"Producteur inconnu\"))",
+              "cached": null
+            },
+            {
+              "cell": "R7",
+              "formula": "=IF(D7=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$T$6:$T$305,MATCH(D7,PRODUCTEURS!$B$6:$B$305,0)),\"Producteur inconnu\"))",
+              "cached": null
+            },
+            {
+              "cell": "R8",
+              "formula": "=IF(D8=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$T$6:$T$305,MATCH(D8,PRODUCTEURS!$B$6:$B$305,0)),\"Producteur inconnu\"))",
+              "cached": null
+            }
+          ]
+        }
+      },
+      "sample_rows": [
+        {
+          "row": 2,
+          "cells": [
+            {
+              "col": "B",
+              "value": "LIVRAISONS — REGISTRE DES LOTS ET CONTRÔLE À L'ENTRÉE\nSOPROCACAM COOP-CA · Boulevard de la Liberté, Akwa – Douala · B..."
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "cells": [
+            {
+              "col": "B",
+              "value": "LOTS"
+            },
+            {
+              "col": "D",
+              "formula": "=COUNTA(B6:B1005)",
+              "cached": 0
+            },
+            {
+              "col": "E",
+              "value": "KG NETS"
+            },
+            {
+              "col": "G",
+              "formula": "=SUM(J6:J1005)",
+              "cached": 0
+            },
+            {
+              "col": "H",
+              "value": "REFUSÉS"
+            },
+            {
+              "col": "J",
+              "formula": "=COUNTIF(N6:N1005,\"Refus*\")",
+              "cached": 0
+            },
+            {
+              "col": "K",
+              "value": "À CONTRÔLER"
+            },
+            {
+              "col": "M",
+              "formula": "=COUNTIF(N6:N1005,\"À contrôler\")",
+              "cached": 0
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "cells": [
+            {
+              "col": "B",
+              "value": "Une ligne = un lot reçu. Le poids net, le seuil d'humidité, la décision à l'entrée, le montant et le statut du produc..."
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "cells": [
+            {
+              "col": "B",
+              "value": "N° LOT"
+            },
+            {
+              "col": "C",
+              "value": "DATE"
+            },
+            {
+              "col": "D",
+              "value": "CODE PRODUCTEUR"
+            },
+            {
+              "col": "E",
+              "value": "PRODUCTEUR"
+            },
+            {
+              "col": "F",
+              "value": "PARCELLE D'ORIGINE"
+            },
+            {
+              "col": "G",
+              "value": "PRODUIT"
+            },
+            {
+              "col": "H",
+              "value": "POIDS BRUT (kg)"
+            },
+            {
+              "col": "I",
+              "value": "TARE (kg)"
+            },
+            {
+              "col": "J",
+              "value": "POIDS NET (kg)"
+            },
+            {
+              "col": "K",
+              "value": "HUMIDITÉ (%)"
+            },
+            {
+              "col": "L",
+              "value": "GRADE"
+            },
+            {
+              "col": "M",
+              "value": "SEUIL HUMIDITÉ (%)"
+            },
+            {
+              "col": "N",
+              "value": "DÉCISION À L'ENTRÉE"
+            },
+            {
+              "col": "O",
+              "value": "MOTIF / OBSERVATION"
+            },
+            {
+              "col": "P",
+              "value": "PRIX D'ACHAT (FCFA/kg)"
+            },
+            {
+              "col": "Q",
+              "value": "MONTANT (FCFA)"
+            },
+            {
+              "col": "R",
+              "value": "STATUT PRODUCTEUR"
+            },
+            {
+              "col": "S",
+              "value": "SAISI PAR"
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "cells": [
+            {
+              "col": "E",
+              "formula": "=IF(D6=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(D6,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+              "cached": null
+            },
+            {
+              "col": "J",
+              "formula": "=IF(OR(H6=\"\",I6=\"\"),\"\",H6-I6)",
+              "cached": null
+            },
+            {
+              "col": "M",
+              "formula": "=IF(G6=\"\",\"\",IF(LEFT(G6,4)=\"Café\",hum_cafe,hum_cacao))",
+              "cached": null
+            },
+            {
+              "col": "N",
+              "formula": "=IF(B6=\"\",\"\",IF(K6=\"\",\"À contrôler\",IF(K6>M6,\"Refus / à reconditionner\",IF(L6=\"Hors standard\",\"Refus\",\"Accepté\"))))",
+              "cached": null
+            },
+            {
+              "col": "Q",
+              "formula": "=IF(OR(J6=\"\",P6=\"\"),\"\",J6*P6)",
+              "cached": null
+            },
+            {
+              "col": "R",
+              "formula": "=IF(D6=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$T$6:$T$305,MATCH(D6,PRODUCTEURS!$B$6:$B$305,0)),\"Producteur inconnu\"))",
+              "cached": null
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "cells": [
+            {
+              "col": "E",
+              "formula": "=IF(D7=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(D7,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+              "cached": null
+            },
+            {
+              "col": "J",
+              "formula": "=IF(OR(H7=\"\",I7=\"\"),\"\",H7-I7)",
+              "cached": null
+            },
+            {
+              "col": "M",
+              "formula": "=IF(G7=\"\",\"\",IF(LEFT(G7,4)=\"Café\",hum_cafe,hum_cacao))",
+              "cached": null
+            },
+            {
+              "col": "N",
+              "formula": "=IF(B7=\"\",\"\",IF(K7=\"\",\"À contrôler\",IF(K7>M7,\"Refus / à reconditionner\",IF(L7=\"Hors standard\",\"Refus\",\"Accepté\"))))",
+              "cached": null
+            },
+            {
+              "col": "Q",
+              "formula": "=IF(OR(J7=\"\",P7=\"\"),\"\",J7*P7)",
+              "cached": null
+            },
+            {
+              "col": "R",
+              "formula": "=IF(D7=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$T$6:$T$305,MATCH(D7,PRODUCTEURS!$B$6:$B$305,0)),\"Producteur inconnu\"))",
+              "cached": null
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "cells": [
+            {
+              "col": "E",
+              "formula": "=IF(D8=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(D8,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+              "cached": null
+            },
+            {
+              "col": "J",
+              "formula": "=IF(OR(H8=\"\",I8=\"\"),\"\",H8-I8)",
+              "cached": null
+            },
+            {
+              "col": "M",
+              "formula": "=IF(G8=\"\",\"\",IF(LEFT(G8,4)=\"Café\",hum_cafe,hum_cacao))",
+              "cached": null
+            },
+            {
+              "col": "N",
+              "formula": "=IF(B8=\"\",\"\",IF(K8=\"\",\"À contrôler\",IF(K8>M8,\"Refus / à reconditionner\",IF(L8=\"Hors standard\",\"Refus\",\"Accepté\"))))",
+              "cached": null
+            },
+            {
+              "col": "Q",
+              "formula": "=IF(OR(J8=\"\",P8=\"\"),\"\",J8*P8)",
+              "cached": null
+            },
+            {
+              "col": "R",
+              "formula": "=IF(D8=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$T$6:$T$305,MATCH(D8,PRODUCTEURS!$B$6:$B$305,0)),\"Producteur inconnu\"))",
+              "cached": null
+            }
+          ]
+        }
+      ],
+      "non_empty_cells_in_row1_3": []
+    },
+    "COUTS": {
+      "title": "COUTS",
+      "dimensions": "B2:H505",
+      "max_row": 505,
+      "max_col": 8,
+      "merged_cells": [
+        "B4:H4",
+        "B2:H2"
+      ],
+      "freeze_panes": "D6",
+      "data_validations": [
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "=PRODUCTEURS!$B$6:$B$305",
+          "formula2": null,
+          "ranges": "D6:D505",
+          "allow_blank": true,
+          "error": "Code producteur inconnu.",
+          "error_title": "Valeur non valide",
+          "prompt": null,
+          "prompt_title": null
+        },
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "=PARAMETRES!$K$5:$K$34",
+          "formula2": null,
+          "ranges": "E6:E505",
+          "allow_blank": true,
+          "error": null,
+          "error_title": null,
+          "prompt": null,
+          "prompt_title": null
+        }
+      ],
+      "conditional_formatting": [],
+      "formulas": {
+        "=COUNT(C#:C#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "D3",
+              "formula": "=COUNT(C6:C505)",
+              "cached": 0
+            }
+          ]
+        },
+        "=SUM(G#:G#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "G3",
+              "formula": "=SUM(G6:G505)",
+              "cached": 0
+            }
+          ]
+        },
+        "=IF(C#=\"\",\"\",\"CO-\"&TEXT(ROW()-5,\"0000\"))": {
+          "count": 500,
+          "examples": [
+            {
+              "cell": "B6",
+              "formula": "=IF(C6=\"\",\"\",\"CO-\"&TEXT(ROW()-5,\"0000\"))",
+              "cached": null
+            },
+            {
+              "cell": "B7",
+              "formula": "=IF(C7=\"\",\"\",\"CO-\"&TEXT(ROW()-5,\"0000\"))",
+              "cached": null
+            },
+            {
+              "cell": "B8",
+              "formula": "=IF(C8=\"\",\"\",\"CO-\"&TEXT(ROW()-5,\"0000\"))",
+              "cached": null
+            }
+          ]
+        }
+      },
+      "sample_rows": [
+        {
+          "row": 2,
+          "cells": [
+            {
+              "col": "B",
+              "value": "COÛTS — FRAIS RATTACHÉS AUX PRODUCTEURS (SACS, TRANSPORT, MAIN-D'ŒUVRE…)\nSOPROCACAM COOP-CA · Boulevard de la Liberté..."
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "cells": [
+            {
+              "col": "B",
+              "value": "LIGNES"
+            },
+            {
+              "col": "D",
+              "formula": "=COUNT(C6:C505)",
+              "cached": 0
+            },
+            {
+              "col": "E",
+              "value": "TOTAL (FCFA)"
+            },
+            {
+              "col": "G",
+              "formula": "=SUM(G6:G505)",
+              "cached": 0
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "cells": [
+            {
+              "col": "B",
+              "value": "Un coût rattaché à un producteur entre dans son coût de revient (feuille MARGES). Laisser le code vide pour un coût g..."
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "cells": [
+            {
+              "col": "B",
+              "value": "N°"
+            },
+            {
+              "col": "C",
+              "value": "DATE"
+            },
+            {
+              "col": "D",
+              "value": "CODE PRODUCTEUR (vide = coût général)"
+            },
+            {
+              "col": "E",
+              "value": "CATÉGORIE"
+            },
+            {
+              "col": "F",
+              "value": "LIBELLÉ"
+            },
+            {
+              "col": "G",
+              "value": "MONTANT (FCFA)"
+            },
+            {
+              "col": "H",
+              "value": "SAISI PAR"
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "cells": [
+            {
+              "col": "B",
+              "formula": "=IF(C6=\"\",\"\",\"CO-\"&TEXT(ROW()-5,\"0000\"))",
+              "cached": null
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "cells": [
+            {
+              "col": "B",
+              "formula": "=IF(C7=\"\",\"\",\"CO-\"&TEXT(ROW()-5,\"0000\"))",
+              "cached": null
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "cells": [
+            {
+              "col": "B",
+              "formula": "=IF(C8=\"\",\"\",\"CO-\"&TEXT(ROW()-5,\"0000\"))",
+              "cached": null
+            }
+          ]
+        }
+      ],
+      "non_empty_cells_in_row1_3": []
+    },
+    "MARGES": {
+      "title": "MARGES",
+      "dimensions": "B2:O306",
+      "max_row": 306,
+      "max_col": 15,
+      "merged_cells": [
+        "B4:O4",
+        "B2:O2"
+      ],
+      "freeze_panes": "D7",
+      "data_validations": [],
+      "conditional_formatting": [
+        {
+          "range": "O7:O306",
+          "rules": [
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "O7=\"Rentable\""
+              ],
+              "text": null,
+              "priority": 1
+            },
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "O7=\"Marge faible\""
+              ],
+              "text": null,
+              "priority": 2
+            },
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "O7=\"Marge négative\""
+              ],
+              "text": null,
+              "priority": 3
+            },
+            {
+              "type": "expression",
+              "operator": null,
+              "formula": [
+                "O7=\"Aucune livraison\""
+              ],
+              "text": null,
+              "priority": 4
+            }
+          ]
+        }
+      ],
+      "formulas": {
+        "=SUM(E#:E#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "E6",
+              "formula": "=SUM(E7:E306)",
+              "cached": 0
+            }
+          ]
+        },
+        "=SUM(F#:F#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "F6",
+              "formula": "=SUM(F7:F306)",
+              "cached": 0
+            }
+          ]
+        },
+        "=SUM(G#:G#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "G6",
+              "formula": "=SUM(G7:G306)",
+              "cached": 0
+            }
+          ]
+        },
+        "=SUM(H#:H#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "H6",
+              "formula": "=SUM(H7:H306)",
+              "cached": 0
+            }
+          ]
+        },
+        "=IF(E#>0,F#/E#,\"\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "I6",
+              "formula": "=IF(E6>0,F6/E6,\"\")",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(E#>0,H#/E#,\"\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "J6",
+              "formula": "=IF(E6>0,H6/E6,\"\")",
+              "cached": null
+            }
+          ]
+        },
+        "=SUM(L#:L#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "L6",
+              "formula": "=SUM(L7:L306)",
+              "cached": 0
+            }
+          ]
+        },
+        "=SUM(M#:M#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "M6",
+              "formula": "=SUM(M7:M306)",
+              "cached": 0
+            }
+          ]
+        },
+        "=IF(L#>0,M#/L#,\"\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "N6",
+              "formula": "=IF(L6>0,M6/L6,\"\")",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(PRODUCTEURS!B#=\"\",\"\",PRODUCTEURS!B#)": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "B7",
+              "formula": "=IF(PRODUCTEURS!B6=\"\",\"\",PRODUCTEURS!B6)",
+              "cached": null
+            },
+            {
+              "cell": "B8",
+              "formula": "=IF(PRODUCTEURS!B7=\"\",\"\",PRODUCTEURS!B7)",
+              "cached": null
+            },
+            {
+              "cell": "B9",
+              "formula": "=IF(PRODUCTEURS!B8=\"\",\"\",PRODUCTEURS!B8)",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",PRODUCTEURS!C#)": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "C7",
+              "formula": "=IF(B7=\"\",\"\",PRODUCTEURS!C6)",
+              "cached": null
+            },
+            {
+              "cell": "C8",
+              "formula": "=IF(B8=\"\",\"\",PRODUCTEURS!C7)",
+              "cached": null
+            },
+            {
+              "cell": "C9",
+              "formula": "=IF(B9=\"\",\"\",PRODUCTEURS!C8)",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",PRODUCTEURS!I#&\"\")": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "D7",
+              "formula": "=IF(B7=\"\",\"\",PRODUCTEURS!I6&\"\")",
+              "cached": null
+            },
+            {
+              "cell": "D8",
+              "formula": "=IF(B8=\"\",\"\",PRODUCTEURS!I7&\"\")",
+              "cached": null
+            },
+            {
+              "cell": "D9",
+              "formula": "=IF(B9=\"\",\"\",PRODUCTEURS!I8&\"\")",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",SUMIF(LIVRAISONS!$D$#:$D$#,B#,LIVRAISONS!$J$#:$J$#))": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "E7",
+              "formula": "=IF(B7=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B7,LIVRAISONS!$J$6:$J$1005))",
+              "cached": null
+            },
+            {
+              "cell": "E8",
+              "formula": "=IF(B8=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B8,LIVRAISONS!$J$6:$J$1005))",
+              "cached": null
+            },
+            {
+              "cell": "E9",
+              "formula": "=IF(B9=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B9,LIVRAISONS!$J$6:$J$1005))",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",SUMIF(LIVRAISONS!$D$#:$D$#,B#,LIVRAISONS!$Q$#:$Q$#))": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "F7",
+              "formula": "=IF(B7=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B7,LIVRAISONS!$Q$6:$Q$1005))",
+              "cached": null
+            },
+            {
+              "cell": "F8",
+              "formula": "=IF(B8=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B8,LIVRAISONS!$Q$6:$Q$1005))",
+              "cached": null
+            },
+            {
+              "cell": "F9",
+              "formula": "=IF(B9=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B9,LIVRAISONS!$Q$6:$Q$1005))",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",SUMIF(COUTS!$D$#:$D$#,B#,COUTS!$G$#:$G$#))": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "G7",
+              "formula": "=IF(B7=\"\",\"\",SUMIF(COUTS!$D$6:$D$505,B7,COUTS!$G$6:$G$505))",
+              "cached": null
+            },
+            {
+              "cell": "G8",
+              "formula": "=IF(B8=\"\",\"\",SUMIF(COUTS!$D$6:$D$505,B8,COUTS!$G$6:$G$505))",
+              "cached": null
+            },
+            {
+              "cell": "G9",
+              "formula": "=IF(B9=\"\",\"\",SUMIF(COUTS!$D$6:$D$505,B9,COUTS!$G$6:$G$505))",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",F#+G#)": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "H7",
+              "formula": "=IF(B7=\"\",\"\",F7+G7)",
+              "cached": null
+            },
+            {
+              "cell": "H8",
+              "formula": "=IF(B8=\"\",\"\",F8+G8)",
+              "cached": null
+            },
+            {
+              "cell": "H9",
+              "formula": "=IF(B9=\"\",\"\",F9+G9)",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",IF(E#>0,F#/E#,\"\"))": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "I7",
+              "formula": "=IF(B7=\"\",\"\",IF(E7>0,F7/E7,\"\"))",
+              "cached": null
+            },
+            {
+              "cell": "I8",
+              "formula": "=IF(B8=\"\",\"\",IF(E8>0,F8/E8,\"\"))",
+              "cached": null
+            },
+            {
+              "cell": "I9",
+              "formula": "=IF(B9=\"\",\"\",IF(E9>0,F9/E9,\"\"))",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",IF(E#>0,H#/E#,\"\"))": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "J7",
+              "formula": "=IF(B7=\"\",\"\",IF(E7>0,H7/E7,\"\"))",
+              "cached": null
+            },
+            {
+              "cell": "J8",
+              "formula": "=IF(B8=\"\",\"\",IF(E8>0,H8/E8,\"\"))",
+              "cached": null
+            },
+            {
+              "cell": "J9",
+              "formula": "=IF(B9=\"\",\"\",IF(E9>0,H9/E9,\"\"))",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",IFERROR(INDEX(PARAMETRES!$C$#:$C$#,MATCH(D#,PARAMETRES!$B$#:$B$#,0)),0))": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "K7",
+              "formula": "=IF(B7=\"\",\"\",IFERROR(INDEX(PARAMETRES!$C$26:$C$28,MATCH(D7,PARAMETRES!$B$26:$B$28,0)),0))",
+              "cached": null
+            },
+            {
+              "cell": "K8",
+              "formula": "=IF(B8=\"\",\"\",IFERROR(INDEX(PARAMETRES!$C$26:$C$28,MATCH(D8,PARAMETRES!$B$26:$B$28,0)),0))",
+              "cached": null
+            },
+            {
+              "cell": "K9",
+              "formula": "=IF(B9=\"\",\"\",IFERROR(INDEX(PARAMETRES!$C$26:$C$28,MATCH(D9,PARAMETRES!$B$26:$B$28,0)),0))",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",E#*K#)": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "L7",
+              "formula": "=IF(B7=\"\",\"\",E7*K7)",
+              "cached": null
+            },
+            {
+              "cell": "L8",
+              "formula": "=IF(B8=\"\",\"\",E8*K8)",
+              "cached": null
+            },
+            {
+              "cell": "L9",
+              "formula": "=IF(B9=\"\",\"\",E9*K9)",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",L#-H#)": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "M7",
+              "formula": "=IF(B7=\"\",\"\",L7-H7)",
+              "cached": null
+            },
+            {
+              "cell": "M8",
+              "formula": "=IF(B8=\"\",\"\",L8-H8)",
+              "cached": null
+            },
+            {
+              "cell": "M9",
+              "formula": "=IF(B9=\"\",\"\",L9-H9)",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",IF(L#>0,M#/L#,\"\"))": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "N7",
+              "formula": "=IF(B7=\"\",\"\",IF(L7>0,M7/L7,\"\"))",
+              "cached": null
+            },
+            {
+              "cell": "N8",
+              "formula": "=IF(B8=\"\",\"\",IF(L8>0,M8/L8,\"\"))",
+              "cached": null
+            },
+            {
+              "cell": "N9",
+              "formula": "=IF(B9=\"\",\"\",IF(L9>0,M9/L9,\"\"))",
+              "cached": null
+            }
+          ]
+        },
+        "=IF(B#=\"\",\"\",IF(E#=0,\"Aucune livraison\",IF(M#<0,\"Marge négative\",IF(N#<seuil_marge,\"Marge faible\",\"Rentable\"))))": {
+          "count": 300,
+          "examples": [
+            {
+              "cell": "O7",
+              "formula": "=IF(B7=\"\",\"\",IF(E7=0,\"Aucune livraison\",IF(M7<0,\"Marge négative\",IF(N7<seuil_marge,\"Marge faible\",\"Rentable\"))))",
+              "cached": null
+            },
+            {
+              "cell": "O8",
+              "formula": "=IF(B8=\"\",\"\",IF(E8=0,\"Aucune livraison\",IF(M8<0,\"Marge négative\",IF(N8<seuil_marge,\"Marge faible\",\"Rentable\"))))",
+              "cached": null
+            },
+            {
+              "cell": "O9",
+              "formula": "=IF(B9=\"\",\"\",IF(E9=0,\"Aucune livraison\",IF(M9<0,\"Marge négative\",IF(N9<seuil_marge,\"Marge faible\",\"Rentable\"))))",
+              "cached": null
+            }
+          ]
+        }
+      },
+      "sample_rows": [
+        {
+          "row": 2,
+          "cells": [
+            {
+              "col": "B",
+              "value": "MARGES ET COÛT MOYEN PONDÉRÉ (CMP) PAR PRODUCTEUR\nSOPROCACAM COOP-CA · Boulevard de la Liberté, Akwa – Douala · BP 10..."
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "cells": [
+            {
+              "col": "B",
+              "value": "Feuille 100 % calculée : ne rien saisir. CMP = achats ÷ kg nets livrés. Coût de revient = achats + coûts rattachés. M..."
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "cells": [
+            {
+              "col": "B",
+              "value": "TOTAL"
+            },
+            {
+              "col": "C",
+              "value": "PRODUCTEUR"
+            },
+            {
+              "col": "D",
+              "value": "PRODUIT PRINCIPAL"
+            },
+            {
+              "col": "E",
+              "formula": "=SUM(E7:E306)",
+              "cached": 0
+            },
+            {
+              "col": "F",
+              "formula": "=SUM(F7:F306)",
+              "cached": 0
+            },
+            {
+              "col": "G",
+              "formula": "=SUM(G7:G306)",
+              "cached": 0
+            },
+            {
+              "col": "H",
+              "formula": "=SUM(H7:H306)",
+              "cached": 0
+            },
+            {
+              "col": "I",
+              "formula": "=IF(E6>0,F6/E6,\"\")",
+              "cached": null
+            },
+            {
+              "col": "J",
+              "formula": "=IF(E6>0,H6/E6,\"\")",
+              "cached": null
+            },
+            {
+              "col": "K",
+              "value": "PRIX DE VENTE RÉF. (FCFA/kg)"
+            },
+            {
+              "col": "L",
+              "formula": "=SUM(L7:L306)",
+              "cached": 0
+            },
+            {
+              "col": "M",
+              "formula": "=SUM(M7:M306)",
+              "cached": 0
+            },
+            {
+              "col": "N",
+              "formula": "=IF(L6>0,M6/L6,\"\")",
+              "cached": null
+            },
+            {
+              "col": "O",
+              "value": "APPRÉCIATION"
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "cells": [
+            {
+              "col": "B",
+              "formula": "=IF(PRODUCTEURS!B6=\"\",\"\",PRODUCTEURS!B6)",
+              "cached": null
+            },
+            {
+              "col": "C",
+              "formula": "=IF(B7=\"\",\"\",PRODUCTEURS!C6)",
+              "cached": null
+            },
+            {
+              "col": "D",
+              "formula": "=IF(B7=\"\",\"\",PRODUCTEURS!I6&\"\")",
+              "cached": null
+            },
+            {
+              "col": "E",
+              "formula": "=IF(B7=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B7,LIVRAISONS!$J$6:$J$1005))",
+              "cached": null
+            },
+            {
+              "col": "F",
+              "formula": "=IF(B7=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B7,LIVRAISONS!$Q$6:$Q$1005))",
+              "cached": null
+            },
+            {
+              "col": "G",
+              "formula": "=IF(B7=\"\",\"\",SUMIF(COUTS!$D$6:$D$505,B7,COUTS!$G$6:$G$505))",
+              "cached": null
+            },
+            {
+              "col": "H",
+              "formula": "=IF(B7=\"\",\"\",F7+G7)",
+              "cached": null
+            },
+            {
+              "col": "I",
+              "formula": "=IF(B7=\"\",\"\",IF(E7>0,F7/E7,\"\"))",
+              "cached": null
+            },
+            {
+              "col": "J",
+              "formula": "=IF(B7=\"\",\"\",IF(E7>0,H7/E7,\"\"))",
+              "cached": null
+            },
+            {
+              "col": "K",
+              "formula": "=IF(B7=\"\",\"\",IFERROR(INDEX(PARAMETRES!$C$26:$C$28,MATCH(D7,PARAMETRES!$B$26:$B$28,0)),0))",
+              "cached": null
+            },
+            {
+              "col": "L",
+              "formula": "=IF(B7=\"\",\"\",E7*K7)",
+              "cached": null
+            },
+            {
+              "col": "M",
+              "formula": "=IF(B7=\"\",\"\",L7-H7)",
+              "cached": null
+            },
+            {
+              "col": "N",
+              "formula": "=IF(B7=\"\",\"\",IF(L7>0,M7/L7,\"\"))",
+              "cached": null
+            },
+            {
+              "col": "O",
+              "formula": "=IF(B7=\"\",\"\",IF(E7=0,\"Aucune livraison\",IF(M7<0,\"Marge négative\",IF(N7<seuil_marge,\"Marge faible\",\"Rentable\"))))",
+              "cached": null
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "cells": [
+            {
+              "col": "B",
+              "formula": "=IF(PRODUCTEURS!B7=\"\",\"\",PRODUCTEURS!B7)",
+              "cached": null
+            },
+            {
+              "col": "C",
+              "formula": "=IF(B8=\"\",\"\",PRODUCTEURS!C7)",
+              "cached": null
+            },
+            {
+              "col": "D",
+              "formula": "=IF(B8=\"\",\"\",PRODUCTEURS!I7&\"\")",
+              "cached": null
+            },
+            {
+              "col": "E",
+              "formula": "=IF(B8=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B8,LIVRAISONS!$J$6:$J$1005))",
+              "cached": null
+            },
+            {
+              "col": "F",
+              "formula": "=IF(B8=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B8,LIVRAISONS!$Q$6:$Q$1005))",
+              "cached": null
+            },
+            {
+              "col": "G",
+              "formula": "=IF(B8=\"\",\"\",SUMIF(COUTS!$D$6:$D$505,B8,COUTS!$G$6:$G$505))",
+              "cached": null
+            },
+            {
+              "col": "H",
+              "formula": "=IF(B8=\"\",\"\",F8+G8)",
+              "cached": null
+            },
+            {
+              "col": "I",
+              "formula": "=IF(B8=\"\",\"\",IF(E8>0,F8/E8,\"\"))",
+              "cached": null
+            },
+            {
+              "col": "J",
+              "formula": "=IF(B8=\"\",\"\",IF(E8>0,H8/E8,\"\"))",
+              "cached": null
+            },
+            {
+              "col": "K",
+              "formula": "=IF(B8=\"\",\"\",IFERROR(INDEX(PARAMETRES!$C$26:$C$28,MATCH(D8,PARAMETRES!$B$26:$B$28,0)),0))",
+              "cached": null
+            },
+            {
+              "col": "L",
+              "formula": "=IF(B8=\"\",\"\",E8*K8)",
+              "cached": null
+            },
+            {
+              "col": "M",
+              "formula": "=IF(B8=\"\",\"\",L8-H8)",
+              "cached": null
+            },
+            {
+              "col": "N",
+              "formula": "=IF(B8=\"\",\"\",IF(L8>0,M8/L8,\"\"))",
+              "cached": null
+            },
+            {
+              "col": "O",
+              "formula": "=IF(B8=\"\",\"\",IF(E8=0,\"Aucune livraison\",IF(M8<0,\"Marge négative\",IF(N8<seuil_marge,\"Marge faible\",\"Rentable\"))))",
+              "cached": null
+            }
+          ]
+        }
+      ],
+      "non_empty_cells_in_row1_3": []
+    },
+    "TABLEAU DE BORD": {
+      "title": "TABLEAU DE BORD",
+      "dimensions": "B2:M50",
+      "max_row": 50,
+      "max_col": 13,
+      "merged_cells": [
+        "B11:D11",
+        "B2:M2",
+        "E10:G10",
+        "D18:M18",
+        "E9:G9",
+        "D15:M15",
+        "B13:M13",
+        "H11:J11",
+        "H7:J7",
+        "E6:G6",
+        "D14:M14",
+        "B10:D10",
+        "E11:G11",
+        "B9:D9",
+        "E7:G7",
+        "B6:D6",
+        "K7:M7",
+        "B5:D5",
+        "K10:M10",
+        "K6:M6",
+        "B20:M20",
+        "H5:J5",
+        "B7:D7",
+        "B4:M4",
+        "H10:J10",
+        "K9:M9",
+        "E5:G5",
+        "K5:M5",
+        "D17:M17",
+        "H9:J9",
+        "D16:M16",
+        "K11:M11",
+        "H6:J6"
+      ],
+      "freeze_panes": null,
+      "data_validations": [],
+      "conditional_formatting": [],
+      "formulas": {
+        "=COUNTA(PRODUCTEURS!B#:B#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "B6",
+              "formula": "=COUNTA(PRODUCTEURS!B6:B305)",
+              "cached": 0
+            }
+          ]
+        },
+        "=SUM(PARCELLES!F#:F#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "E6",
+              "formula": "=SUM(PARCELLES!F6:F605)",
+              "cached": 0
+            }
+          ]
+        },
+        "=SUM(LIVRAISONS!J#:J#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "H6",
+              "formula": "=SUM(LIVRAISONS!J6:J1005)",
+              "cached": 0
+            }
+          ]
+        },
+        "=IF(MARGES!E#>0,MARGES!F#/MARGES!E#,0)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "K6",
+              "formula": "=IF(MARGES!E6>0,MARGES!F6/MARGES!E6,0)",
+              "cached": 0
+            }
+          ]
+        },
+        "=COUNTIF(PRODUCTEURS!T#:T#,\"Qualifié\")&\" qualifié(s) · \"&IF(COUNTA(PRODUCTEURS!B#:B#)=0,0,ROUND(100*COUNTIF(PRODUCTEURS!T#:T#,\"Qualifié\")/COUNTA(PRODUCTEURS!B#:B#),0))&\" %\"": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "B7",
+              "formula": "=COUNTIF(PRODUCTEURS!T6:T305,\"Qualifié\")&\" qualifié(s) · \"&IF(COUNTA(PRODUCTEURS!B6:B305)=0,0,ROUND(100*COUNTIF(PRODUCTEURS!T6:T305,\"Qualifié\")/COUNTA(PRODUCTEURS!B6:B305),0))&\" %\"",
+              "cached": "0 qualifié(s) · 0 %"
+            }
+          ]
+        },
+        "=COUNTA(PARCELLES!B#:B#)&\" parcelle(s) · \"&COUNTIF(PARCELLES!I#:I#,\"OK\")&\" géolocalisée(s)\"": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "E7",
+              "formula": "=COUNTA(PARCELLES!B6:B605)&\" parcelle(s) · \"&COUNTIF(PARCELLES!I6:I605,\"OK\")&\" géolocalisée(s)\"",
+              "cached": "0 parcelle(s) · 0 géolocalisée(s)"
+            }
+          ]
+        },
+        "=COUNTA(LIVRAISONS!B#:B#)&\" lot(s) reçu(s)\"": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "H7",
+              "formula": "=COUNTA(LIVRAISONS!B6:B1005)&\" lot(s) reçu(s)\"",
+              "cached": "0 lot(s) reçu(s)"
+            }
+          ]
+        },
+        "=\"Coût de revient : \"&TEXT(IF(MARGES!E#>0,MARGES!H#/MARGES!E#,0),\"#,##0\")&\" FCFA/kg\"": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "K7",
+              "formula": "=\"Coût de revient : \"&TEXT(IF(MARGES!E6>0,MARGES!H6/MARGES!E6,0),\"#,##0\")&\" FCFA/kg\"",
+              "cached": "Coût de revient : 0 FCFA/kg"
+            }
+          ]
+        },
+        "=IF(COUNTA(LIVRAISONS!B#:B#)=0,0,COUNTIF(LIVRAISONS!N#:N#,\"Refus*\")/COUNTA(LIVRAISONS!B#:B#))": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "B10",
+              "formula": "=IF(COUNTA(LIVRAISONS!B6:B1005)=0,0,COUNTIF(LIVRAISONS!N6:N1005,\"Refus*\")/COUNTA(LIVRAISONS!B6:B1005))",
+              "cached": 0
+            }
+          ]
+        },
+        "=MARGES!M#": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "E10",
+              "formula": "=MARGES!M6",
+              "cached": 0
+            }
+          ]
+        },
+        "=COUNT(JOURNAL!C#:C#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "H10",
+              "formula": "=COUNT(JOURNAL!C6:C1005)",
+              "cached": 0
+            }
+          ]
+        },
+        "=COUNTIF(PRODUCTEURS!T#:T#,\"À compléter\")+COUNTIF(PRODUCTEURS!T#:T#,\"Non qualifié\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "K10",
+              "formula": "=COUNTIF(PRODUCTEURS!T6:T305,\"À compléter\")+COUNTIF(PRODUCTEURS!T6:T305,\"Non qualifié\")",
+              "cached": 0
+            }
+          ]
+        },
+        "=COUNTIF(LIVRAISONS!N#:N#,\"Refus*\")&\" refusé(s) sur \"&COUNTA(LIVRAISONS!B#:B#)": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "B11",
+              "formula": "=COUNTIF(LIVRAISONS!N6:N1005,\"Refus*\")&\" refusé(s) sur \"&COUNTA(LIVRAISONS!B6:B1005)",
+              "cached": "0 refusé(s) sur 0"
+            }
+          ]
+        },
+        "=\"Taux de marge : \"&TEXT(IF(MARGES!L#>0,MARGES!M#/MARGES!L#,0),\"0.0%\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "E11",
+              "formula": "=\"Taux de marge : \"&TEXT(IF(MARGES!L6>0,MARGES!M6/MARGES!L6,0),\"0.0%\")",
+              "cached": "Taux de marge : 0.0%"
+            }
+          ]
+        },
+        "=IF(COUNT(JOURNAL!C#:C#)=0,\"Aucune saisie\",\"Dernière : \"&TEXT(MAX(JOURNAL!C#:C#),\"dd/mm/yyyy\"))": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "H11",
+              "formula": "=IF(COUNT(JOURNAL!C6:C1005)=0,\"Aucune saisie\",\"Dernière : \"&TEXT(MAX(JOURNAL!C6:C1005),\"dd/mm/yyyy\"))",
+              "cached": "Aucune saisie"
+            }
+          ]
+        },
+        "=COUNTIF(PRODUCTEURS!T#:T#,\"Non qualifié\")&\" non qualifié(s)\"": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "K11",
+              "formula": "=COUNTIF(PRODUCTEURS!T6:T305,\"Non qualifié\")&\" non qualifié(s)\"",
+              "cached": "0 non qualifié(s)"
+            }
+          ]
+        },
+        "=IF(COUNTIF(PRODUCTEURS!T#:T#,\"Non qualifié\")=0,\"✔ Aucun producteur non qualifié\",COUNTIF(PRODUCTEURS!T#:T#,\"Non qualifié\")&\" producteur(s) non qualifié(s) — Compléter les fiches avant d'acheter\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "D14",
+              "formula": "=IF(COUNTIF(PRODUCTEURS!T6:T305,\"Non qualifié\")=0,\"✔ Aucun producteur non qualifié\",COUNTIF(PRODUCTEURS!T6:T305,\"Non qualifié\")&\" producteur(s) non qualifié(s) — Compléter les fiches avant d'acheter\")",
+              "cached": "✔ Aucun producteur non qualifié"
+            }
+          ]
+        },
+        "=IF(COUNTIF(PARCELLES!I#:I#,\"À géolocaliser\")+COUNTIF(PARCELLES!I#:I#,\"Hors Cameroun\")=0,\"✔ Toutes les parcelles sont géolocalisées\",COUNTIF(PARCELLES!I#:I#,\"À géolocaliser\")+COUNTIF(PARCELLES!I#:I#,\"Hors Cameroun\")&\" parcelle(s) sans GPS valide — Relever les coordonnées\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "D15",
+              "formula": "=IF(COUNTIF(PARCELLES!I6:I605,\"À géolocaliser\")+COUNTIF(PARCELLES!I6:I605,\"Hors Cameroun\")=0,\"✔ Toutes les parcelles sont géolocalisées\",COUNTIF(PARCELLES!I6:I605,\"À géolocaliser\")+COUNTIF(PARCELLES!I6:I605,\"Hors Cameroun\")&\" parcelle(s) sans GPS valide — Relever les coordonnées\")",
+              "cached": "✔ Toutes les parcelles sont géolocalisées"
+            }
+          ]
+        },
+        "=IF(COUNTIF(LIVRAISONS!N#:N#,\"Refus*\")+COUNTIF(LIVRAISONS!N#:N#,\"À contrôler\")=0,\"✔ Aucun lot refusé ni à contrôler\",COUNTIF(LIVRAISONS!N#:N#,\"Refus*\")&\" lot(s) refusé(s) · \"&COUNTIF(LIVRAISONS!N#:N#,\"À contrôler\")&\" à contrôler — Traiter avant l'expédition\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "D16",
+              "formula": "=IF(COUNTIF(LIVRAISONS!N6:N1005,\"Refus*\")+COUNTIF(LIVRAISONS!N6:N1005,\"À contrôler\")=0,\"✔ Aucun lot refusé ni à contrôler\",COUNTIF(LIVRAISONS!N6:N1005,\"Refus*\")&\" lot(s) refusé(s) · \"&COUNTIF(LIVRAISONS!N6:N1005,\"À contrôler\")&\" à contrôler — Traiter avant l'expédition\")",
+              "cached": "✔ Aucun lot refusé ni à contrôler"
+            }
+          ]
+        },
+        "=IF(COUNTIF(MARGES!O#:O#,\"Marge négative\")=0,\"✔ Aucune marge négative\",COUNTIF(MARGES!O#:O#,\"Marge négative\")&\" producteur(s) à marge négative — Revoir prix d'achat et coûts\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "D17",
+              "formula": "=IF(COUNTIF(MARGES!O7:O306,\"Marge négative\")=0,\"✔ Aucune marge négative\",COUNTIF(MARGES!O7:O306,\"Marge négative\")&\" producteur(s) à marge négative — Revoir prix d'achat et coûts\")",
+              "cached": "✔ Aucune marge négative"
+            }
+          ]
+        },
+        "=IF(JOURNAL!G#=0,\"✔ Toutes les interventions sont cohérentes\",JOURNAL!G#&\" intervention(s) à vérifier (parcelle inconnue ou différente du producteur)\")": {
+          "count": 1,
+          "examples": [
+            {
+              "cell": "D18",
+              "formula": "=IF(JOURNAL!G3=0,\"✔ Toutes les interventions sont cohérentes\",JOURNAL!G3&\" intervention(s) à vérifier (parcelle inconnue ou différente du producteur)\")",
+              "cached": "✔ Toutes les interventions sont cohérentes"
+            }
+          ]
+        },
+        "=COUNTIF(PRODUCTEURS!$T$#:$T$#,B#)": {
+          "count": 3,
+          "examples": [
+            {
+              "cell": "C47",
+              "formula": "=COUNTIF(PRODUCTEURS!$T$6:$T$305,B47)",
+              "cached": 0
+            },
+            {
+              "cell": "C48",
+              "formula": "=COUNTIF(PRODUCTEURS!$T$6:$T$305,B48)",
+              "cached": 0
+            },
+            {
+              "cell": "C49",
+              "formula": "=COUNTIF(PRODUCTEURS!$T$6:$T$305,B49)",
+              "cached": 0
+            }
+          ]
+        },
+        "=COUNTIF(LIVRAISONS!$N$#:$N$#,E#)": {
+          "count": 4,
+          "examples": [
+            {
+              "cell": "F47",
+              "formula": "=COUNTIF(LIVRAISONS!$N$6:$N$1005,E47)",
+              "cached": 0
+            },
+            {
+              "cell": "F48",
+              "formula": "=COUNTIF(LIVRAISONS!$N$6:$N$1005,E48)",
+              "cached": 0
+            },
+            {
+              "cell": "F49",
+              "formula": "=COUNTIF(LIVRAISONS!$N$6:$N$1005,E49)",
+              "cached": 0
+            }
+          ]
+        },
+        "=SUMIF(LIVRAISONS!$G$#:$G$#,H#,LIVRAISONS!$J$#:$J$#)": {
+          "count": 3,
+          "examples": [
+            {
+              "cell": "I47",
+              "formula": "=SUMIF(LIVRAISONS!$G$6:$G$1005,H47,LIVRAISONS!$J$6:$J$1005)",
+              "cached": 0
+            },
+            {
+              "cell": "I48",
+              "formula": "=SUMIF(LIVRAISONS!$G$6:$G$1005,H48,LIVRAISONS!$J$6:$J$1005)",
+              "cached": 0
+            },
+            {
+              "cell": "I49",
+              "formula": "=SUMIF(LIVRAISONS!$G$6:$G$1005,H49,LIVRAISONS!$J$6:$J$1005)",
+              "cached": 0
+            }
+          ]
+        }
+      },
+      "sample_rows": [
+        {
+          "row": 2,
+          "cells": [
+            {
+              "col": "B",
+              "value": "TABLEAU DE BORD — CAMPAGNE EN COURS\nSOPROCACAM COOP-CA · Boulevard de la Liberté, Akwa – Douala · BP 1030 · Tél. : +2..."
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "cells": [
+            {
+              "col": "B",
+              "value": "── L'ESSENTIEL DE LA CAMPAGNE"
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "cells": [
+            {
+              "col": "B",
+              "value": "PRODUCTEURS ENREGISTRÉS"
+            },
+            {
+              "col": "E",
+              "value": "SUPERFICIE CARTOGRAPHIÉE (ha)"
+            },
+            {
+              "col": "H",
+              "value": "KG NETS LIVRÉS"
+            },
+            {
+              "col": "K",
+              "value": "CMP D'ACHAT (FCFA / kg)"
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "cells": [
+            {
+              "col": "B",
+              "formula": "=COUNTA(PRODUCTEURS!B6:B305)",
+              "cached": 0
+            },
+            {
+              "col": "E",
+              "formula": "=SUM(PARCELLES!F6:F605)",
+              "cached": 0
+            },
+            {
+              "col": "H",
+              "formula": "=SUM(LIVRAISONS!J6:J1005)",
+              "cached": 0
+            },
+            {
+              "col": "K",
+              "formula": "=IF(MARGES!E6>0,MARGES!F6/MARGES!E6,0)",
+              "cached": 0
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "cells": [
+            {
+              "col": "B",
+              "formula": "=COUNTIF(PRODUCTEURS!T6:T305,\"Qualifié\")&\" qualifié(s) · \"&IF(COUNTA(PRODUCTEURS!B6:B305)=0,0,ROUND(100*COUNTIF(PRODUCTEURS!T6:T305,\"Qualifié\")/COUNTA(PRODUCTEURS!B6:B305),0))&\" %\"",
+              "cached": "0 qualifié(s) · 0 %"
+            },
+            {
+              "col": "E",
+              "formula": "=COUNTA(PARCELLES!B6:B605)&\" parcelle(s) · \"&COUNTIF(PARCELLES!I6:I605,\"OK\")&\" géolocalisée(s)\"",
+              "cached": "0 parcelle(s) · 0 géolocalisée(s)"
+            },
+            {
+              "col": "H",
+              "formula": "=COUNTA(LIVRAISONS!B6:B1005)&\" lot(s) reçu(s)\"",
+              "cached": "0 lot(s) reçu(s)"
+            },
+            {
+              "col": "K",
+              "formula": "=\"Coût de revient : \"&TEXT(IF(MARGES!E6>0,MARGES!H6/MARGES!E6,0),\"#,##0\")&\" FCFA/kg\"",
+              "cached": "Coût de revient : 0 FCFA/kg"
+            }
+          ]
+        }
+      ],
+      "non_empty_cells_in_row1_3": []
+    },
+    "GUIDE": {
+      "title": "GUIDE",
+      "dimensions": "B2:C31",
+      "max_row": 31,
+      "max_col": 3,
+      "merged_cells": [
+        "B2:C2",
+        "B19:C19",
+        "B10:C10",
+        "B14:C14",
+        "B27:C27",
+        "B4:C4"
+      ],
+      "freeze_panes": null,
+      "data_validations": [],
+      "conditional_formatting": [],
+      "formulas": {},
+      "sample_rows": [
+        {
+          "row": 2,
+          "cells": [
+            {
+              "col": "B",
+              "value": "GUIDE — FICHES QUALITÉ & TRAÇABILITÉ\nSOPROCACAM COOP-CA · Boulevard de la Liberté, Akwa – Douala · BP 1030 · Tél. : +..."
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "cells": [
+            {
+              "col": "B",
+              "value": "LES SOLUTIONS NUMÉRIQUES DE SOPROCACAM"
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "cells": [
+            {
+              "col": "B",
+              "value": "Application de fiches (ce classeur)"
+            },
+            {
+              "col": "C",
+              "value": "Qualification des producteurs, cartographie des parcelles, journal du champ, registre des lots, coûts et marges. Aucu..."
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "cells": [
+            {
+              "col": "B",
+              "value": "Tableau de bord (BI)"
+            },
+            {
+              "col": "C",
+              "value": "Feuille TABLEAU DE BORD : chiffres clés, alertes et graphiques de campagne, mis à jour automatiquement."
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "cells": [
+            {
+              "col": "B",
+              "value": "Logiciel de gestion"
+            },
+            {
+              "col": "C",
+              "value": "Le Progiciel de gestion des achats bord-champ SOPROCACAM gère les pesées, paiements, avances, fonds pisteurs, ventes ..."
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "cells": [
+            {
+              "col": "B",
+              "value": "Portail web"
+            },
+            {
+              "col": "C",
+              "value": "Non inclus dans ce classeur. Extension possible : consultation en ligne des fiches par les producteurs, acheteurs ou ..."
+            }
+          ]
+        }
+      ],
+      "non_empty_cells_in_row1_3": []
+    }
+  },
+  "defined_names": {
+    "seuil_qualifie": "PARAMETRES!$C$18",
+    "seuil_complete": "PARAMETRES!$C$19",
+    "hum_cacao": "PARAMETRES!$C$20",
+    "hum_cafe": "PARAMETRES!$C$21",
+    "seuil_marge": "PARAMETRES!$C$22"
+  }
+}
