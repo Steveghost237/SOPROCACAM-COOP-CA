@@ -108,7 +108,9 @@ if ($method === 'PUT') {
     }
     // Never allow demoting/deactivating the last active admin
     if ($code['role'] === 'admin' && ($role !== 'admin' || !$active)) {
-        $admins = (int)$pdo->query("SELECT COUNT(*) FROM ep_access_codes WHERE workspace_id = '$ws' AND role = 'admin' AND active = 1")->fetchColumn();
+        $q = $pdo->prepare("SELECT COUNT(*) FROM ep_access_codes WHERE workspace_id = ? AND role = 'admin' AND active = 1");
+        $q->execute([$ws]);
+        $admins = (int)$q->fetchColumn();
         if ($admins <= 1) {
             ep_json(422, ['error' => 'Impossible : c’est le dernier compte administrateur actif']);
             exit;

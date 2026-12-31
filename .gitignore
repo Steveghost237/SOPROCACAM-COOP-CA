@@ -1,2 +1,5 @@
 .vercel
 .env*
+
+# Espace Pro server config (MySQL credentials) — never commit
+api/espace-pro/config.php

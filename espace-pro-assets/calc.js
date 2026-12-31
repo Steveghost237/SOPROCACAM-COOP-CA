@@ -394,6 +394,11 @@
     var caTtc = sum(ventes, function (v) { return num(v.montant_ttc); });
     var totalCharges = sum(charges, function (c) { return num(c.montant); });
 
+    // Stock is cumulative since the beginning of time, not limited to the period
+    function upToEnd(d) { return typeof d === 'string' && d <= end; }
+    var cumulAchetes = sum(computed.pesees.filter(function (p) { return upToEnd(p.date) && p.controle === 'OK'; }), function (p) { return num(p.poids_net); });
+    var cumulVendus = sum(computed.ventes.filter(function (v) { return upToEnd(v.date) && v.controle === 'OK' && v.statut_paiement !== 'Annulée'; }), function (v) { return num(v.poids_livre); });
+
     var objectif = num(((settings || {}).objectifs || {}).objectif_achat_kg);
     var mmTypes = {};
     (((settings || {}).lists || {}).moyens_paiement || []).forEach(function (m) { mmTypes[m.nom] = m.type; });
@@ -436,7 +441,7 @@
       reste_a_payer: montantAchats - payeProducteurs,
       avances_accordees: avancesAccordees,
       kg_vendus: kgVendus,
-      stock_kg: kgAchetes - kgVendus,
+      stock_kg: cumulAchetes - cumulVendus,
       ca_ttc: caTtc,
       marge_brute: caTtc - montantAchats,
       total_charges: totalCharges,
