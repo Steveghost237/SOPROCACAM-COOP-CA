@@ -1,0 +1,884 @@
+{
+ "settings": {
+  "identity": {
+   "structure": "SOPROCACAM COOP-CA",
+   "responsable": "La Direction",
+   "ville": "Douala",
+   "adresse": "Boulevard de la Liberté, Akwa – BP 1030",
+   "telephone": "+237 673 33 01 01 / 696 88 63 30",
+   "email": "info@soprocacam.com / soprocacam@gmail.com",
+   "site": "www.soprocacam.com",
+   "niu": "M052517855075A",
+   "rccm": "25/066/CMR/CE/10/051/CCA/032004/032004000",
+   "campagne": "2026/2027",
+   "monnaie": "FCFA"
+  },
+  "thresholds": {
+   "score_qualifie": 0.75,
+   "score_a_completer": 0.5,
+   "humidite_cacao": 7.5,
+   "humidite_cafe": 12.5,
+   "marge_min": 0.1
+  },
+  "prix_reference": {
+   "Cacao": 1450,
+   "Café Robusta": 1100,
+   "Café Arabica": 1800
+  },
+  "lists": {
+   "cultures": [
+    "Cacao",
+    "Café Robusta",
+    "Café Arabica"
+   ],
+   "zones": [
+    "Mbalmayo",
+    "Bokito",
+    "Ebolowa",
+    "Obala",
+    "Bafia"
+   ],
+   "statuts_fonciers": [
+    "Propriétaire",
+    "Héritage familial",
+    "Location",
+    "Métayage",
+    "Autre"
+   ],
+   "activites": [
+    "Désherbage",
+    "Taille",
+    "Fertilisation",
+    "Traitement phytosanitaire",
+    "Récolte",
+    "Écabossage",
+    "Fermentation",
+    "Séchage",
+    "Visite / conseil agent",
+    "Autre"
+   ],
+   "unites": [
+    "kg",
+    "L",
+    "sac",
+    "g",
+    "jour"
+   ],
+   "grades": [
+    "Grade I",
+    "Grade II",
+    "Hors standard"
+   ],
+   "categories_couts": [
+    "Transport",
+    "Sacs et emballages",
+    "Main-d'œuvre",
+    "Fermentation / séchage",
+    "Taxes et frais",
+    "Autres"
+   ],
+   "certifications": [
+    "Aucune",
+    "Rainforest Alliance",
+    "UTZ",
+    "Bio",
+    "Fairtrade",
+    "Autre"
+   ]
+  }
+ },
+ "sheets": {
+  "producteurs": [
+   {
+    "input": {
+     "code": "PR-001",
+     "nom_prenoms": "MBARGA Joseph",
+     "sexe": "M",
+     "village_zone": "Mbalmayo",
+     "telephone": "+237 677 00 00 01",
+     "n_cni": "112233441",
+     "groupement": "GIC Espoir",
+     "culture_principale": "Cacao",
+     "certification": "Rainforest Alliance",
+     "identite_verifiee": "Oui",
+     "parcelles_geolocalisees": "Oui",
+     "zero_deforestation": "Oui",
+     "pas_travail_enfants": "Oui",
+     "post_recolte_conforme": "Oui",
+     "contrat_adhesion_signe": "Oui",
+     "formation_recue": "Oui",
+     "livraisons_tracees": "Oui",
+     "derniere_visite": "2026-10-05",
+     "agent": "Agent A"
+    },
+    "expected": {
+     "score": 1,
+     "statut": "Qualifié",
+     "nb_parcelles": 2,
+     "superficie_ha": 5.5,
+     "kg_livres": 1373
+    }
+   },
+   {
+    "input": {
+     "code": "PR-002",
+     "nom_prenoms": "NGONO Marie-Thérèse",
+     "sexe": "F",
+     "village_zone": "Bokito",
+     "telephone": "+237 677 00 00 02",
+     "n_cni": "112233442",
+     "groupement": "GIC Espoir",
+     "culture_principale": "Cacao",
+     "certification": "Aucune",
+     "identite_verifiee": "Oui",
+     "parcelles_geolocalisees": "Oui",
+     "zero_deforestation": "Oui",
+     "pas_travail_enfants": "Oui",
+     "post_recolte_conforme": "Oui",
+     "contrat_adhesion_signe": "Oui",
+     "formation_recue": "Non",
+     "livraisons_tracees": "Oui",
+     "derniere_visite": "2026-10-07",
+     "agent": "Agent A"
+    },
+    "expected": {
+     "score": 0.875,
+     "statut": "Qualifié",
+     "nb_parcelles": 1,
+     "superficie_ha": 4,
+     "kg_livres": 707
+    }
+   },
+   {
+    "input": {
+     "code": "PR-003",
+     "nom_prenoms": "ATANGANA Paul",
+     "sexe": "M",
+     "village_zone": "Ebolowa",
+     "telephone": "+237 677 00 00 03",
+     "n_cni": "112233443",
+     "groupement": "Coop Union",
+     "culture_principale": "Cacao",
+     "certification": "UTZ",
+     "identite_verifiee": "Oui",
+     "parcelles_geolocalisees": "Oui",
+     "zero_deforestation": "Oui",
+     "pas_travail_enfants": "Oui",
+     "post_recolte_conforme": "Non",
+     "contrat_adhesion_signe": "Oui",
+     "formation_recue": "Non",
+     "livraisons_tracees": "Non",
+     "derniere_visite": "2026-10-09",
+     "agent": "Agent B"
+    },
+    "expected": {
+     "score": 0.625,
+     "statut": "À compléter",
+     "nb_parcelles": 1,
+     "superficie_ha": 5.2,
+     "kg_livres": 925
+    }
+   },
+   {
+    "input": {
+     "code": "PR-004",
+     "nom_prenoms": "EKANI Sylvie",
+     "sexe": "F",
+     "village_zone": "Obala",
+     "telephone": "+237 677 00 00 04",
+     "n_cni": "112233444",
+     "groupement": "Coop Union",
+     "culture_principale": "Café Robusta",
+     "certification": "Aucune",
+     "identite_verifiee": "Oui",
+     "parcelles_geolocalisees": "Oui",
+     "zero_deforestation": "Oui",
+     "pas_travail_enfants": "Oui",
+     "post_recolte_conforme": "Oui",
+     "contrat_adhesion_signe": "Oui",
+     "formation_recue": "Oui",
+     "livraisons_tracees": "Non",
+     "derniere_visite": "2026-10-12",
+     "agent": "Agent B"
+    },
+    "expected": {
+     "score": 0.875,
+     "statut": "Qualifié",
+     "nb_parcelles": 1,
+     "superficie_ha": 1.8,
+     "kg_livres": 518
+    }
+   },
+   {
+    "input": {
+     "code": "PR-005",
+     "nom_prenoms": "ESSOMBA Pierre",
+     "sexe": "M",
+     "village_zone": "Bafia",
+     "telephone": "+237 677 00 00 05",
+     "n_cni": "112233445",
+     "groupement": "GIC Espoir",
+     "culture_principale": "Café Robusta",
+     "certification": "Bio",
+     "identite_verifiee": "Oui",
+     "parcelles_geolocalisees": "Non",
+     "zero_deforestation": "Non",
+     "pas_travail_enfants": "Non",
+     "post_recolte_conforme": "Non",
+     "contrat_adhesion_signe": "Non",
+     "formation_recue": "Non",
+     "livraisons_tracees": "Non",
+     "derniere_visite": "2026-10-14",
+     "agent": "Agent B"
+    },
+    "expected": {
+     "score": 0.125,
+     "statut": "Non qualifié",
+     "nb_parcelles": 1,
+     "superficie_ha": 2.5,
+     "kg_livres": 298
+    }
+   },
+   {
+    "input": {
+     "code": "PR-006",
+     "nom_prenoms": "ABENA Clarisse",
+     "sexe": "F",
+     "village_zone": "Mbalmayo",
+     "telephone": "+237 677 00 00 06",
+     "n_cni": "112233446",
+     "groupement": "Coop Union",
+     "culture_principale": "Cacao",
+     "certification": "Fairtrade",
+     "identite_verifiee": "Oui",
+     "parcelles_geolocalisees": "Oui",
+     "zero_deforestation": "Oui",
+     "pas_travail_enfants": "Oui",
+     "post_recolte_conforme": "Oui",
+     "contrat_adhesion_signe": "Oui",
+     "formation_recue": "Oui",
+     "livraisons_tracees": "Oui",
+     "derniere_visite": "2026-10-15",
+     "agent": "Agent A"
+    },
+    "expected": {
+     "score": 1,
+     "statut": "Qualifié",
+     "nb_parcelles": 2,
+     "superficie_ha": 4.5,
+     "kg_livres": 1045
+    }
+   }
+  ],
+  "parcelles": [
+   {
+    "input": {
+     "code": "PA-001",
+     "code_producteur": "PR-001",
+     "culture": "Cacao",
+     "superficie_ha": 3.5,
+     "latitude": 3.52,
+     "longitude": 11.5,
+     "annee_plantation": 2012,
+     "statut_foncier": "Propriétaire",
+     "foret_classee": "Non",
+     "date_leve_gps": "2026-09-20",
+     "observations": null
+    },
+    "expected": {
+     "producteur": "MBARGA Joseph",
+     "controle_gps": "OK"
+    }
+   },
+   {
+    "input": {
+     "code": "PA-002",
+     "code_producteur": "PR-001",
+     "culture": "Cacao",
+     "superficie_ha": 2,
+     "latitude": 3.526,
+     "longitude": 11.51,
+     "annee_plantation": 2016,
+     "statut_foncier": "Propriétaire",
+     "foret_classee": "Non",
+     "date_leve_gps": "2026-09-20",
+     "observations": null
+    },
+    "expected": {
+     "producteur": "MBARGA Joseph",
+     "controle_gps": "OK"
+    }
+   },
+   {
+    "input": {
+     "code": "PA-003",
+     "code_producteur": "PR-002",
+     "culture": "Cacao",
+     "superficie_ha": 4,
+     "latitude": 4.58,
+     "longitude": 11.12,
+     "annee_plantation": 2009,
+     "statut_foncier": "Héritage familial",
+     "foret_classee": "Non",
+     "date_leve_gps": "2026-09-20",
+     "observations": null
+    },
+    "expected": {
+     "producteur": "NGONO Marie-Thérèse",
+     "controle_gps": "OK"
+    }
+   },
+   {
+    "input": {
+     "code": "PA-004",
+     "code_producteur": "PR-003",
+     "culture": "Cacao",
+     "superficie_ha": 5.2,
+     "latitude": 2.9,
+     "longitude": 11.15,
+     "annee_plantation": 2005,
+     "statut_foncier": "Propriétaire",
+     "foret_classee": "Oui",
+     "date_leve_gps": "2026-09-20",
+     "observations": null
+    },
+    "expected": {
+     "producteur": "ATANGANA Paul",
+     "controle_gps": "OK"
+    }
+   },
+   {
+    "input": {
+     "code": "PA-005",
+     "code_producteur": "PR-004",
+     "culture": "Café Robusta",
+     "superficie_ha": 1.8,
+     "latitude": 4.17,
+     "longitude": 11.53,
+     "annee_plantation": 2014,
+     "statut_foncier": "Location",
+     "foret_classee": "Non",
+     "date_leve_gps": "2026-09-20",
+     "observations": null
+    },
+    "expected": {
+     "producteur": "EKANI Sylvie",
+     "controle_gps": "OK"
+    }
+   },
+   {
+    "input": {
+     "code": "PA-006",
+     "code_producteur": "PR-005",
+     "culture": "Café Robusta",
+     "superficie_ha": 2.5,
+     "latitude": null,
+     "longitude": null,
+     "annee_plantation": 2018,
+     "statut_foncier": "Propriétaire",
+     "foret_classee": "Non",
+     "date_leve_gps": null,
+     "observations": null
+    },
+    "expected": {
+     "producteur": "ESSOMBA Pierre",
+     "controle_gps": "À géolocaliser"
+    }
+   },
+   {
+    "input": {
+     "code": "PA-007",
+     "code_producteur": "PR-006",
+     "culture": "Cacao",
+     "superficie_ha": 3,
+     "latitude": 3.54,
+     "longitude": 11.48,
+     "annee_plantation": 2011,
+     "statut_foncier": "Propriétaire",
+     "foret_classee": "Non",
+     "date_leve_gps": "2026-09-20",
+     "observations": null
+    },
+    "expected": {
+     "producteur": "ABENA Clarisse",
+     "controle_gps": "OK"
+    }
+   },
+   {
+    "input": {
+     "code": "PA-008",
+     "code_producteur": "PR-006",
+     "culture": "Cacao",
+     "superficie_ha": 1.5,
+     "latitude": 3.545,
+     "longitude": 11.49,
+     "annee_plantation": 2019,
+     "statut_foncier": "Propriétaire",
+     "foret_classee": "Non",
+     "date_leve_gps": "2026-09-20",
+     "observations": null
+    },
+    "expected": {
+     "producteur": "ABENA Clarisse",
+     "controle_gps": "OK"
+    }
+   }
+  ],
+  "journal": [
+   {
+    "input": {
+     "numero": "JC-0001",
+     "date": "2026-09-22",
+     "code_producteur": "PR-001",
+     "code_parcelle": "PA-001",
+     "activite": "Désherbage",
+     "intrant_produit": null,
+     "quantite": null,
+     "unite": null,
+     "main_oeuvre": 3,
+     "observations": "Entretien avant récolte",
+     "agent": null
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "JC-0002",
+     "date": "2026-09-24",
+     "code_producteur": "PR-001",
+     "code_parcelle": "PA-002",
+     "activite": "Traitement phytosanitaire",
+     "intrant_produit": "Fongicide",
+     "quantite": 4,
+     "unite": "L",
+     "main_oeuvre": 2,
+     "observations": "Application homologuée",
+     "agent": null
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "JC-0003",
+     "date": "2026-09-30",
+     "code_producteur": "PR-002",
+     "code_parcelle": "PA-003",
+     "activite": "Récolte",
+     "intrant_produit": null,
+     "quantite": null,
+     "unite": null,
+     "main_oeuvre": 4,
+     "observations": "Cabosses mûres",
+     "agent": null
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "JC-0004",
+     "date": "2026-10-02",
+     "code_producteur": "PR-003",
+     "code_parcelle": "PA-004",
+     "activite": "Fermentation",
+     "intrant_produit": null,
+     "quantite": null,
+     "unite": null,
+     "main_oeuvre": 2,
+     "observations": "Caisses de fermentation, 6 jours",
+     "agent": null
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "JC-0005",
+     "date": "2026-10-03",
+     "code_producteur": "PR-004",
+     "code_parcelle": "PA-005",
+     "activite": "Taille",
+     "intrant_produit": null,
+     "quantite": null,
+     "unite": null,
+     "main_oeuvre": 2,
+     "observations": null,
+     "agent": null
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "JC-0006",
+     "date": "2026-10-05",
+     "code_producteur": "PR-001",
+     "code_parcelle": "PA-001",
+     "activite": "Visite / conseil agent",
+     "intrant_produit": null,
+     "quantite": null,
+     "unite": null,
+     "main_oeuvre": 1,
+     "observations": "Rappel : séchage sur claies",
+     "agent": null
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "JC-0007",
+     "date": "2026-10-08",
+     "code_producteur": "PR-006",
+     "code_parcelle": "PA-007",
+     "activite": "Séchage",
+     "intrant_produit": null,
+     "quantite": null,
+     "unite": null,
+     "main_oeuvre": 2,
+     "observations": "Séchage sur claies, 7 jours",
+     "agent": null
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "JC-0008",
+     "date": "2026-10-10",
+     "code_producteur": "PR-005",
+     "code_parcelle": "PA-006",
+     "activite": "Fertilisation",
+     "intrant_produit": "NPK",
+     "quantite": 25,
+     "unite": "kg",
+     "main_oeuvre": 2,
+     "observations": null,
+     "agent": null
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "JC-0009",
+     "date": "2026-10-12",
+     "code_producteur": "PR-002",
+     "code_parcelle": "PA-004",
+     "activite": "Récolte",
+     "intrant_produit": null,
+     "quantite": null,
+     "unite": null,
+     "main_oeuvre": 3,
+     "observations": "Erreur d'affectation de parcelle (démo)",
+     "agent": null
+    },
+    "expected": {
+     "controle": "Parcelle ≠ producteur"
+    }
+   }
+  ],
+  "livraisons": [
+   {
+    "input": {
+     "n_lot": "LOT-0001",
+     "date": "2026-10-06",
+     "code_producteur": "PR-001",
+     "code_parcelle_origine": "PA-001",
+     "produit": "Cacao",
+     "poids_brut_kg": 820,
+     "tare_kg": 4,
+     "humidite_pct": 7,
+     "grade": "Grade I",
+     "motif_observation": "Bon séchage",
+     "prix_achat_fcfa_kg": 1300,
+     "saisi_par": "Agent A"
+    },
+    "expected": {
+     "producteur": "MBARGA Joseph",
+     "poids_net_kg": 816,
+     "seuil_humidite": 7.5,
+     "decision_entree": "Accepté",
+     "montant_fcfa": 1060800,
+     "statut_producteur": "Qualifié"
+    }
+   },
+   {
+    "input": {
+     "n_lot": "LOT-0002",
+     "date": "2026-10-06",
+     "code_producteur": "PR-006",
+     "code_parcelle_origine": "PA-007",
+     "produit": "Cacao",
+     "poids_brut_kg": 640,
+     "tare_kg": 3,
+     "humidite_pct": 6.8,
+     "grade": "Grade I",
+     "motif_observation": null,
+     "prix_achat_fcfa_kg": 1300,
+     "saisi_par": "Agent B"
+    },
+    "expected": {
+     "producteur": "ABENA Clarisse",
+     "poids_net_kg": 637,
+     "seuil_humidite": 7.5,
+     "decision_entree": "Accepté",
+     "montant_fcfa": 828100,
+     "statut_producteur": "Qualifié"
+    }
+   },
+   {
+    "input": {
+     "n_lot": "LOT-0003",
+     "date": "2026-10-08",
+     "code_producteur": "PR-002",
+     "code_parcelle_origine": "PA-003",
+     "produit": "Cacao",
+     "poids_brut_kg": 710,
+     "tare_kg": 3,
+     "humidite_pct": 8.4,
+     "grade": "Grade II",
+     "motif_observation": "Humidité trop élevée : à resécher",
+     "prix_achat_fcfa_kg": 1200,
+     "saisi_par": "Agent A"
+    },
+    "expected": {
+     "producteur": "NGONO Marie-Thérèse",
+     "poids_net_kg": 707,
+     "seuil_humidite": 7.5,
+     "decision_entree": "Refus / à reconditionner",
+     "montant_fcfa": 848400,
+     "statut_producteur": "Qualifié"
+    }
+   },
+   {
+    "input": {
+     "n_lot": "LOT-0004",
+     "date": "2026-10-09",
+     "code_producteur": "PR-003",
+     "code_parcelle_origine": "PA-004",
+     "produit": "Cacao",
+     "poids_brut_kg": 930,
+     "tare_kg": 5,
+     "humidite_pct": 7.3,
+     "grade": "Grade II",
+     "motif_observation": null,
+     "prix_achat_fcfa_kg": 1250,
+     "saisi_par": "Agent B"
+    },
+    "expected": {
+     "producteur": "ATANGANA Paul",
+     "poids_net_kg": 925,
+     "seuil_humidite": 7.5,
+     "decision_entree": "Accepté",
+     "montant_fcfa": 1156250,
+     "statut_producteur": "À compléter"
+    }
+   },
+   {
+    "input": {
+     "n_lot": "LOT-0005",
+     "date": "2026-10-12",
+     "code_producteur": "PR-004",
+     "code_parcelle_origine": "PA-005",
+     "produit": "Café Robusta",
+     "poids_brut_kg": 520,
+     "tare_kg": 2,
+     "humidite_pct": 11.8,
+     "grade": "Grade I",
+     "motif_observation": null,
+     "prix_achat_fcfa_kg": 950,
+     "saisi_par": "Agent A"
+    },
+    "expected": {
+     "producteur": "EKANI Sylvie",
+     "poids_net_kg": 518,
+     "seuil_humidite": 12.5,
+     "decision_entree": "Accepté",
+     "montant_fcfa": 492100,
+     "statut_producteur": "Qualifié"
+    }
+   },
+   {
+    "input": {
+     "n_lot": "LOT-0006",
+     "date": "2026-10-14",
+     "code_producteur": "PR-005",
+     "code_parcelle_origine": "PA-006",
+     "produit": "Café Robusta",
+     "poids_brut_kg": 300,
+     "tare_kg": 2,
+     "humidite_pct": 13.6,
+     "grade": "Hors standard",
+     "motif_observation": "Grains moisis",
+     "prix_achat_fcfa_kg": 700,
+     "saisi_par": "Agent B"
+    },
+    "expected": {
+     "producteur": "ESSOMBA Pierre",
+     "poids_net_kg": 298,
+     "seuil_humidite": 12.5,
+     "decision_entree": "Refus / à reconditionner",
+     "montant_fcfa": 208600,
+     "statut_producteur": "Non qualifié"
+    }
+   },
+   {
+    "input": {
+     "n_lot": "LOT-0007",
+     "date": "2026-10-15",
+     "code_producteur": "PR-001",
+     "code_parcelle_origine": "PA-002",
+     "produit": "Cacao",
+     "poids_brut_kg": 560,
+     "tare_kg": 3,
+     "humidite_pct": 7.2,
+     "grade": "Grade I",
+     "motif_observation": null,
+     "prix_achat_fcfa_kg": 1300,
+     "saisi_par": "Agent A"
+    },
+    "expected": {
+     "producteur": "MBARGA Joseph",
+     "poids_net_kg": 557,
+     "seuil_humidite": 7.5,
+     "decision_entree": "Accepté",
+     "montant_fcfa": 724100,
+     "statut_producteur": "Qualifié"
+    }
+   },
+   {
+    "input": {
+     "n_lot": "LOT-0008",
+     "date": "2026-10-16",
+     "code_producteur": "PR-006",
+     "code_parcelle_origine": "PA-008",
+     "produit": "Cacao",
+     "poids_brut_kg": 410,
+     "tare_kg": 2,
+     "humidite_pct": null,
+     "grade": "Grade II",
+     "motif_observation": "Humidité à mesurer",
+     "prix_achat_fcfa_kg": 1250,
+     "saisi_par": "Agent B"
+    },
+    "expected": {
+     "producteur": "ABENA Clarisse",
+     "poids_net_kg": 408,
+     "seuil_humidite": 7.5,
+     "decision_entree": "À contrôler",
+     "montant_fcfa": 510000,
+     "statut_producteur": "Qualifié"
+    }
+   }
+  ],
+  "couts": [
+   {
+    "input": {
+     "numero": "CO-0001",
+     "date": "2026-10-06",
+     "code_producteur": "PR-001",
+     "categorie": "Sacs et emballages",
+     "libelle": "Sacs jute 10",
+     "montant_fcfa": 12000,
+     "saisi_par": "Agent A"
+    },
+    "expected": {}
+   },
+   {
+    "input": {
+     "numero": "CO-0002",
+     "date": "2026-10-06",
+     "code_producteur": "PR-006",
+     "categorie": "Transport",
+     "libelle": "Transport lot 0002",
+     "montant_fcfa": 20000,
+     "saisi_par": "Agent A"
+    },
+    "expected": {}
+   },
+   {
+    "input": {
+     "numero": "CO-0003",
+     "date": "2026-10-08",
+     "code_producteur": "PR-002",
+     "categorie": "Transport",
+     "libelle": "Transport lot 0003",
+     "montant_fcfa": 18000,
+     "saisi_par": "Agent A"
+    },
+    "expected": {}
+   },
+   {
+    "input": {
+     "numero": "CO-0004",
+     "date": "2026-10-09",
+     "code_producteur": "PR-003",
+     "categorie": "Main-d'œuvre",
+     "libelle": "Manutention",
+     "montant_fcfa": 15000,
+     "saisi_par": "Agent A"
+    },
+    "expected": {}
+   },
+   {
+    "input": {
+     "numero": "CO-0005",
+     "date": "2026-10-12",
+     "code_producteur": "PR-004",
+     "categorie": "Transport",
+     "libelle": "Transport lot 0005",
+     "montant_fcfa": 15000,
+     "saisi_par": "Agent A"
+    },
+    "expected": {}
+   },
+   {
+    "input": {
+     "numero": "CO-0006",
+     "date": "2026-10-14",
+     "code_producteur": "PR-005",
+     "categorie": "Fermentation / séchage",
+     "libelle": "Resséchage",
+     "montant_fcfa": 20000,
+     "saisi_par": "Agent A"
+    },
+    "expected": {}
+   },
+   {
+    "input": {
+     "numero": "CO-0007",
+     "date": "2026-10-15",
+     "code_producteur": "PR-001",
+     "categorie": "Transport",
+     "libelle": "Transport lot 0007",
+     "montant_fcfa": 15000,
+     "saisi_par": "Agent A"
+    },
+    "expected": {}
+   },
+   {
+    "input": {
+     "numero": "CO-0008",
+     "date": "2026-10-16",
+     "code_producteur": null,
+     "categorie": "Taxes et frais",
+     "libelle": "Frais généraux (non rattachés)",
+     "montant_fcfa": 30000,
+     "saisi_par": "Agent A"
+    },
+    "expected": {}
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+============ PRODUCTEURS
+S [SCORE] :: =IF(B6="","",COUNTIF(K6:R6,"Oui")/8)
+T [STATUT] :: =IF(B6="","",IF(S6>=seuil_qualifie,"Qualifié",IF(S6>=seuil_complete,"À compléter","Non qualifié")))
+U [NB PARCELLES] :: =IF(B6="","",COUNTIF(PARCELLES!$C$6:$C$605,B6))
+V [SUPERFICIE (ha)] :: =IF(B6="","",SUMIF(PARCELLES!$C$6:$C$605,B6,PARCELLES!$F$6:$F$605))
+W [KG NETS LIVRÉS] :: =IF(B6="","",SUMIF(LIVRAISONS!$D$6:$D$1005,B6,LIVRAISONS!$J$6:$J$1005))
+============ PARCELLES
+D [PRODUCTEUR] :: =IF(C6="","",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(C6,PRODUCTEURS!$B$6:$B$305,0)),"Code inconnu"))
+I [CONTRÔLE GPS] :: =IF(B6="","",IF(OR(G6="",H6=""),"À géolocaliser",IF(AND(G6>=1.6,G6<=13.1,H6>=8.4,H6<=16.2),"OK","Hors Cameroun")))
+J [CARTE] :: =IF(I6="OK",HYPERLINK("https://www.google.com/maps?q="&SUBSTITUTE(G6,",",".")&","&SUBSTITUTE(H6,",","."),"Voir sur la carte"),"")
+============ JOURNAL
+B [N°] :: =IF(C6="","","JC-"&TEXT(ROW()-5,"0000"))
+L [AGENT] :: =IF(C6="","",IF(COUNTIF(PARCELLES!$B$6:$B$605,E6)=0,"Parcelle inconnue",IF(INDEX(PARCELLES!$C$6:$C$605,MATCH(E6,PARCELLES!$B$6:$B$605,0))<>D6,"Parcelle ≠ producteur","OK")))
+============ LIVRAISONS
+E [PRODUCTEUR] :: =IF(D6="","",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(D6,PRODUCTEURS!$B$6:$B$305,0)),"Code inconnu"))
+J [POIDS NET (kg)] :: =IF(OR(H6="",I6=""),"",H6-I6)
+M [SEUIL HUMIDITÉ (%)] :: =IF(G6="","",IF(LEFT(G6,4)="Café",hum_cafe,hum_cacao))
+N [DÉCISION À L'ENTRÉE] :: =IF(B6="","",IF(K6="","À contrôler",IF(K6>M6,"Refus / à reconditionner",IF(L6="Hors standard","Refus","Accepté"))))
+Q [MONTANT (FCFA)] :: =IF(OR(J6="",P6=""),"",J6*P6)
+R [STATUT PRODUCTEUR] :: =IF(D6="","",IFERROR(INDEX(PRODUCTEURS!$T$6:$T$305,MATCH(D6,PRODUCTEURS!$B$6:$B$305,0)),"Producteur inconnu"))
+============ COUTS
+B [N°] :: =IF(C6="","","CO-"&TEXT(ROW()-5,"0000"))

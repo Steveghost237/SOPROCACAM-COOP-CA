@@ -1,0 +1,1278 @@
+{
+ "settings": {
+  "identity": {
+   "structure": "SOPROCACAM COOP-CA",
+   "responsable": "La Direction",
+   "ville": "Douala",
+   "telephone": "+237 673 33 01 01 / 696 88 63 30",
+   "rccm": "25/066/CMR/CE/10/051/CCA/032004/032004000",
+   "exercice": 2026,
+   "monnaie": "FCFA",
+   "agrement": "",
+   "nif": "M052517855075A",
+   "mention_recu": "Reçu interne, ne vaut pas facture — SOPROCACAM COOP-CA · BP 1030 Akwa, Douala · info@soprocacam.com"
+  },
+  "objectifs": {
+   "objectif_achat_kg": 10000,
+   "plafond_avance": 150000,
+   "seuil_reste_pisteur": 250000,
+   "taux_tva": null
+  },
+  "prix_plancher": {
+   "Anacarde": 400,
+   "Cacao": 2000
+  },
+  "lists": {
+   "produits": [
+    "Anacarde",
+    "Cacao"
+   ],
+   "pisteurs": [
+    "TRAORÉ Ibrahim",
+    "KOFFI Adjoua",
+    "COULIBALY Seydou"
+   ],
+   "motifs_avance": [
+    "Intrants (engrais, produits)",
+    "Scolarité / rentrée",
+    "Santé / urgence",
+    "Préfinancement de récolte",
+    "Dépannage"
+   ],
+   "categories_charges": [
+    "Sacs & emballages",
+    "Transport & portage",
+    "Main-d'œuvre (journaliers)",
+    "Carburant groupe électrogène",
+    "Frais de transaction Mobile Money",
+    "Crédit d'appel & data",
+    "Magasin & loyer",
+    "Taxes & patente",
+    "Entretien (bascule, bâches)",
+    "Pertes & freinte",
+    "Autres"
+   ],
+   "moyens_paiement": [
+    {
+     "nom": "Espèces",
+     "type": "Espèces"
+    },
+    {
+     "nom": "Orange Money",
+     "type": "Mobile Money"
+    },
+    {
+     "nom": "MTN MoMo",
+     "type": "Mobile Money"
+    },
+    {
+     "nom": "Wave",
+     "type": "Mobile Money"
+    },
+    {
+     "nom": "Moov Money",
+     "type": "Mobile Money"
+    },
+    {
+     "nom": "Airtel Money",
+     "type": "Mobile Money"
+    },
+    {
+     "nom": "M-Pesa",
+     "type": "Mobile Money"
+    },
+    {
+     "nom": "Carte Visa / Mastercard",
+     "type": "Carte / Banque"
+    },
+    {
+     "nom": "Virement bancaire",
+     "type": "Carte / Banque"
+    },
+    {
+     "nom": "Chèque",
+     "type": "Carte / Banque"
+    }
+   ]
+  }
+ },
+ "sheets": {
+  "producteurs": [
+   {
+    "input": {
+     "code": "PR-001",
+     "nom_prenoms": "KONÉ Mamadou",
+     "village_zone": "Boundiali",
+     "telephone": "+225 07 48 12 90 33",
+     "n_carte_piece": "CI-0458231",
+     "pisteur": "TRAORÉ Ibrahim",
+     "groupement": "GVC Boundiali"
+    },
+    "expected": {
+     "kg_livres": 1593,
+     "valeur": 637200,
+     "paye": 332400,
+     "avances": 50000,
+     "retenues": 50000,
+     "avance_a_recouvrer": 0,
+     "reste_a_payer": 254800,
+     "statut": "À payer",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "code": "PR-002",
+     "nom_prenoms": "OUATTARA Awa",
+     "village_zone": "Korhogo",
+     "telephone": "+225 05 06 33 41 87",
+     "n_carte_piece": "CI-0459870",
+     "pisteur": "TRAORÉ Ibrahim",
+     "groupement": "GVC Korhogo"
+    },
+    "expected": {
+     "kg_livres": 800,
+     "valeur": 300000,
+     "paye": 200000,
+     "avances": 30000,
+     "retenues": 30000,
+     "avance_a_recouvrer": 0,
+     "reste_a_payer": 70000,
+     "statut": "À payer",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "code": "PR-003",
+     "nom_prenoms": "SORO Lacina",
+     "village_zone": "Ferkessédougou",
+     "telephone": "+225 01 40 22 18 65",
+     "n_carte_piece": "CI-0461122",
+     "pisteur": "TRAORÉ Ibrahim",
+     "groupement": null
+    },
+    "expected": {
+     "kg_livres": 558.5,
+     "valeur": 228985,
+     "paye": 228985,
+     "avances": 0,
+     "retenues": 0,
+     "avance_a_recouvrer": 0,
+     "reste_a_payer": 0,
+     "statut": "Soldé",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "code": "PR-004",
+     "nom_prenoms": "YAO Konan",
+     "village_zone": "Daloa",
+     "telephone": "+225 07 59 74 02 18",
+     "n_carte_piece": "CI-0390447",
+     "pisteur": "KOFFI Adjoua",
+     "groupement": "SCOOP Daloa"
+    },
+    "expected": {
+     "kg_livres": 1361.5,
+     "valeur": 2723000,
+     "paye": 1282000,
+     "avances": 100000,
+     "retenues": 0,
+     "avance_a_recouvrer": 100000,
+     "reste_a_payer": 1441000,
+     "statut": "À payer",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "code": "PR-005",
+     "nom_prenoms": "N'GUESSAN Akissi",
+     "village_zone": "Gagnoa",
+     "telephone": "+225 05 45 63 20 71",
+     "n_carte_piece": "CI-0391882",
+     "pisteur": "KOFFI Adjoua",
+     "groupement": "SCOOP Gagnoa"
+    },
+    "expected": {
+     "kg_livres": 880,
+     "valeur": 1760000,
+     "paye": 1300000,
+     "avances": 0,
+     "retenues": 0,
+     "avance_a_recouvrer": 0,
+     "reste_a_payer": 460000,
+     "statut": "À payer",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "code": "PR-006",
+     "nom_prenoms": "KOUAMÉ Affoué",
+     "village_zone": "Soubré",
+     "telephone": "+225 07 08 55 91 36",
+     "n_carte_piece": "CI-0392650",
+     "pisteur": "KOFFI Adjoua",
+     "groupement": null
+    },
+    "expected": {
+     "kg_livres": 1047.5,
+     "valeur": 2119250,
+     "paye": 600000,
+     "avances": 75000,
+     "retenues": 75000,
+     "avance_a_recouvrer": 0,
+     "reste_a_payer": 1444250,
+     "statut": "À payer",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "code": "PR-007",
+     "nom_prenoms": "BAMBA Fatoumata",
+     "village_zone": "Odienné",
+     "telephone": "+225 01 03 17 84 52",
+     "n_carte_piece": "CI-0462305",
+     "pisteur": "COULIBALY Seydou",
+     "groupement": "GVC Odienné"
+    },
+    "expected": {
+     "kg_livres": 1197.5,
+     "valeur": 479000,
+     "paye": 300000,
+     "avances": 180000,
+     "retenues": 0,
+     "avance_a_recouvrer": 180000,
+     "reste_a_payer": 179000,
+     "statut": "Plafond dépassé",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "code": "PR-008",
+     "nom_prenoms": "DIARRA Salimata",
+     "village_zone": "Touba",
+     "telephone": "+225 07 77 20 64 18",
+     "n_carte_piece": "CI-0463011",
+     "pisteur": "COULIBALY Seydou",
+     "groupement": null
+    },
+    "expected": {
+     "kg_livres": 475,
+     "valeur": 190000,
+     "paye": 190000,
+     "avances": 0,
+     "retenues": 0,
+     "avance_a_recouvrer": 0,
+     "reste_a_payer": 0,
+     "statut": "Soldé",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "code": "PR-009",
+     "nom_prenoms": "TUO Zana",
+     "village_zone": "Tengréla",
+     "telephone": "+225 05 02 91 33 47",
+     "n_carte_piece": "CI-0463927",
+     "pisteur": "COULIBALY Seydou",
+     "groupement": null
+    },
+    "expected": {
+     "kg_livres": 399.5,
+     "valeur": 159800,
+     "paye": 0,
+     "avances": 0,
+     "retenues": 0,
+     "avance_a_recouvrer": 0,
+     "reste_a_payer": 159800,
+     "statut": "À payer",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "code": "PR-010",
+     "nom_prenoms": "KOUASSI Brou",
+     "village_zone": "Bouaflé",
+     "telephone": "+225 07 14 28 55 90",
+     "n_carte_piece": "CI-0393514",
+     "pisteur": "KOFFI Adjoua",
+     "groupement": "SCOOP Daloa"
+    },
+    "expected": {
+     "kg_livres": 316,
+     "valeur": 632000,
+     "paye": 632000,
+     "avances": 0,
+     "retenues": 0,
+     "avance_a_recouvrer": 0,
+     "reste_a_payer": 0,
+     "statut": "Soldé",
+     "controle": "OK"
+    }
+   }
+  ],
+  "pesees": [
+   {
+    "input": {
+     "numero": "PE-0001",
+     "date": "2026-09-28",
+     "code_producteur": "PR-001",
+     "produit": "Anacarde",
+     "pisteur": "TRAORÉ Ibrahim",
+     "sacs": 12,
+     "poids_brut": 962,
+     "tare": 6,
+     "prix_paye": 400
+    },
+    "expected": {
+     "producteur": "KONÉ Mamadou",
+     "poids_net": 956,
+     "ecart_plancher": 0,
+     "montant_du": 382400,
+     "regle": 382400,
+     "reste_a_payer": 0,
+     "statut": "Payée",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "PE-0002",
+     "date": "2026-10-02",
+     "code_producteur": "PR-004",
+     "produit": "Cacao",
+     "pisteur": "KOFFI Adjoua",
+     "sacs": 8,
+     "poids_brut": 645,
+     "tare": 4,
+     "prix_paye": 2000
+    },
+    "expected": {
+     "producteur": "YAO Konan",
+     "poids_net": 641,
+     "ecart_plancher": 0,
+     "montant_du": 1282000,
+     "regle": 1282000,
+     "reste_a_payer": 0,
+     "statut": "Payée",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "PE-0003",
+     "date": "2026-10-03",
+     "code_producteur": "PR-005",
+     "produit": "Cacao",
+     "pisteur": "KOFFI Adjoua",
+     "sacs": 5,
+     "poids_brut": 402.5,
+     "tare": 2.5,
+     "prix_paye": 2000
+    },
+    "expected": {
+     "producteur": "N'GUESSAN Akissi",
+     "poids_net": 400,
+     "ecart_plancher": 0,
+     "montant_du": 800000,
+     "regle": 800000,
+     "reste_a_payer": 0,
+     "statut": "Payée",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "PE-0004",
+     "date": "2026-10-05",
+     "code_producteur": "PR-002",
+     "produit": "Anacarde",
+     "pisteur": "TRAORÉ Ibrahim",
+     "sacs": 10,
+     "poids_brut": 805,
+     "tare": 5,
+     "prix_paye": 375
+    },
+    "expected": {
+     "producteur": "OUATTARA Awa",
+     "poids_net": 800,
+     "ecart_plancher": -25,
+     "montant_du": 300000,
+     "regle": 230000,
+     "reste_a_payer": 70000,
+     "statut": "Partielle",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "PE-0005",
+     "date": "2026-10-06",
+     "code_producteur": "PR-006",
+     "produit": "Cacao",
+     "pisteur": "KOFFI Adjoua",
+     "sacs": 6,
+     "poids_brut": 488,
+     "tare": 3,
+     "prix_paye": 2050
+    },
+    "expected": {
+     "producteur": "KOUAMÉ Affoué",
+     "poids_net": 485,
+     "ecart_plancher": 50,
+     "montant_du": 994250,
+     "regle": 675000,
+     "reste_a_payer": 319250,
+     "statut": "Partielle",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "PE-0006",
+     "date": "2026-10-08",
+     "code_producteur": "PR-007",
+     "produit": "Anacarde",
+     "pisteur": "COULIBALY Seydou",
+     "sacs": 15,
+     "poids_brut": 1205,
+     "tare": 7.5,
+     "prix_paye": 400
+    },
+    "expected": {
+     "producteur": "BAMBA Fatoumata",
+     "poids_net": 1197.5,
+     "ecart_plancher": 0,
+     "montant_du": 479000,
+     "regle": 300000,
+     "reste_a_payer": 179000,
+     "statut": "Partielle",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "PE-0007",
+     "date": "2026-10-09",
+     "code_producteur": "PR-010",
+     "produit": "Cacao",
+     "pisteur": "KOFFI Adjoua",
+     "sacs": 4,
+     "poids_brut": 318,
+     "tare": 2,
+     "prix_paye": 2000
+    },
+    "expected": {
+     "producteur": "KOUASSI Brou",
+     "poids_net": 316,
+     "ecart_plancher": 0,
+     "montant_du": 632000,
+     "regle": 632000,
+     "reste_a_payer": 0,
+     "statut": "Payée",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "PE-0008",
+     "date": "2026-10-12",
+     "code_producteur": "PR-003",
+     "produit": "Anacarde",
+     "pisteur": "TRAORÉ Ibrahim",
+     "sacs": 7,
+     "poids_brut": 562,
+     "tare": 3.5,
+     "prix_paye": 410
+    },
+    "expected": {
+     "producteur": "SORO Lacina",
+     "poids_net": 558.5,
+     "ecart_plancher": 10,
+     "montant_du": 228985,
+     "regle": 228985,
+     "reste_a_payer": 0,
+     "statut": "Payée",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "PE-0009",
+     "date": "2026-10-14",
+     "code_producteur": "PR-004",
+     "produit": "Cacao",
+     "pisteur": "KOFFI Adjoua",
+     "sacs": 9,
+     "poids_brut": 725,
+     "tare": 4.5,
+     "prix_paye": 2000
+    },
+    "expected": {
+     "producteur": "YAO Konan",
+     "poids_net": 720.5,
+     "ecart_plancher": 0,
+     "montant_du": 1441000,
+     "regle": 0,
+     "reste_a_payer": 1441000,
+     "statut": "Non payée",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "PE-0010",
+     "date": "2026-10-15",
+     "code_producteur": "PR-008",
+     "produit": "Anacarde",
+     "pisteur": "COULIBALY Seydou",
+     "sacs": 6,
+     "poids_brut": 478,
+     "tare": 3,
+     "prix_paye": 400
+    },
+    "expected": {
+     "producteur": "DIARRA Salimata",
+     "poids_net": 475,
+     "ecart_plancher": 0,
+     "montant_du": 190000,
+     "regle": 190000,
+     "reste_a_payer": 0,
+     "statut": "Payée",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "PE-0011",
+     "date": "2026-10-19",
+     "code_producteur": "PR-005",
+     "produit": "Cacao",
+     "pisteur": "KOFFI Adjoua",
+     "sacs": 6,
+     "poids_brut": 483,
+     "tare": 3,
+     "prix_paye": 2000
+    },
+    "expected": {
+     "producteur": "N'GUESSAN Akissi",
+     "poids_net": 480,
+     "ecart_plancher": 0,
+     "montant_du": 960000,
+     "regle": 500000,
+     "reste_a_payer": 460000,
+     "statut": "Partielle",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "PE-0012",
+     "date": "2026-10-20",
+     "code_producteur": "PR-009",
+     "produit": "Anacarde",
+     "pisteur": "COULIBALY Seydou",
+     "sacs": 5,
+     "poids_brut": 402,
+     "tare": 2.5,
+     "prix_paye": 400
+    },
+    "expected": {
+     "producteur": "TUO Zana",
+     "poids_net": 399.5,
+     "ecart_plancher": 0,
+     "montant_du": 159800,
+     "regle": 0,
+     "reste_a_payer": 159800,
+     "statut": "Non payée",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "PE-0013",
+     "date": "2026-10-21",
+     "code_producteur": "PR-006",
+     "produit": "Cacao",
+     "pisteur": "KOFFI Adjoua",
+     "sacs": 7,
+     "poids_brut": 566,
+     "tare": 3.5,
+     "prix_paye": 2000
+    },
+    "expected": {
+     "producteur": "KOUAMÉ Affoué",
+     "poids_net": 562.5,
+     "ecart_plancher": 0,
+     "montant_du": 1125000,
+     "regle": 0,
+     "reste_a_payer": 1125000,
+     "statut": "Non payée",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "PE-0014",
+     "date": "2026-10-22",
+     "code_producteur": "PR-001",
+     "produit": "Anacarde",
+     "pisteur": "TRAORÉ Ibrahim",
+     "sacs": 8,
+     "poids_brut": 641,
+     "tare": 4,
+     "prix_paye": 400
+    },
+    "expected": {
+     "producteur": "KONÉ Mamadou",
+     "poids_net": 637,
+     "ecart_plancher": 0,
+     "montant_du": 254800,
+     "regle": 0,
+     "reste_a_payer": 254800,
+     "statut": "Non payée",
+     "controle": "OK"
+    }
+   }
+  ],
+  "paiements": [
+   {
+    "input": {
+     "numero": "RG-0001",
+     "date": "2026-10-02",
+     "n_pesee": "PE-0002",
+     "montant_paye": 1282000,
+     "retenue_avance": null,
+     "mode_paiement": "Wave",
+     "n_transaction": "T_3PD8W15KE",
+     "paye_par": null
+    },
+    "expected": {
+     "code": "PR-004",
+     "producteur": "YAO Konan",
+     "cle": "PE-0002/1",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "RG-0002",
+     "date": "2026-10-03",
+     "n_pesee": "PE-0003",
+     "montant_paye": 500000,
+     "retenue_avance": null,
+     "mode_paiement": "Orange Money",
+     "n_transaction": "MP261003.0912.C55120",
+     "paye_par": "KOFFI Adjoua"
+    },
+    "expected": {
+     "code": "PR-005",
+     "producteur": "N'GUESSAN Akissi",
+     "cle": "PE-0003/1",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "RG-0003",
+     "date": "2026-10-04",
+     "n_pesee": "PE-0003",
+     "montant_paye": 300000,
+     "retenue_avance": null,
+     "mode_paiement": "Espèces",
+     "n_transaction": null,
+     "paye_par": "KOFFI Adjoua"
+    },
+    "expected": {
+     "code": "PR-005",
+     "producteur": "N'GUESSAN Akissi",
+     "cle": "PE-0003/2",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "RG-0004",
+     "date": "2026-10-05",
+     "n_pesee": "PE-0004",
+     "montant_paye": 200000,
+     "retenue_avance": 30000,
+     "mode_paiement": "Espèces",
+     "n_transaction": null,
+     "paye_par": "TRAORÉ Ibrahim"
+    },
+    "expected": {
+     "code": "PR-002",
+     "producteur": "OUATTARA Awa",
+     "cle": "PE-0004/1",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "RG-0005",
+     "date": "2026-10-06",
+     "n_pesee": "PE-0005",
+     "montant_paye": 600000,
+     "retenue_avance": 75000,
+     "mode_paiement": "MTN MoMo",
+     "n_transaction": "1561234890",
+     "paye_par": "KOFFI Adjoua"
+    },
+    "expected": {
+     "code": "PR-006",
+     "producteur": "KOUAMÉ Affoué",
+     "cle": "PE-0005/1",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "RG-0006",
+     "date": "2026-10-08",
+     "n_pesee": "PE-0006",
+     "montant_paye": 300000,
+     "retenue_avance": null,
+     "mode_paiement": "Moov Money",
+     "n_transaction": "MV261008.1112.E40871",
+     "paye_par": "COULIBALY Seydou"
+    },
+    "expected": {
+     "code": "PR-007",
+     "producteur": "BAMBA Fatoumata",
+     "cle": "PE-0006/1",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "RG-0007",
+     "date": "2026-10-09",
+     "n_pesee": "PE-0007",
+     "montant_paye": 632000,
+     "retenue_avance": null,
+     "mode_paiement": "Orange Money",
+     "n_transaction": "MP261009.1530.F20456",
+     "paye_par": "KOFFI Adjoua"
+    },
+    "expected": {
+     "code": "PR-010",
+     "producteur": "KOUASSI Brou",
+     "cle": "PE-0007/1",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "RG-0008",
+     "date": "2026-10-12",
+     "n_pesee": "PE-0008",
+     "montant_paye": 228985,
+     "retenue_avance": null,
+     "mode_paiement": "Espèces",
+     "n_transaction": null,
+     "paye_par": "TRAORÉ Ibrahim"
+    },
+    "expected": {
+     "code": "PR-003",
+     "producteur": "SORO Lacina",
+     "cle": "PE-0008/1",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "RG-0009",
+     "date": "2026-10-15",
+     "n_pesee": "PE-0010",
+     "montant_paye": 190000,
+     "retenue_avance": null,
+     "mode_paiement": "Wave",
+     "n_transaction": "T_5HB7Q20MD",
+     "paye_par": null
+    },
+    "expected": {
+     "code": "PR-008",
+     "producteur": "DIARRA Salimata",
+     "cle": "PE-0010/1",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "RG-0010",
+     "date": "2026-10-19",
+     "n_pesee": "PE-0011",
+     "montant_paye": 500000,
+     "retenue_avance": null,
+     "mode_paiement": "Wave",
+     "n_transaction": "T_9RC1M66TA",
+     "paye_par": null
+    },
+    "expected": {
+     "code": "PR-005",
+     "producteur": "N'GUESSAN Akissi",
+     "cle": "PE-0011/1",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "RG-0011",
+     "date": "2026-09-28",
+     "n_pesee": "PE-0001",
+     "montant_paye": 332400,
+     "retenue_avance": 50000,
+     "mode_paiement": "Espèces",
+     "n_transaction": null,
+     "paye_par": "TRAORÉ Ibrahim"
+    },
+    "expected": {
+     "code": "PR-001",
+     "producteur": "KONÉ Mamadou",
+     "cle": "PE-0001/1",
+     "controle": "OK"
+    }
+   }
+  ],
+  "avances": [
+   {
+    "input": {
+     "numero": "AV-0001",
+     "date": "2026-09-15",
+     "code_producteur": "PR-001",
+     "montant": 50000,
+     "mode_paiement": "Orange Money",
+     "n_transaction": "MP260915.1142.A73921",
+     "motif": "Intrants (engrais, produits)",
+     "pisteur": "TRAORÉ Ibrahim"
+    },
+    "expected": {
+     "producteur": "KONÉ Mamadou",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "AV-0002",
+     "date": "2026-10-01",
+     "code_producteur": "PR-004",
+     "montant": 100000,
+     "mode_paiement": "Wave",
+     "n_transaction": "T_2NF6Z90QA",
+     "motif": "Préfinancement de récolte",
+     "pisteur": "KOFFI Adjoua"
+    },
+    "expected": {
+     "producteur": "YAO Konan",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "AV-0003",
+     "date": "2026-10-04",
+     "code_producteur": "PR-006",
+     "montant": 75000,
+     "mode_paiement": "Espèces",
+     "n_transaction": null,
+     "motif": "Scolarité / rentrée",
+     "pisteur": "KOFFI Adjoua"
+    },
+    "expected": {
+     "producteur": "KOUAMÉ Affoué",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "AV-0004",
+     "date": "2026-10-07",
+     "code_producteur": "PR-007",
+     "montant": 180000,
+     "mode_paiement": "MTN MoMo",
+     "n_transaction": "1561207815",
+     "motif": "Intrants (engrais, produits)",
+     "pisteur": "COULIBALY Seydou"
+    },
+    "expected": {
+     "producteur": "BAMBA Fatoumata",
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "AV-0005",
+     "date": "2026-10-04",
+     "code_producteur": "PR-002",
+     "montant": 30000,
+     "mode_paiement": "Espèces",
+     "n_transaction": null,
+     "motif": "Santé / urgence",
+     "pisteur": "TRAORÉ Ibrahim"
+    },
+    "expected": {
+     "producteur": "OUATTARA Awa",
+     "controle": "OK"
+    }
+   }
+  ],
+  "fonds_pisteurs": [
+   {
+    "input": {
+     "numero": "FP-0001",
+     "date": "2026-09-26",
+     "pisteur": "TRAORÉ Ibrahim",
+     "type": "Fonds remis",
+     "montant": 600000,
+     "mode_paiement": "Espèces",
+     "n_transaction": null
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "FP-0002",
+     "date": "2026-10-01",
+     "pisteur": "KOFFI Adjoua",
+     "type": "Fonds remis",
+     "montant": 2000000,
+     "mode_paiement": "Wave",
+     "n_transaction": "T_8KD2L77RV"
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "FP-0003",
+     "date": "2026-10-06",
+     "pisteur": "COULIBALY Seydou",
+     "type": "Fonds remis",
+     "montant": 700000,
+     "mode_paiement": "Moov Money",
+     "n_transaction": "MV261006.0930.E11876"
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "FP-0004",
+     "date": "2026-10-12",
+     "pisteur": "KOFFI Adjoua",
+     "type": "Fonds remis",
+     "montant": 500000,
+     "mode_paiement": "Orange Money",
+     "n_transaction": "MP261012.1015.G70211"
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "FP-0005",
+     "date": "2026-10-16",
+     "pisteur": "TRAORÉ Ibrahim",
+     "type": "Fonds remis",
+     "montant": 400000,
+     "mode_paiement": "Espèces",
+     "n_transaction": null
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "FP-0006",
+     "date": "2026-10-20",
+     "pisteur": "COULIBALY Seydou",
+     "type": "Fonds restitué",
+     "montant": 50000,
+     "mode_paiement": "Espèces",
+     "n_transaction": null
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   }
+  ],
+  "ventes": [
+   {
+    "input": {
+     "numero": "LV-0001",
+     "date": "2026-10-10",
+     "produit": "Anacarde",
+     "acheteur": "Exportateur, Abidjan Vridi",
+     "sacs": 28,
+     "poids_livre": 2200,
+     "prix": 560,
+     "mode_paiement": "Virement bancaire",
+     "statut_paiement": "Payée"
+    },
+    "expected": {
+     "montant_ht": 1232000,
+     "tva": 0,
+     "montant_ttc": 1232000,
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "LV-0002",
+     "date": "2026-10-13",
+     "produit": "Anacarde",
+     "acheteur": "Usine de transformation, Bouaké",
+     "sacs": 25,
+     "poids_livre": 2000,
+     "prix": 555,
+     "mode_paiement": "Virement bancaire",
+     "statut_paiement": "Payée"
+    },
+    "expected": {
+     "montant_ht": 1110000,
+     "tva": 0,
+     "montant_ttc": 1110000,
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "LV-0003",
+     "date": "2026-10-18",
+     "produit": "Cacao",
+     "acheteur": "Exportateur, San Pedro",
+     "sacs": 23,
+     "poids_livre": 1800,
+     "prix": 2400,
+     "mode_paiement": "Virement bancaire",
+     "statut_paiement": "Payée"
+    },
+    "expected": {
+     "montant_ht": 4320000,
+     "tva": 0,
+     "montant_ttc": 4320000,
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "LV-0004",
+     "date": "2026-10-19",
+     "produit": "Cacao",
+     "acheteur": "Exportateur, San Pedro",
+     "sacs": 6,
+     "poids_livre": 450,
+     "prix": 2400,
+     "mode_paiement": "Virement bancaire",
+     "statut_paiement": "Annulée"
+    },
+    "expected": {
+     "montant_ht": 1080000,
+     "tva": 0,
+     "montant_ttc": 1080000,
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "LV-0005",
+     "date": "2026-10-21",
+     "produit": "Cacao",
+     "acheteur": "Exportateur, San Pedro",
+     "sacs": 13,
+     "poids_livre": 1000,
+     "prix": 2400,
+     "mode_paiement": "Virement bancaire",
+     "statut_paiement": "Payée"
+    },
+    "expected": {
+     "montant_ht": 2400000,
+     "tva": 0,
+     "montant_ttc": 2400000,
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "LV-0006",
+     "date": "2026-10-22",
+     "produit": "Cacao",
+     "acheteur": "Exportateur, San Pedro",
+     "sacs": 8,
+     "poids_livre": 600,
+     "prix": 2400,
+     "mode_paiement": "Virement bancaire",
+     "statut_paiement": "Payée"
+    },
+    "expected": {
+     "montant_ht": 1440000,
+     "tva": 0,
+     "montant_ttc": 1440000,
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "LV-0007",
+     "date": "2026-10-22",
+     "produit": "Anacarde",
+     "acheteur": "Usine de transformation, Bouaké",
+     "sacs": 4,
+     "poids_livre": 300,
+     "prix": 555,
+     "mode_paiement": null,
+     "statut_paiement": "En attente"
+    },
+    "expected": {
+     "montant_ht": 166500,
+     "tva": 0,
+     "montant_ttc": 166500,
+     "controle": "OK"
+    }
+   }
+  ],
+  "charges": [
+   {
+    "input": {
+     "numero": "CH-0001",
+     "date": "2026-10-02",
+     "categorie": "Sacs & emballages",
+     "libelle": "Achat de 200 sacs de jute",
+     "montant": 150000,
+     "mode_paiement": "Espèces",
+     "periodicite": "Ponctuel"
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "CH-0002",
+     "date": "2026-10-05",
+     "categorie": "Transport & portage",
+     "libelle": "Camion Boundiali – Korhogo",
+     "montant": 90000,
+     "mode_paiement": "Espèces",
+     "periodicite": "Ponctuel"
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "CH-0003",
+     "date": "2026-10-06",
+     "categorie": "Main-d'œuvre (journaliers)",
+     "libelle": "Manutention, 4 journaliers",
+     "montant": 40000,
+     "mode_paiement": "Espèces",
+     "periodicite": "Hebdomadaire"
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "CH-0004",
+     "date": "2026-10-08",
+     "categorie": "Carburant groupe électrogène",
+     "libelle": "Gasoil du groupe, magasin",
+     "montant": 25000,
+     "mode_paiement": "Espèces",
+     "periodicite": "Hebdomadaire"
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "CH-0005",
+     "date": "2026-10-10",
+     "categorie": "Frais de transaction Mobile Money",
+     "libelle": "Frais de retrait Wave / Orange",
+     "montant": 18500,
+     "mode_paiement": "Orange Money",
+     "periodicite": "Ponctuel"
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "CH-0006",
+     "date": "2026-10-12",
+     "categorie": "Magasin & loyer",
+     "libelle": "Loyer du magasin, octobre",
+     "montant": 120000,
+     "mode_paiement": "Virement bancaire",
+     "periodicite": "Mensuel"
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "CH-0007",
+     "date": "2026-10-15",
+     "categorie": "Crédit d'appel & data",
+     "libelle": "Crédits téléphoniques des pisteurs",
+     "montant": 15000,
+     "mode_paiement": "Espèces",
+     "periodicite": "Mensuel"
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "CH-0008",
+     "date": "2026-10-18",
+     "categorie": "Transport & portage",
+     "libelle": "Livraison Abidjan, camion",
+     "montant": 210000,
+     "mode_paiement": "Espèces",
+     "periodicite": "Ponctuel"
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   },
+   {
+    "input": {
+     "numero": "CH-0009",
+     "date": "2026-10-20",
+     "categorie": "Pertes & freinte",
+     "libelle": "Sacs de cacao moisis",
+     "montant": 12000,
+     "mode_paiement": null,
+     "periodicite": "Ponctuel"
+    },
+    "expected": {
+     "controle": "OK"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,251 @@
+{
+  "qualite": {
+    "label": "Fiches Qualité & Traçabilité",
+    "sheets": {
+      "producteurs": {
+        "label": "Producteurs",
+        "order": 1,
+        "fields": [
+          {"key": "code", "label": "Code", "type": "text", "input": true, "required": true, "unique": true, "help": "Code unique du producteur, ex. PR-001. Il ne doit jamais être réutilisé."},
+          {"key": "nom_prenoms", "label": "Nom & prénoms", "type": "text", "input": true, "required": true},
+          {"key": "sexe", "label": "Sexe", "type": "select", "input": true, "list": ["M", "F"]},
+          {"key": "village_zone", "label": "Village / zone", "type": "select", "input": true, "list": "zones", "help": "Liste modifiable dans Paramètres."},
+          {"key": "telephone", "label": "Téléphone", "type": "text", "input": true, "sensitive": true},
+          {"key": "n_cni", "label": "N° CNI", "type": "text", "input": true, "sensitive": true},
+          {"key": "groupement", "label": "Groupement / GIC", "type": "text", "input": true},
+          {"key": "culture_principale", "label": "Culture principale", "type": "select", "input": true, "list": "cultures"},
+          {"key": "certification", "label": "Certification", "type": "select", "input": true, "list": "certifications"},
+          {"key": "identite_verifiee", "label": "Identité vérifiée", "type": "yesno", "input": true, "criterion": true},
+          {"key": "parcelles_geolocalisees", "label": "Parcelles géolocalisées", "type": "yesno", "input": true, "criterion": true},
+          {"key": "zero_deforestation", "label": "Zéro déforestation", "type": "yesno", "input": true, "criterion": true},
+          {"key": "pas_travail_enfants", "label": "Pas de travail d'enfants", "type": "yesno", "input": true, "criterion": true},
+          {"key": "post_recolte_conforme", "label": "Post-récolte conforme", "type": "yesno", "input": true, "criterion": true},
+          {"key": "contrat_adhesion_signe", "label": "Contrat / adhésion signé", "type": "yesno", "input": true, "criterion": true},
+          {"key": "formation_recue", "label": "Formation reçue", "type": "yesno", "input": true, "criterion": true},
+          {"key": "livraisons_tracees", "label": "Livraisons tracées", "type": "yesno", "input": true, "criterion": true},
+          {"key": "score", "label": "Score", "type": "percent", "input": false, "help": "Nombre de critères « Oui » ÷ 8. Un critère vide compte comme non."},
+          {"key": "statut", "label": "Statut", "type": "text", "input": false, "help": "Qualifié si score ≥ seuil qualifié, À compléter si ≥ seuil intermédiaire, sinon Non qualifié."},
+          {"key": "nb_parcelles", "label": "Nb parcelles", "type": "integer", "input": false},
+          {"key": "superficie_ha", "label": "Superficie (ha)", "type": "number", "input": false},
+          {"key": "kg_livres", "label": "Kg nets livrés", "type": "number", "input": false},
+          {"key": "derniere_visite", "label": "Dernière visite", "type": "date", "input": true},
+          {"key": "agent", "label": "Agent / pisteur", "type": "text", "input": true}
+        ]
+      },
+      "parcelles": {
+        "label": "Parcelles",
+        "order": 2,
+        "fields": [
+          {"key": "code", "label": "Code parcelle", "type": "text", "input": true, "required": true, "unique": true, "help": "Code unique de la parcelle, ex. PA-001."},
+          {"key": "code_producteur", "label": "Code producteur", "type": "select", "input": true, "required": true, "ref": {"sheet": "producteurs", "key": "code"}},
+          {"key": "producteur", "label": "Producteur", "type": "text", "input": false},
+          {"key": "culture", "label": "Culture", "type": "select", "input": true, "list": "cultures"},
+          {"key": "superficie_ha", "label": "Superficie (ha)", "type": "number", "input": true, "min": 0},
+          {"key": "latitude", "label": "Latitude (°)", "type": "number", "input": true, "min": -90, "max": 90, "help": "Degrés décimaux, point obligatoire (ex. 3.52000)."},
+          {"key": "longitude", "label": "Longitude (°)", "type": "number", "input": true, "min": -180, "max": 180},
+          {"key": "controle_gps", "label": "Contrôle GPS", "type": "text", "input": false, "help": "OK si dans les limites du Cameroun (lat 1,6–13,1 ; lon 8,4–16,2)."},
+          {"key": "carte", "label": "Carte", "type": "text", "input": false},
+          {"key": "annee_plantation", "label": "Année plantation", "type": "integer", "input": true, "min": 1900, "max": 2100},
+          {"key": "statut_foncier", "label": "Statut foncier", "type": "select", "input": true, "list": "statuts_fonciers"},
+          {"key": "foret_classee", "label": "Forêt classée / zone protégée ?", "type": "yesno", "input": true},
+          {"key": "date_leve_gps", "label": "Date du levé GPS", "type": "date", "input": true},
+          {"key": "observations", "label": "Observations", "type": "text", "input": true}
+        ]
+      },
+      "journal": {
+        "label": "Journal du champ",
+        "order": 3,
+        "sequence": {"prefix": "JC-", "pad": 4},
+        "fields": [
+          {"key": "numero", "label": "N°", "type": "text", "input": false},
+          {"key": "date", "label": "Date", "type": "date", "input": true, "required": true},
+          {"key": "code_producteur", "label": "Code producteur", "type": "select", "input": true, "ref": {"sheet": "producteurs", "key": "code"}},
+          {"key": "code_parcelle", "label": "Code parcelle", "type": "select", "input": true, "ref": {"sheet": "parcelles", "key": "code"}},
+          {"key": "activite", "label": "Activité", "type": "select", "input": true, "list": "activites"},
+          {"key": "intrant_produit", "label": "Intrant / produit", "type": "text", "input": true},
+          {"key": "quantite", "label": "Quantité", "type": "number", "input": true, "min": 0},
+          {"key": "unite", "label": "Unité", "type": "select", "input": true, "list": "unites"},
+          {"key": "main_oeuvre", "label": "Main-d'œuvre (pers.)", "type": "number", "input": true, "min": 0},
+          {"key": "observations", "label": "Observations", "type": "text", "input": true},
+          {"key": "agent", "label": "Agent", "type": "text", "input": true},
+          {"key": "controle", "label": "Contrôle", "type": "text", "input": false}
+        ]
+      },
+      "livraisons": {
+        "label": "Livraisons",
+        "order": 4,
+        "fields": [
+          {"key": "n_lot", "label": "N° lot", "type": "text", "input": true, "required": true, "unique": true},
+          {"key": "date", "label": "Date", "type": "date", "input": true},
+          {"key": "code_producteur", "label": "Code producteur", "type": "select", "input": true, "ref": {"sheet": "producteurs", "key": "code"}},
+          {"key": "producteur", "label": "Producteur", "type": "text", "input": false},
+          {"key": "code_parcelle_origine", "label": "Parcelle d'origine", "type": "select", "input": true, "ref": {"sheet": "parcelles", "key": "code"}},
+          {"key": "produit", "label": "Produit", "type": "select", "input": true, "list": "cultures"},
+          {"key": "poids_brut_kg", "label": "Poids brut (kg)", "type": "number", "input": true, "min": 0},
+          {"key": "tare_kg", "label": "Tare (kg)", "type": "number", "input": true, "min": 0},
+          {"key": "poids_net_kg", "label": "Poids net (kg)", "type": "number", "input": false, "help": "Brut − tare."},
+          {"key": "humidite_pct", "label": "Humidité (%)", "type": "number", "input": true, "min": 0, "max": 100},
+          {"key": "grade", "label": "Grade", "type": "select", "input": true, "list": "grades"},
+          {"key": "seuil_humidite", "label": "Seuil humidité (%)", "type": "number", "input": false},
+          {"key": "decision_entree", "label": "Décision à l'entrée", "type": "text", "input": false},
+          {"key": "motif_observation", "label": "Motif / observation", "type": "text", "input": true},
+          {"key": "prix_achat_fcfa_kg", "label": "Prix d'achat (FCFA/kg)", "type": "number", "input": true, "min": 0},
+          {"key": "montant_fcfa", "label": "Montant (FCFA)", "type": "integer", "input": false},
+          {"key": "statut_producteur", "label": "Statut producteur", "type": "text", "input": false},
+          {"key": "saisi_par", "label": "Saisi par", "type": "text", "input": true}
+        ]
+      },
+      "couts": {
+        "label": "Coûts",
+        "order": 5,
+        "sequence": {"prefix": "CO-", "pad": 4},
+        "fields": [
+          {"key": "numero", "label": "N°", "type": "text", "input": false},
+          {"key": "date", "label": "Date", "type": "date", "input": true, "required": true},
+          {"key": "code_producteur", "label": "Code producteur (vide = coût général)", "type": "select", "input": true, "ref": {"sheet": "producteurs", "key": "code"}, "optional_ref": true},
+          {"key": "categorie", "label": "Catégorie", "type": "select", "input": true, "list": "categories_couts"},
+          {"key": "libelle", "label": "Libellé", "type": "text", "input": true},
+          {"key": "montant_fcfa", "label": "Montant (FCFA)", "type": "integer", "input": true, "min": 0},
+          {"key": "saisi_par", "label": "Saisi par", "type": "text", "input": true}
+        ]
+      }
+    }
+  },
+  "achats": {
+    "label": "Achats Bord-Champ",
+    "sheets": {
+      "producteurs": {
+        "label": "Producteurs",
+        "order": 1,
+        "fields": [
+          {"key": "code", "label": "Code", "type": "text", "input": true, "required": true, "unique": true, "help": "Code unique du producteur, ex. PR-001."},
+          {"key": "nom_prenoms", "label": "Nom & prénoms", "type": "text", "input": true, "required": true},
+          {"key": "village_zone", "label": "Village / zone", "type": "text", "input": true},
+          {"key": "telephone", "label": "Téléphone", "type": "text", "input": true, "sensitive": true},
+          {"key": "n_carte_piece", "label": "N° carte / pièce", "type": "text", "input": true, "sensitive": true},
+          {"key": "pisteur", "label": "Pisteur", "type": "select", "input": true, "list": "pisteurs"},
+          {"key": "groupement", "label": "Groupement", "type": "text", "input": true},
+          {"key": "kg_livres", "label": "Kg livrés", "type": "number", "input": false},
+          {"key": "valeur", "label": "Valeur (FCFA)", "type": "integer", "input": false},
+          {"key": "paye", "label": "Payé (FCFA)", "type": "integer", "input": false},
+          {"key": "avances", "label": "Avances (FCFA)", "type": "integer", "input": false},
+          {"key": "retenues", "label": "Retenues (FCFA)", "type": "integer", "input": false},
+          {"key": "avance_a_recouvrer", "label": "Avance à recouvrer", "type": "integer", "input": false},
+          {"key": "reste_a_payer", "label": "Reste à payer", "type": "integer", "input": false},
+          {"key": "statut", "label": "Statut", "type": "text", "input": false},
+          {"key": "controle", "label": "Contrôle", "type": "text", "input": false}
+        ]
+      },
+      "pesees": {
+        "label": "Pesées",
+        "order": 2,
+        "sequence": {"prefix": "PE-", "pad": 4},
+        "fields": [
+          {"key": "numero", "label": "N° pesée", "type": "text", "input": false},
+          {"key": "date", "label": "Date", "type": "date", "input": true, "required": true},
+          {"key": "code_producteur", "label": "Code producteur", "type": "select", "input": true, "required": true, "ref": {"sheet": "producteurs", "key": "code"}},
+          {"key": "producteur", "label": "Producteur", "type": "text", "input": false},
+          {"key": "produit", "label": "Produit", "type": "select", "input": true, "required": true, "list": "produits"},
+          {"key": "pisteur", "label": "Pisteur", "type": "select", "input": true, "list": "pisteurs"},
+          {"key": "sacs", "label": "Sacs", "type": "number", "input": true, "min": 0},
+          {"key": "poids_brut", "label": "Poids brut (kg)", "type": "number", "input": true, "required": true, "min": 0},
+          {"key": "tare", "label": "Tare (kg)", "type": "number", "input": true, "min": 0},
+          {"key": "poids_net", "label": "Poids net (kg)", "type": "number", "input": false},
+          {"key": "prix_paye", "label": "Prix payé (FCFA/kg)", "type": "number", "input": true, "required": true, "min": 0},
+          {"key": "ecart_plancher", "label": "Écart/kg plancher", "type": "number", "input": false},
+          {"key": "montant_du", "label": "Montant dû (FCFA)", "type": "integer", "input": false},
+          {"key": "regle", "label": "Réglé (FCFA)", "type": "integer", "input": false},
+          {"key": "reste_a_payer", "label": "Reste à payer", "type": "integer", "input": false},
+          {"key": "statut", "label": "Statut", "type": "text", "input": false},
+          {"key": "controle", "label": "Contrôle", "type": "text", "input": false}
+        ]
+      },
+      "paiements": {
+        "label": "Paiements",
+        "order": 3,
+        "sequence": {"prefix": "RG-", "pad": 4},
+        "fields": [
+          {"key": "numero", "label": "N° règlement", "type": "text", "input": false},
+          {"key": "date", "label": "Date", "type": "date", "input": true, "required": true},
+          {"key": "n_pesee", "label": "N° pesée", "type": "select", "input": true, "required": true, "ref": {"sheet": "pesees", "key": "numero"}},
+          {"key": "code", "label": "Code", "type": "text", "input": false},
+          {"key": "producteur", "label": "Producteur", "type": "text", "input": false},
+          {"key": "montant_paye", "label": "Montant payé (FCFA)", "type": "integer", "input": true, "min": 0},
+          {"key": "retenue_avance", "label": "Retenue avance (FCFA)", "type": "integer", "input": true, "min": 0},
+          {"key": "mode_paiement", "label": "Mode de paiement", "type": "select", "input": true, "list": "moyens_paiement", "required_when": "montant_paye"},
+          {"key": "n_transaction", "label": "N° transaction", "type": "text", "input": true},
+          {"key": "paye_par", "label": "Payé par (pisteur)", "type": "select", "input": true, "list": "pisteurs"},
+          {"key": "cle", "label": "Clé", "type": "text", "input": false},
+          {"key": "controle", "label": "Contrôle", "type": "text", "input": false}
+        ]
+      },
+      "avances": {
+        "label": "Avances",
+        "order": 4,
+        "sequence": {"prefix": "AV-", "pad": 4},
+        "fields": [
+          {"key": "numero", "label": "N° avance", "type": "text", "input": false},
+          {"key": "date", "label": "Date", "type": "date", "input": true, "required": true},
+          {"key": "code_producteur", "label": "Code producteur", "type": "select", "input": true, "required": true, "ref": {"sheet": "producteurs", "key": "code"}},
+          {"key": "producteur", "label": "Producteur", "type": "text", "input": false},
+          {"key": "montant", "label": "Montant (FCFA)", "type": "integer", "input": true, "required": true, "min": 0},
+          {"key": "mode_paiement", "label": "Mode de paiement", "type": "select", "input": true, "list": "moyens_paiement", "required": true},
+          {"key": "n_transaction", "label": "N° transaction", "type": "text", "input": true},
+          {"key": "motif", "label": "Motif", "type": "select", "input": true, "list": "motifs_avance"},
+          {"key": "pisteur", "label": "Pisteur (qui remet)", "type": "select", "input": true, "list": "pisteurs"},
+          {"key": "controle", "label": "Contrôle", "type": "text", "input": false}
+        ]
+      },
+      "fonds_pisteurs": {
+        "label": "Fonds pisteurs",
+        "order": 5,
+        "sequence": {"prefix": "FP-", "pad": 4},
+        "fields": [
+          {"key": "numero", "label": "N°", "type": "text", "input": false},
+          {"key": "date", "label": "Date", "type": "date", "input": true, "required": true},
+          {"key": "pisteur", "label": "Pisteur", "type": "select", "input": true, "required": true, "list": "pisteurs"},
+          {"key": "type", "label": "Type", "type": "select", "input": true, "required": true, "list": ["Fonds remis", "Fonds restitué"]},
+          {"key": "montant", "label": "Montant (FCFA)", "type": "integer", "input": true, "required": true, "min": 0},
+          {"key": "mode_paiement", "label": "Mode de paiement", "type": "select", "input": true, "required": true, "list": "moyens_paiement"},
+          {"key": "n_transaction", "label": "N° transaction", "type": "text", "input": true},
+          {"key": "controle", "label": "Contrôle", "type": "text", "input": false}
+        ]
+      },
+      "ventes": {
+        "label": "Ventes",
+        "order": 6,
+        "sequence": {"prefix": "LV-", "pad": 4},
+        "fields": [
+          {"key": "numero", "label": "N° livraison", "type": "text", "input": false},
+          {"key": "date", "label": "Date", "type": "date", "input": true, "required": true},
+          {"key": "produit", "label": "Produit", "type": "select", "input": true, "required": true, "list": "produits"},
+          {"key": "acheteur", "label": "Acheteur", "type": "text", "input": true, "required": true},
+          {"key": "sacs", "label": "Sacs", "type": "number", "input": true, "min": 0},
+          {"key": "poids_livre", "label": "Poids livré (kg)", "type": "number", "input": true, "required": true, "min": 0},
+          {"key": "prix", "label": "Prix (FCFA/kg)", "type": "number", "input": true, "required": true, "min": 0},
+          {"key": "montant_ht", "label": "Montant HT (FCFA)", "type": "integer", "input": false},
+          {"key": "tva", "label": "TVA (FCFA)", "type": "integer", "input": false},
+          {"key": "montant_ttc", "label": "Montant TTC (FCFA)", "type": "integer", "input": false},
+          {"key": "mode_paiement", "label": "Mode de paiement", "type": "select", "input": true, "list": "moyens_paiement"},
+          {"key": "statut_paiement", "label": "Statut", "type": "select", "input": true, "required": true, "list": ["Payée", "En attente", "Annulée"]},
+          {"key": "controle", "label": "Contrôle", "type": "text", "input": false}
+        ]
+      },
+      "charges": {
+        "label": "Charges",
+        "order": 7,
+        "sequence": {"prefix": "CH-", "pad": 4},
+        "fields": [
+          {"key": "numero", "label": "N°", "type": "text", "input": false},
+          {"key": "date", "label": "Date", "type": "date", "input": true, "required": true},
+          {"key": "categorie", "label": "Catégorie", "type": "select", "input": true, "list": "categories_charges"},
+          {"key": "libelle", "label": "Libellé", "type": "text", "input": true},
+          {"key": "montant", "label": "Montant (FCFA)", "type": "integer", "input": true, "required": true, "min": 0},
+          {"key": "mode_paiement", "label": "Mode de paiement", "type": "select", "input": true, "list": "moyens_paiement"},
+          {"key": "periodicite", "label": "Périodicité", "type": "select", "input": true, "list": ["Ponctuel", "Hebdomadaire", "Mensuel", "Annuel"]},
+          {"key": "controle", "label": "Contrôle", "type": "text", "input": false}
+        ]
+      }
+    }
+  }
+}

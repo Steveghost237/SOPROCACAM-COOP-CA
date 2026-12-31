@@ -1,0 +1,2881 @@
+{
+ "PRODUCTEURS": {
+  "B": {
+   "header": "CODE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "PR-001",
+     "cached": "PR-001"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "PR-002",
+     "cached": "PR-002"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "PR-003",
+     "cached": "PR-003"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "PR-004",
+     "cached": "PR-004"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "PR-005",
+     "cached": "PR-005"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "PR-006",
+     "cached": "PR-006"
+    }
+   ]
+  },
+  "C": {
+   "header": "NOM & PRÉNOMS",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "MBARGA Joseph",
+     "cached": "MBARGA Joseph"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "NGONO Marie-Thérèse",
+     "cached": "NGONO Marie-Thérèse"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "ATANGANA Paul",
+     "cached": "ATANGANA Paul"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "EKANI Sylvie",
+     "cached": "EKANI Sylvie"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "ESSOMBA Pierre",
+     "cached": "ESSOMBA Pierre"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "ABENA Clarisse",
+     "cached": "ABENA Clarisse"
+    }
+   ]
+  },
+  "D": {
+   "header": "SEXE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "M",
+     "cached": "M"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "F",
+     "cached": "F"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "M",
+     "cached": "M"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "F",
+     "cached": "F"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "M",
+     "cached": "M"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "F",
+     "cached": "F"
+    }
+   ]
+  },
+  "E": {
+   "header": "VILLAGE / ZONE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Mbalmayo",
+     "cached": "Mbalmayo"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Bokito",
+     "cached": "Bokito"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Ebolowa",
+     "cached": "Ebolowa"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Obala",
+     "cached": "Obala"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Bafia",
+     "cached": "Bafia"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Mbalmayo",
+     "cached": "Mbalmayo"
+    }
+   ]
+  },
+  "F": {
+   "header": "TÉLÉPHONE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "+237 677 00 00 01",
+     "cached": "+237 677 00 00 01"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "+237 677 00 00 02",
+     "cached": "+237 677 00 00 02"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "+237 677 00 00 03",
+     "cached": "+237 677 00 00 03"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "+237 677 00 00 04",
+     "cached": "+237 677 00 00 04"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "+237 677 00 00 05",
+     "cached": "+237 677 00 00 05"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "+237 677 00 00 06",
+     "cached": "+237 677 00 00 06"
+    }
+   ]
+  },
+  "G": {
+   "header": "N° CNI",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "112233441",
+     "cached": "112233441"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "112233442",
+     "cached": "112233442"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "112233443",
+     "cached": "112233443"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "112233444",
+     "cached": "112233444"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "112233445",
+     "cached": "112233445"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "112233446",
+     "cached": "112233446"
+    }
+   ]
+  },
+  "H": {
+   "header": "GROUPEMENT / GIC",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "GIC Espoir",
+     "cached": "GIC Espoir"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "GIC Espoir",
+     "cached": "GIC Espoir"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Coop Union",
+     "cached": "Coop Union"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Coop Union",
+     "cached": "Coop Union"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "GIC Espoir",
+     "cached": "GIC Espoir"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Coop Union",
+     "cached": "Coop Union"
+    }
+   ]
+  },
+  "I": {
+   "header": "CULTURE PRINCIPALE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Café Robusta",
+     "cached": "Café Robusta"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Café Robusta",
+     "cached": "Café Robusta"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    }
+   ]
+  },
+  "J": {
+   "header": "CERTIFICATION",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Rainforest Alliance",
+     "cached": "Rainforest Alliance"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Aucune",
+     "cached": "Aucune"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "UTZ",
+     "cached": "UTZ"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Aucune",
+     "cached": "Aucune"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Bio",
+     "cached": "Bio"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Fairtrade",
+     "cached": "Fairtrade"
+    }
+   ]
+  },
+  "K": {
+   "header": "IDENTITÉ VÉRIFIÉE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    }
+   ]
+  },
+  "L": {
+   "header": "PARCELLES GÉOLOCALISÉES",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Non",
+     "cached": "Non"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    }
+   ]
+  },
+  "M": {
+   "header": "ZÉRO DÉFORESTATION",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Non",
+     "cached": "Non"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    }
+   ]
+  },
+  "N": {
+   "header": "PAS DE TRAVAIL D'ENFANTS",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Non",
+     "cached": "Non"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    }
+   ]
+  },
+  "O": {
+   "header": "POST-RÉCOLTE CONFORME",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Non",
+     "cached": "Non"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Non",
+     "cached": "Non"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    }
+   ]
+  },
+  "P": {
+   "header": "CONTRAT / ADHÉSION SIGNÉ",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Non",
+     "cached": "Non"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    }
+   ]
+  },
+  "Q": {
+   "header": "FORMATION REÇUE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Non",
+     "cached": "Non"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Non",
+     "cached": "Non"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Non",
+     "cached": "Non"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    }
+   ]
+  },
+  "R": {
+   "header": "LIVRAISONS TRACÉES",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Non",
+     "cached": "Non"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Non",
+     "cached": "Non"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Non",
+     "cached": "Non"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    }
+   ]
+  },
+  "S": {
+   "header": "SCORE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": "=IF(B6=\"\",\"\",COUNTIF(K6:R6,\"Oui\")/8)",
+     "raw": null,
+     "cached": 1
+    },
+    {
+     "row": 7,
+     "formula": "=IF(B7=\"\",\"\",COUNTIF(K7:R7,\"Oui\")/8)",
+     "raw": null,
+     "cached": 0.875
+    },
+    {
+     "row": 8,
+     "formula": "=IF(B8=\"\",\"\",COUNTIF(K8:R8,\"Oui\")/8)",
+     "raw": null,
+     "cached": 0.625
+    },
+    {
+     "row": 9,
+     "formula": "=IF(B9=\"\",\"\",COUNTIF(K9:R9,\"Oui\")/8)",
+     "raw": null,
+     "cached": 0.875
+    },
+    {
+     "row": 10,
+     "formula": "=IF(B10=\"\",\"\",COUNTIF(K10:R10,\"Oui\")/8)",
+     "raw": null,
+     "cached": 0.125
+    },
+    {
+     "row": 11,
+     "formula": "=IF(B11=\"\",\"\",COUNTIF(K11:R11,\"Oui\")/8)",
+     "raw": null,
+     "cached": 1
+    }
+   ]
+  },
+  "T": {
+   "header": "STATUT",
+   "samples": [
+    {
+     "row": 6,
+     "formula": "=IF(B6=\"\",\"\",IF(S6>=seuil_qualifie,\"Qualifié\",IF(S6>=seuil_complete,\"À compléter\",\"Non qualifié\")))",
+     "raw": null,
+     "cached": "Qualifié"
+    },
+    {
+     "row": 7,
+     "formula": "=IF(B7=\"\",\"\",IF(S7>=seuil_qualifie,\"Qualifié\",IF(S7>=seuil_complete,\"À compléter\",\"Non qualifié\")))",
+     "raw": null,
+     "cached": "Qualifié"
+    },
+    {
+     "row": 8,
+     "formula": "=IF(B8=\"\",\"\",IF(S8>=seuil_qualifie,\"Qualifié\",IF(S8>=seuil_complete,\"À compléter\",\"Non qualifié\")))",
+     "raw": null,
+     "cached": "À compléter"
+    },
+    {
+     "row": 9,
+     "formula": "=IF(B9=\"\",\"\",IF(S9>=seuil_qualifie,\"Qualifié\",IF(S9>=seuil_complete,\"À compléter\",\"Non qualifié\")))",
+     "raw": null,
+     "cached": "Qualifié"
+    },
+    {
+     "row": 10,
+     "formula": "=IF(B10=\"\",\"\",IF(S10>=seuil_qualifie,\"Qualifié\",IF(S10>=seuil_complete,\"À compléter\",\"Non qualifié\")))",
+     "raw": null,
+     "cached": "Non qualifié"
+    },
+    {
+     "row": 11,
+     "formula": "=IF(B11=\"\",\"\",IF(S11>=seuil_qualifie,\"Qualifié\",IF(S11>=seuil_complete,\"À compléter\",\"Non qualifié\")))",
+     "raw": null,
+     "cached": "Qualifié"
+    }
+   ]
+  },
+  "U": {
+   "header": "NB PARCELLES",
+   "samples": [
+    {
+     "row": 6,
+     "formula": "=IF(B6=\"\",\"\",COUNTIF(PARCELLES!$C$6:$C$605,B6))",
+     "raw": null,
+     "cached": 2
+    },
+    {
+     "row": 7,
+     "formula": "=IF(B7=\"\",\"\",COUNTIF(PARCELLES!$C$6:$C$605,B7))",
+     "raw": null,
+     "cached": 1
+    },
+    {
+     "row": 8,
+     "formula": "=IF(B8=\"\",\"\",COUNTIF(PARCELLES!$C$6:$C$605,B8))",
+     "raw": null,
+     "cached": 1
+    },
+    {
+     "row": 9,
+     "formula": "=IF(B9=\"\",\"\",COUNTIF(PARCELLES!$C$6:$C$605,B9))",
+     "raw": null,
+     "cached": 1
+    },
+    {
+     "row": 10,
+     "formula": "=IF(B10=\"\",\"\",COUNTIF(PARCELLES!$C$6:$C$605,B10))",
+     "raw": null,
+     "cached": 1
+    },
+    {
+     "row": 11,
+     "formula": "=IF(B11=\"\",\"\",COUNTIF(PARCELLES!$C$6:$C$605,B11))",
+     "raw": null,
+     "cached": 2
+    }
+   ]
+  },
+  "V": {
+   "header": "SUPERFICIE (ha)",
+   "samples": [
+    {
+     "row": 6,
+     "formula": "=IF(B6=\"\",\"\",SUMIF(PARCELLES!$C$6:$C$605,B6,PARCELLES!$F$6:$F$605))",
+     "raw": null,
+     "cached": 5.5
+    },
+    {
+     "row": 7,
+     "formula": "=IF(B7=\"\",\"\",SUMIF(PARCELLES!$C$6:$C$605,B7,PARCELLES!$F$6:$F$605))",
+     "raw": null,
+     "cached": 4
+    },
+    {
+     "row": 8,
+     "formula": "=IF(B8=\"\",\"\",SUMIF(PARCELLES!$C$6:$C$605,B8,PARCELLES!$F$6:$F$605))",
+     "raw": null,
+     "cached": 5.2
+    },
+    {
+     "row": 9,
+     "formula": "=IF(B9=\"\",\"\",SUMIF(PARCELLES!$C$6:$C$605,B9,PARCELLES!$F$6:$F$605))",
+     "raw": null,
+     "cached": 1.8
+    },
+    {
+     "row": 10,
+     "formula": "=IF(B10=\"\",\"\",SUMIF(PARCELLES!$C$6:$C$605,B10,PARCELLES!$F$6:$F$605))",
+     "raw": null,
+     "cached": 2.5
+    },
+    {
+     "row": 11,
+     "formula": "=IF(B11=\"\",\"\",SUMIF(PARCELLES!$C$6:$C$605,B11,PARCELLES!$F$6:$F$605))",
+     "raw": null,
+     "cached": 4.5
+    }
+   ]
+  },
+  "W": {
+   "header": "KG NETS LIVRÉS",
+   "samples": [
+    {
+     "row": 6,
+     "formula": "=IF(B6=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B6,LIVRAISONS!$J$6:$J$1005))",
+     "raw": null,
+     "cached": 1373
+    },
+    {
+     "row": 7,
+     "formula": "=IF(B7=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B7,LIVRAISONS!$J$6:$J$1005))",
+     "raw": null,
+     "cached": 707
+    },
+    {
+     "row": 8,
+     "formula": "=IF(B8=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B8,LIVRAISONS!$J$6:$J$1005))",
+     "raw": null,
+     "cached": 925
+    },
+    {
+     "row": 9,
+     "formula": "=IF(B9=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B9,LIVRAISONS!$J$6:$J$1005))",
+     "raw": null,
+     "cached": 518
+    },
+    {
+     "row": 10,
+     "formula": "=IF(B10=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B10,LIVRAISONS!$J$6:$J$1005))",
+     "raw": null,
+     "cached": 298
+    },
+    {
+     "row": 11,
+     "formula": "=IF(B11=\"\",\"\",SUMIF(LIVRAISONS!$D$6:$D$1005,B11,LIVRAISONS!$J$6:$J$1005))",
+     "raw": null,
+     "cached": 1045
+    }
+   ]
+  },
+  "X": {
+   "header": "DERNIÈRE VISITE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "2026-10-05",
+     "cached": "2026-10-05"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "2026-10-07",
+     "cached": "2026-10-07"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "2026-10-09",
+     "cached": "2026-10-09"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "2026-10-12",
+     "cached": "2026-10-12"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "2026-10-14",
+     "cached": "2026-10-14"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "2026-10-15",
+     "cached": "2026-10-15"
+    }
+   ]
+  },
+  "Y": {
+   "header": "AGENT / PISTEUR",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Agent A",
+     "cached": "Agent A"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Agent A",
+     "cached": "Agent A"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Agent B",
+     "cached": "Agent B"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Agent B",
+     "cached": "Agent B"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Agent B",
+     "cached": "Agent B"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Agent A",
+     "cached": "Agent A"
+    }
+   ]
+  }
+ },
+ "PARCELLES": {
+  "B": {
+   "header": "CODE PARCELLE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "PA-001",
+     "cached": "PA-001"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "PA-002",
+     "cached": "PA-002"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "PA-003",
+     "cached": "PA-003"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "PA-004",
+     "cached": "PA-004"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "PA-005",
+     "cached": "PA-005"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "PA-006",
+     "cached": "PA-006"
+    }
+   ]
+  },
+  "C": {
+   "header": "CODE PRODUCTEUR",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "PR-001",
+     "cached": "PR-001"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "PR-001",
+     "cached": "PR-001"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "PR-002",
+     "cached": "PR-002"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "PR-003",
+     "cached": "PR-003"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "PR-004",
+     "cached": "PR-004"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "PR-005",
+     "cached": "PR-005"
+    }
+   ]
+  },
+  "D": {
+   "header": "PRODUCTEUR",
+   "samples": [
+    {
+     "row": 6,
+     "formula": "=IF(C6=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(C6,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "MBARGA Joseph"
+    },
+    {
+     "row": 7,
+     "formula": "=IF(C7=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(C7,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "MBARGA Joseph"
+    },
+    {
+     "row": 8,
+     "formula": "=IF(C8=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(C8,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "NGONO Marie-Thérèse"
+    },
+    {
+     "row": 9,
+     "formula": "=IF(C9=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(C9,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "ATANGANA Paul"
+    },
+    {
+     "row": 10,
+     "formula": "=IF(C10=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(C10,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "EKANI Sylvie"
+    },
+    {
+     "row": 11,
+     "formula": "=IF(C11=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(C11,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "ESSOMBA Pierre"
+    }
+   ]
+  },
+  "E": {
+   "header": "CULTURE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Café Robusta",
+     "cached": "Café Robusta"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Café Robusta",
+     "cached": "Café Robusta"
+    }
+   ]
+  },
+  "F": {
+   "header": "SUPERFICIE (ha)",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": 3.5,
+     "cached": 3.5
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 2,
+     "cached": 2
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 4,
+     "cached": 4
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 5.2,
+     "cached": 5.2
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 1.8,
+     "cached": 1.8
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 2.5,
+     "cached": 2.5
+    }
+   ]
+  },
+  "G": {
+   "header": "LATITUDE (°)",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": 3.52,
+     "cached": 3.52
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 3.526,
+     "cached": 3.526
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 4.58,
+     "cached": 4.58
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 2.9,
+     "cached": 2.9
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 4.17,
+     "cached": 4.17
+    }
+   ]
+  },
+  "H": {
+   "header": "LONGITUDE (°)",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": 11.5,
+     "cached": 11.5
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 11.51,
+     "cached": 11.51
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 11.12,
+     "cached": 11.12
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 11.15,
+     "cached": 11.15
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 11.53,
+     "cached": 11.53
+    }
+   ]
+  },
+  "I": {
+   "header": "CONTRÔLE GPS",
+   "samples": [
+    {
+     "row": 6,
+     "formula": "=IF(B6=\"\",\"\",IF(OR(G6=\"\",H6=\"\"),\"À géolocaliser\",IF(AND(G6>=1.6,G6<=13.1,H6>=8.4,H6<=16.2),\"OK\",\"Hors Cameroun\")))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 7,
+     "formula": "=IF(B7=\"\",\"\",IF(OR(G7=\"\",H7=\"\"),\"À géolocaliser\",IF(AND(G7>=1.6,G7<=13.1,H7>=8.4,H7<=16.2),\"OK\",\"Hors Cameroun\")))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 8,
+     "formula": "=IF(B8=\"\",\"\",IF(OR(G8=\"\",H8=\"\"),\"À géolocaliser\",IF(AND(G8>=1.6,G8<=13.1,H8>=8.4,H8<=16.2),\"OK\",\"Hors Cameroun\")))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 9,
+     "formula": "=IF(B9=\"\",\"\",IF(OR(G9=\"\",H9=\"\"),\"À géolocaliser\",IF(AND(G9>=1.6,G9<=13.1,H9>=8.4,H9<=16.2),\"OK\",\"Hors Cameroun\")))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 10,
+     "formula": "=IF(B10=\"\",\"\",IF(OR(G10=\"\",H10=\"\"),\"À géolocaliser\",IF(AND(G10>=1.6,G10<=13.1,H10>=8.4,H10<=16.2),\"OK\",\"Hors Cameroun\")))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 11,
+     "formula": "=IF(B11=\"\",\"\",IF(OR(G11=\"\",H11=\"\"),\"À géolocaliser\",IF(AND(G11>=1.6,G11<=13.1,H11>=8.4,H11<=16.2),\"OK\",\"Hors Cameroun\")))",
+     "raw": null,
+     "cached": "À géolocaliser"
+    }
+   ]
+  },
+  "J": {
+   "header": "CARTE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": "=IF(I6=\"OK\",HYPERLINK(\"https://www.google.com/maps?q=\"&SUBSTITUTE(G6,\",\",\".\")&\",\"&SUBSTITUTE(H6,\",\",\".\"),\"Voir sur la carte\"),\"\")",
+     "raw": null,
+     "cached": "Voir sur la carte"
+    },
+    {
+     "row": 7,
+     "formula": "=IF(I7=\"OK\",HYPERLINK(\"https://www.google.com/maps?q=\"&SUBSTITUTE(G7,\",\",\".\")&\",\"&SUBSTITUTE(H7,\",\",\".\"),\"Voir sur la carte\"),\"\")",
+     "raw": null,
+     "cached": "Voir sur la carte"
+    },
+    {
+     "row": 8,
+     "formula": "=IF(I8=\"OK\",HYPERLINK(\"https://www.google.com/maps?q=\"&SUBSTITUTE(G8,\",\",\".\")&\",\"&SUBSTITUTE(H8,\",\",\".\"),\"Voir sur la carte\"),\"\")",
+     "raw": null,
+     "cached": "Voir sur la carte"
+    },
+    {
+     "row": 9,
+     "formula": "=IF(I9=\"OK\",HYPERLINK(\"https://www.google.com/maps?q=\"&SUBSTITUTE(G9,\",\",\".\")&\",\"&SUBSTITUTE(H9,\",\",\".\"),\"Voir sur la carte\"),\"\")",
+     "raw": null,
+     "cached": "Voir sur la carte"
+    },
+    {
+     "row": 10,
+     "formula": "=IF(I10=\"OK\",HYPERLINK(\"https://www.google.com/maps?q=\"&SUBSTITUTE(G10,\",\",\".\")&\",\"&SUBSTITUTE(H10,\",\",\".\"),\"Voir sur la carte\"),\"\")",
+     "raw": null,
+     "cached": "Voir sur la carte"
+    },
+    {
+     "row": 11,
+     "formula": "=IF(I11=\"OK\",HYPERLINK(\"https://www.google.com/maps?q=\"&SUBSTITUTE(G11,\",\",\".\")&\",\"&SUBSTITUTE(H11,\",\",\".\"),\"Voir sur la carte\"),\"\")",
+     "raw": null,
+     "cached": null
+    }
+   ]
+  },
+  "K": {
+   "header": "ANNÉE PLANTATION",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": 2012,
+     "cached": 2012
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 2016,
+     "cached": 2016
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 2009,
+     "cached": 2009
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 2005,
+     "cached": 2005
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 2014,
+     "cached": 2014
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 2018,
+     "cached": 2018
+    }
+   ]
+  },
+  "L": {
+   "header": "STATUT FONCIER",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Propriétaire",
+     "cached": "Propriétaire"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Propriétaire",
+     "cached": "Propriétaire"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Héritage familial",
+     "cached": "Héritage familial"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Propriétaire",
+     "cached": "Propriétaire"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Location",
+     "cached": "Location"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Propriétaire",
+     "cached": "Propriétaire"
+    }
+   ]
+  },
+  "M": {
+   "header": "FORÊT CLASSÉE / ZONE PROTÉGÉE ?",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Non",
+     "cached": "Non"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Non",
+     "cached": "Non"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Non",
+     "cached": "Non"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Oui",
+     "cached": "Oui"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Non",
+     "cached": "Non"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Non",
+     "cached": "Non"
+    }
+   ]
+  },
+  "N": {
+   "header": "DATE DU LEVÉ GPS",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "2026-09-20",
+     "cached": "2026-09-20"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "2026-09-20",
+     "cached": "2026-09-20"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "2026-09-20",
+     "cached": "2026-09-20"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "2026-09-20",
+     "cached": "2026-09-20"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "2026-09-20",
+     "cached": "2026-09-20"
+    }
+   ]
+  },
+  "O": {
+   "header": "OBSERVATIONS",
+   "samples": []
+  }
+ },
+ "JOURNAL": {
+  "B": {
+   "header": "N°",
+   "samples": [
+    {
+     "row": 6,
+     "formula": "=IF(C6=\"\",\"\",\"JC-\"&TEXT(ROW()-5,\"0000\"))",
+     "raw": null,
+     "cached": "JC-0001"
+    },
+    {
+     "row": 7,
+     "formula": "=IF(C7=\"\",\"\",\"JC-\"&TEXT(ROW()-5,\"0000\"))",
+     "raw": null,
+     "cached": "JC-0002"
+    },
+    {
+     "row": 8,
+     "formula": "=IF(C8=\"\",\"\",\"JC-\"&TEXT(ROW()-5,\"0000\"))",
+     "raw": null,
+     "cached": "JC-0003"
+    },
+    {
+     "row": 9,
+     "formula": "=IF(C9=\"\",\"\",\"JC-\"&TEXT(ROW()-5,\"0000\"))",
+     "raw": null,
+     "cached": "JC-0004"
+    },
+    {
+     "row": 10,
+     "formula": "=IF(C10=\"\",\"\",\"JC-\"&TEXT(ROW()-5,\"0000\"))",
+     "raw": null,
+     "cached": "JC-0005"
+    },
+    {
+     "row": 11,
+     "formula": "=IF(C11=\"\",\"\",\"JC-\"&TEXT(ROW()-5,\"0000\"))",
+     "raw": null,
+     "cached": "JC-0006"
+    }
+   ]
+  },
+  "C": {
+   "header": "DATE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "2026-09-22",
+     "cached": "2026-09-22"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "2026-09-24",
+     "cached": "2026-09-24"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "2026-09-30",
+     "cached": "2026-09-30"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "2026-10-02",
+     "cached": "2026-10-02"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "2026-10-03",
+     "cached": "2026-10-03"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "2026-10-05",
+     "cached": "2026-10-05"
+    }
+   ]
+  },
+  "D": {
+   "header": "CODE PRODUCTEUR",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "PR-001",
+     "cached": "PR-001"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "PR-001",
+     "cached": "PR-001"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "PR-002",
+     "cached": "PR-002"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "PR-003",
+     "cached": "PR-003"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "PR-004",
+     "cached": "PR-004"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "PR-001",
+     "cached": "PR-001"
+    }
+   ]
+  },
+  "E": {
+   "header": "CODE PARCELLE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "PA-001",
+     "cached": "PA-001"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "PA-002",
+     "cached": "PA-002"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "PA-003",
+     "cached": "PA-003"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "PA-004",
+     "cached": "PA-004"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "PA-005",
+     "cached": "PA-005"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "PA-001",
+     "cached": "PA-001"
+    }
+   ]
+  },
+  "F": {
+   "header": "ACTIVITÉ",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Désherbage",
+     "cached": "Désherbage"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Traitement phytosanitaire",
+     "cached": "Traitement phytosanitaire"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Récolte",
+     "cached": "Récolte"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Fermentation",
+     "cached": "Fermentation"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Taille",
+     "cached": "Taille"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Visite / conseil agent",
+     "cached": "Visite / conseil agent"
+    }
+   ]
+  },
+  "G": {
+   "header": "INTRANT / PRODUIT",
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Fongicide",
+     "cached": "Fongicide"
+    }
+   ]
+  },
+  "H": {
+   "header": "QUANTITÉ",
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 4,
+     "cached": 4
+    }
+   ]
+  },
+  "I": {
+   "header": "UNITÉ",
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "L",
+     "cached": "L"
+    }
+   ]
+  },
+  "J": {
+   "header": "MAIN-D'ŒUVRE (pers.)",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": 3,
+     "cached": 3
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 2,
+     "cached": 2
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 4,
+     "cached": 4
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 2,
+     "cached": 2
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 2,
+     "cached": 2
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 1,
+     "cached": 1
+    }
+   ]
+  },
+  "K": {
+   "header": "OBSERVATIONS",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Entretien avant récolte",
+     "cached": "Entretien avant récolte"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Application homologuée",
+     "cached": "Application homologuée"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Cabosses mûres",
+     "cached": "Cabosses mûres"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Caisses de fermentation, 6 jours",
+     "cached": "Caisses de fermentation, 6 jours"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Rappel : séchage sur claies",
+     "cached": "Rappel : séchage sur claies"
+    }
+   ]
+  },
+  "L": {
+   "header": "AGENT",
+   "samples": [
+    {
+     "row": 6,
+     "formula": "=IF(C6=\"\",\"\",IF(COUNTIF(PARCELLES!$B$6:$B$605,E6)=0,\"Parcelle inconnue\",IF(INDEX(PARCELLES!$C$6:$C$605,MATCH(E6,PARCELLES!$B$6:$B$605,0))<>D6,\"Parcelle ≠ producteur\",\"OK\")))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 7,
+     "formula": "=IF(C7=\"\",\"\",IF(COUNTIF(PARCELLES!$B$6:$B$605,E7)=0,\"Parcelle inconnue\",IF(INDEX(PARCELLES!$C$6:$C$605,MATCH(E7,PARCELLES!$B$6:$B$605,0))<>D7,\"Parcelle ≠ producteur\",\"OK\")))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 8,
+     "formula": "=IF(C8=\"\",\"\",IF(COUNTIF(PARCELLES!$B$6:$B$605,E8)=0,\"Parcelle inconnue\",IF(INDEX(PARCELLES!$C$6:$C$605,MATCH(E8,PARCELLES!$B$6:$B$605,0))<>D8,\"Parcelle ≠ producteur\",\"OK\")))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 9,
+     "formula": "=IF(C9=\"\",\"\",IF(COUNTIF(PARCELLES!$B$6:$B$605,E9)=0,\"Parcelle inconnue\",IF(INDEX(PARCELLES!$C$6:$C$605,MATCH(E9,PARCELLES!$B$6:$B$605,0))<>D9,\"Parcelle ≠ producteur\",\"OK\")))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 10,
+     "formula": "=IF(C10=\"\",\"\",IF(COUNTIF(PARCELLES!$B$6:$B$605,E10)=0,\"Parcelle inconnue\",IF(INDEX(PARCELLES!$C$6:$C$605,MATCH(E10,PARCELLES!$B$6:$B$605,0))<>D10,\"Parcelle ≠ producteur\",\"OK\")))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 11,
+     "formula": "=IF(C11=\"\",\"\",IF(COUNTIF(PARCELLES!$B$6:$B$605,E11)=0,\"Parcelle inconnue\",IF(INDEX(PARCELLES!$C$6:$C$605,MATCH(E11,PARCELLES!$B$6:$B$605,0))<>D11,\"Parcelle ≠ producteur\",\"OK\")))",
+     "raw": null,
+     "cached": "OK"
+    }
+   ]
+  },
+  "M": {
+   "header": "CONTRÔLE",
+   "samples": []
+  }
+ },
+ "LIVRAISONS": {
+  "B": {
+   "header": "N° LOT",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "LOT-0001",
+     "cached": "LOT-0001"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "LOT-0002",
+     "cached": "LOT-0002"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "LOT-0003",
+     "cached": "LOT-0003"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "LOT-0004",
+     "cached": "LOT-0004"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "LOT-0005",
+     "cached": "LOT-0005"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "LOT-0006",
+     "cached": "LOT-0006"
+    }
+   ]
+  },
+  "C": {
+   "header": "DATE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "2026-10-06",
+     "cached": "2026-10-06"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "2026-10-06",
+     "cached": "2026-10-06"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "2026-10-08",
+     "cached": "2026-10-08"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "2026-10-09",
+     "cached": "2026-10-09"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "2026-10-12",
+     "cached": "2026-10-12"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "2026-10-14",
+     "cached": "2026-10-14"
+    }
+   ]
+  },
+  "D": {
+   "header": "CODE PRODUCTEUR",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "PR-001",
+     "cached": "PR-001"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "PR-006",
+     "cached": "PR-006"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "PR-002",
+     "cached": "PR-002"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "PR-003",
+     "cached": "PR-003"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "PR-004",
+     "cached": "PR-004"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "PR-005",
+     "cached": "PR-005"
+    }
+   ]
+  },
+  "E": {
+   "header": "PRODUCTEUR",
+   "samples": [
+    {
+     "row": 6,
+     "formula": "=IF(D6=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(D6,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "MBARGA Joseph"
+    },
+    {
+     "row": 7,
+     "formula": "=IF(D7=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(D7,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "ABENA Clarisse"
+    },
+    {
+     "row": 8,
+     "formula": "=IF(D8=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(D8,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "NGONO Marie-Thérèse"
+    },
+    {
+     "row": 9,
+     "formula": "=IF(D9=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(D9,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "ATANGANA Paul"
+    },
+    {
+     "row": 10,
+     "formula": "=IF(D10=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(D10,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "EKANI Sylvie"
+    },
+    {
+     "row": 11,
+     "formula": "=IF(D11=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$6:$C$305,MATCH(D11,PRODUCTEURS!$B$6:$B$305,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "ESSOMBA Pierre"
+    }
+   ]
+  },
+  "F": {
+   "header": "PARCELLE D'ORIGINE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "PA-001",
+     "cached": "PA-001"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "PA-007",
+     "cached": "PA-007"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "PA-003",
+     "cached": "PA-003"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "PA-004",
+     "cached": "PA-004"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "PA-005",
+     "cached": "PA-005"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "PA-006",
+     "cached": "PA-006"
+    }
+   ]
+  },
+  "G": {
+   "header": "PRODUIT",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Café Robusta",
+     "cached": "Café Robusta"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Café Robusta",
+     "cached": "Café Robusta"
+    }
+   ]
+  },
+  "H": {
+   "header": "POIDS BRUT (kg)",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": 820,
+     "cached": 820
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 640,
+     "cached": 640
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 710,
+     "cached": 710
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 930,
+     "cached": 930
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 520,
+     "cached": 520
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 300,
+     "cached": 300
+    }
+   ]
+  },
+  "I": {
+   "header": "TARE (kg)",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": 4,
+     "cached": 4
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 3,
+     "cached": 3
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 3,
+     "cached": 3
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 5,
+     "cached": 5
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 2,
+     "cached": 2
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 2,
+     "cached": 2
+    }
+   ]
+  },
+  "J": {
+   "header": "POIDS NET (kg)",
+   "samples": [
+    {
+     "row": 6,
+     "formula": "=IF(OR(H6=\"\",I6=\"\"),\"\",H6-I6)",
+     "raw": null,
+     "cached": 816
+    },
+    {
+     "row": 7,
+     "formula": "=IF(OR(H7=\"\",I7=\"\"),\"\",H7-I7)",
+     "raw": null,
+     "cached": 637
+    },
+    {
+     "row": 8,
+     "formula": "=IF(OR(H8=\"\",I8=\"\"),\"\",H8-I8)",
+     "raw": null,
+     "cached": 707
+    },
+    {
+     "row": 9,
+     "formula": "=IF(OR(H9=\"\",I9=\"\"),\"\",H9-I9)",
+     "raw": null,
+     "cached": 925
+    },
+    {
+     "row": 10,
+     "formula": "=IF(OR(H10=\"\",I10=\"\"),\"\",H10-I10)",
+     "raw": null,
+     "cached": 518
+    },
+    {
+     "row": 11,
+     "formula": "=IF(OR(H11=\"\",I11=\"\"),\"\",H11-I11)",
+     "raw": null,
+     "cached": 298
+    }
+   ]
+  },
+  "K": {
+   "header": "HUMIDITÉ (%)",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": 7,
+     "cached": 7
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 6.8,
+     "cached": 6.8
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 8.4,
+     "cached": 8.4
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 7.3,
+     "cached": 7.3
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 11.8,
+     "cached": 11.8
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 13.6,
+     "cached": 13.6
+    }
+   ]
+  },
+  "L": {
+   "header": "GRADE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Grade I",
+     "cached": "Grade I"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Grade I",
+     "cached": "Grade I"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Grade II",
+     "cached": "Grade II"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Grade II",
+     "cached": "Grade II"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Grade I",
+     "cached": "Grade I"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Hors standard",
+     "cached": "Hors standard"
+    }
+   ]
+  },
+  "M": {
+   "header": "SEUIL HUMIDITÉ (%)",
+   "samples": [
+    {
+     "row": 6,
+     "formula": "=IF(G6=\"\",\"\",IF(LEFT(G6,4)=\"Café\",hum_cafe,hum_cacao))",
+     "raw": null,
+     "cached": 7.5
+    },
+    {
+     "row": 7,
+     "formula": "=IF(G7=\"\",\"\",IF(LEFT(G7,4)=\"Café\",hum_cafe,hum_cacao))",
+     "raw": null,
+     "cached": 7.5
+    },
+    {
+     "row": 8,
+     "formula": "=IF(G8=\"\",\"\",IF(LEFT(G8,4)=\"Café\",hum_cafe,hum_cacao))",
+     "raw": null,
+     "cached": 7.5
+    },
+    {
+     "row": 9,
+     "formula": "=IF(G9=\"\",\"\",IF(LEFT(G9,4)=\"Café\",hum_cafe,hum_cacao))",
+     "raw": null,
+     "cached": 7.5
+    },
+    {
+     "row": 10,
+     "formula": "=IF(G10=\"\",\"\",IF(LEFT(G10,4)=\"Café\",hum_cafe,hum_cacao))",
+     "raw": null,
+     "cached": 12.5
+    },
+    {
+     "row": 11,
+     "formula": "=IF(G11=\"\",\"\",IF(LEFT(G11,4)=\"Café\",hum_cafe,hum_cacao))",
+     "raw": null,
+     "cached": 12.5
+    }
+   ]
+  },
+  "N": {
+   "header": "DÉCISION À L'ENTRÉE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": "=IF(B6=\"\",\"\",IF(K6=\"\",\"À contrôler\",IF(K6>M6,\"Refus / à reconditionner\",IF(L6=\"Hors standard\",\"Refus\",\"Accepté\"))))",
+     "raw": null,
+     "cached": "Accepté"
+    },
+    {
+     "row": 7,
+     "formula": "=IF(B7=\"\",\"\",IF(K7=\"\",\"À contrôler\",IF(K7>M7,\"Refus / à reconditionner\",IF(L7=\"Hors standard\",\"Refus\",\"Accepté\"))))",
+     "raw": null,
+     "cached": "Accepté"
+    },
+    {
+     "row": 8,
+     "formula": "=IF(B8=\"\",\"\",IF(K8=\"\",\"À contrôler\",IF(K8>M8,\"Refus / à reconditionner\",IF(L8=\"Hors standard\",\"Refus\",\"Accepté\"))))",
+     "raw": null,
+     "cached": "Refus / à reconditionner"
+    },
+    {
+     "row": 9,
+     "formula": "=IF(B9=\"\",\"\",IF(K9=\"\",\"À contrôler\",IF(K9>M9,\"Refus / à reconditionner\",IF(L9=\"Hors standard\",\"Refus\",\"Accepté\"))))",
+     "raw": null,
+     "cached": "Accepté"
+    },
+    {
+     "row": 10,
+     "formula": "=IF(B10=\"\",\"\",IF(K10=\"\",\"À contrôler\",IF(K10>M10,\"Refus / à reconditionner\",IF(L10=\"Hors standard\",\"Refus\",\"Accepté\"))))",
+     "raw": null,
+     "cached": "Accepté"
+    },
+    {
+     "row": 11,
+     "formula": "=IF(B11=\"\",\"\",IF(K11=\"\",\"À contrôler\",IF(K11>M11,\"Refus / à reconditionner\",IF(L11=\"Hors standard\",\"Refus\",\"Accepté\"))))",
+     "raw": null,
+     "cached": "Refus / à reconditionner"
+    }
+   ]
+  },
+  "O": {
+   "header": "MOTIF / OBSERVATION",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Bon séchage",
+     "cached": "Bon séchage"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Humidité trop élevée : à resécher",
+     "cached": "Humidité trop élevée : à resécher"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Grains moisis",
+     "cached": "Grains moisis"
+    }
+   ]
+  },
+  "P": {
+   "header": "PRIX D'ACHAT (FCFA/kg)",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": 1300,
+     "cached": 1300
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 1300,
+     "cached": 1300
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 1200,
+     "cached": 1200
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 1250,
+     "cached": 1250
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 950,
+     "cached": 950
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 700,
+     "cached": 700
+    }
+   ]
+  },
+  "Q": {
+   "header": "MONTANT (FCFA)",
+   "samples": [
+    {
+     "row": 6,
+     "formula": "=IF(OR(J6=\"\",P6=\"\"),\"\",J6*P6)",
+     "raw": null,
+     "cached": 1060800
+    },
+    {
+     "row": 7,
+     "formula": "=IF(OR(J7=\"\",P7=\"\"),\"\",J7*P7)",
+     "raw": null,
+     "cached": 828100
+    },
+    {
+     "row": 8,
+     "formula": "=IF(OR(J8=\"\",P8=\"\"),\"\",J8*P8)",
+     "raw": null,
+     "cached": 848400
+    },
+    {
+     "row": 9,
+     "formula": "=IF(OR(J9=\"\",P9=\"\"),\"\",J9*P9)",
+     "raw": null,
+     "cached": 1156250
+    },
+    {
+     "row": 10,
+     "formula": "=IF(OR(J10=\"\",P10=\"\"),\"\",J10*P10)",
+     "raw": null,
+     "cached": 492100
+    },
+    {
+     "row": 11,
+     "formula": "=IF(OR(J11=\"\",P11=\"\"),\"\",J11*P11)",
+     "raw": null,
+     "cached": 208600
+    }
+   ]
+  },
+  "R": {
+   "header": "STATUT PRODUCTEUR",
+   "samples": [
+    {
+     "row": 6,
+     "formula": "=IF(D6=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$T$6:$T$305,MATCH(D6,PRODUCTEURS!$B$6:$B$305,0)),\"Producteur inconnu\"))",
+     "raw": null,
+     "cached": "Qualifié"
+    },
+    {
+     "row": 7,
+     "formula": "=IF(D7=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$T$6:$T$305,MATCH(D7,PRODUCTEURS!$B$6:$B$305,0)),\"Producteur inconnu\"))",
+     "raw": null,
+     "cached": "Qualifié"
+    },
+    {
+     "row": 8,
+     "formula": "=IF(D8=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$T$6:$T$305,MATCH(D8,PRODUCTEURS!$B$6:$B$305,0)),\"Producteur inconnu\"))",
+     "raw": null,
+     "cached": "Qualifié"
+    },
+    {
+     "row": 9,
+     "formula": "=IF(D9=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$T$6:$T$305,MATCH(D9,PRODUCTEURS!$B$6:$B$305,0)),\"Producteur inconnu\"))",
+     "raw": null,
+     "cached": "À compléter"
+    },
+    {
+     "row": 10,
+     "formula": "=IF(D10=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$T$6:$T$305,MATCH(D10,PRODUCTEURS!$B$6:$B$305,0)),\"Producteur inconnu\"))",
+     "raw": null,
+     "cached": "Qualifié"
+    },
+    {
+     "row": 11,
+     "formula": "=IF(D11=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$T$6:$T$305,MATCH(D11,PRODUCTEURS!$B$6:$B$305,0)),\"Producteur inconnu\"))",
+     "raw": null,
+     "cached": "Non qualifié"
+    }
+   ]
+  },
+  "S": {
+   "header": "SAISI PAR",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Agent A",
+     "cached": "Agent A"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Agent B",
+     "cached": "Agent B"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Agent A",
+     "cached": "Agent A"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Agent B",
+     "cached": "Agent B"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Agent A",
+     "cached": "Agent A"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Agent B",
+     "cached": "Agent B"
+    }
+   ]
+  }
+ },
+ "COUTS": {
+  "B": {
+   "header": "N°",
+   "samples": [
+    {
+     "row": 6,
+     "formula": "=IF(C6=\"\",\"\",\"CO-\"&TEXT(ROW()-5,\"0000\"))",
+     "raw": null,
+     "cached": "CO-0001"
+    },
+    {
+     "row": 7,
+     "formula": "=IF(C7=\"\",\"\",\"CO-\"&TEXT(ROW()-5,\"0000\"))",
+     "raw": null,
+     "cached": "CO-0002"
+    },
+    {
+     "row": 8,
+     "formula": "=IF(C8=\"\",\"\",\"CO-\"&TEXT(ROW()-5,\"0000\"))",
+     "raw": null,
+     "cached": "CO-0003"
+    },
+    {
+     "row": 9,
+     "formula": "=IF(C9=\"\",\"\",\"CO-\"&TEXT(ROW()-5,\"0000\"))",
+     "raw": null,
+     "cached": "CO-0004"
+    },
+    {
+     "row": 10,
+     "formula": "=IF(C10=\"\",\"\",\"CO-\"&TEXT(ROW()-5,\"0000\"))",
+     "raw": null,
+     "cached": "CO-0005"
+    },
+    {
+     "row": 11,
+     "formula": "=IF(C11=\"\",\"\",\"CO-\"&TEXT(ROW()-5,\"0000\"))",
+     "raw": null,
+     "cached": "CO-0006"
+    }
+   ]
+  },
+  "C": {
+   "header": "DATE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "2026-10-06",
+     "cached": "2026-10-06"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "2026-10-06",
+     "cached": "2026-10-06"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "2026-10-08",
+     "cached": "2026-10-08"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "2026-10-09",
+     "cached": "2026-10-09"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "2026-10-12",
+     "cached": "2026-10-12"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "2026-10-14",
+     "cached": "2026-10-14"
+    }
+   ]
+  },
+  "D": {
+   "header": "CODE PRODUCTEUR (vide = coût général)",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "PR-001",
+     "cached": "PR-001"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "PR-006",
+     "cached": "PR-006"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "PR-002",
+     "cached": "PR-002"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "PR-003",
+     "cached": "PR-003"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "PR-004",
+     "cached": "PR-004"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "PR-005",
+     "cached": "PR-005"
+    }
+   ]
+  },
+  "E": {
+   "header": "CATÉGORIE",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Sacs et emballages",
+     "cached": "Sacs et emballages"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Transport",
+     "cached": "Transport"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Transport",
+     "cached": "Transport"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Main-d'œuvre",
+     "cached": "Main-d'œuvre"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Transport",
+     "cached": "Transport"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Fermentation / séchage",
+     "cached": "Fermentation / séchage"
+    }
+   ]
+  },
+  "F": {
+   "header": "LIBELLÉ",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Sacs jute 10",
+     "cached": "Sacs jute 10"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Transport lot 0002",
+     "cached": "Transport lot 0002"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Transport lot 0003",
+     "cached": "Transport lot 0003"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Manutention",
+     "cached": "Manutention"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Transport lot 0005",
+     "cached": "Transport lot 0005"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Resséchage",
+     "cached": "Resséchage"
+    }
+   ]
+  },
+  "G": {
+   "header": "MONTANT (FCFA)",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": 12000,
+     "cached": 12000
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 20000,
+     "cached": 20000
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 18000,
+     "cached": 18000
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 15000,
+     "cached": 15000
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 15000,
+     "cached": 15000
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 20000,
+     "cached": 20000
+    }
+   ]
+  },
+  "H": {
+   "header": "SAISI PAR",
+   "samples": [
+    {
+     "row": 6,
+     "formula": null,
+     "raw": "Agent A",
+     "cached": "Agent A"
+    },
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Agent A",
+     "cached": "Agent A"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Agent A",
+     "cached": "Agent A"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Agent A",
+     "cached": "Agent A"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Agent A",
+     "cached": "Agent A"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Agent A",
+     "cached": "Agent A"
+    }
+   ]
+  }
+ }
+}

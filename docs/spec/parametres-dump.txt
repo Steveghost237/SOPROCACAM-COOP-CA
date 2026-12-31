@@ -1,0 +1,80 @@
+===== TOOL A-DEMO PARAMETRES (B2:N36) =====
+B2='PARAMÈTRES — FICHES QUALITÉ & TRAÇABILITÉ\nSOPROCACAM COOP-CA · Boulevard de la Liberté, Akwa – Douala · BP 1030 · Tél. : +237 673 33 01 01 / 696 88 63 30 · www.soprocacam.com'
+B4='A — MA STRUCTURE' | E4='CULTURES' | F4='ZONES / VILLAGES' | G4='STATUT FONCIER' | H4='ACTIVITÉS DU JOURNAL' | I4='UNITÉS' | J4='GRADES' | K4='CATÉGORIES DE COÛTS' | L4='CERTIFICATIONS' | M4='OUI / NON'
+B5='Nom de la structure' | C5='SOPROCACAM COOP-CA' | E5='Cacao' | F5='Mbalmayo' | G5='Propriétaire' | H5='Désherbage' | I5='kg' | J5='Grade I' | K5='Transport' | L5='Aucune' | M5='Oui'
+B6='Responsable' | C6='La Direction' | E6='Café Robusta' | F6='Bokito' | G6='Héritage familial' | H6='Taille' | I6='L' | J6='Grade II' | K6='Sacs et emballages' | L6='Rainforest Alliance' | M6='Non'
+B7='Ville' | C7='Douala' | E7='Café Arabica' | F7='Ebolowa' | G7='Location' | H7='Fertilisation' | I7='sac' | J7='Hors standard' | K7="Main-d'œuvre" | L7='UTZ'
+B8='Adresse' | C8='Boulevard de la Liberté, Akwa – BP 1030' | F8='Obala' | G8='Métayage' | H8='Traitement phytosanitaire' | I8='g' | K8='Fermentation / séchage' | L8='Bio'
+B9='Téléphone' | C9='+237 673 33 01 01 / 696 88 63 30' | F9='Bafia' | G9='Autre' | H9='Récolte' | I9='jour' | K9='Taxes et frais' | L9='Fairtrade'
+B10='E-mail' | C10='info@soprocacam.com / soprocacam@gmail.com' | H10='Écabossage' | K10='Autres' | L10='Autre'
+B11='Site web' | C11='www.soprocacam.com' | H11='Fermentation'
+B12='NIU' | C12='M052517855075A' | H12='Séchage'
+B13='N° RCCM' | C13='25/066/CMR/CE/10/051/CCA/032004/032004000' | H13='Visite / conseil agent'
+B14='Campagne en cours' | C14='2026/2027' | H14='Autre'
+B15='Monnaie' | C15='FCFA'
+B17='B — SEUILS DE QUALITÉ ET DE MARGE'
+B18='Score minimum « Qualifié » (%)' | C18=0.75
+B19='Score minimum « À compléter » (%)' | C19=0.5
+B20='Humidité maximale cacao (%)' | C20=7.5
+B21='Humidité maximale café (%)' | C21=12.5
+B22='Marge minimale souhaitée (%)' | C22=0.1
+B24='C — PRIX DE VENTE DE RÉFÉRENCE (FCFA / kg)'
+B25='Produit' | C25='Prix de vente de référence'
+B26='Cacao' | C26=1450
+B27='Café Robusta' | C27=1100
+B28='Café Arabica' | C28=1800
+B30='Prix de référence : à mettre à jour à chaque campagne. Il sert au calcul des marges (feuille MARGES).'
+E36='Listes : ajouter une valeur = écrire dans la première ligne vide de la colonne ; retirer = effacer la case. Les listes alimentent les menus déroulants des autres feuilles.'
+
+===== TOOL B-DEMO PARAMETRES (A1:M61) =====
+B2='PARAMÈTRES — ACHATS BORD-CHAMP\nSOPROCACAM COOP-CA · Boulevard de la Liberté, Akwa – Douala · BP 1030 · Tél. : +237 673 33 01 01 / 696 88 63 30 · www.soprocacam.com'
+B4='A — MON ACHAT BORD-CHAMP' | F4='B — OBJECTIFS & SEUILS' | J4='C — MOYENS DE PAIEMENT'
+B5='Nom de la structure' | D5='SOPROCACAM COOP-CA' | F5="Objectif d'achat du mois (kg)" | H5=10000 | J5='Espèces' | L5='Espèces'
+B6='Responsable' | D6='La Direction' | F6="Plafond d'avance par producteur (FCFA)" | H6=150000 | J6='Orange Money' | L6='Mobile Money'
+B7='Ville' | D7='Douala' | F7='Seuil de reste à justifier par pisteur (FCFA)' | H7=250000 | J7='MTN MoMo' | L7='Mobile Money'
+B8='Téléphone' | D8='+237 673 33 01 01 / 696 88 63 30' | J8='Wave' | L8='Mobile Money'
+B9='N° RCCM' | D9='25/066/CMR/CE/10/051/CCA/032004/032004000' | F9='Taux de TVA (vide si non applicable)' | J9='Moov Money' | L9='Mobile Money'
+B10='Exercice (année) ⚙' | D10=2026 | F10='E — PISTEURS (collecteurs bord-champ)' | J10='Airtel Money' | L10='Mobile Money'
+B11='Mois affiché ⚙' | D11=10 | F11='TRAORÉ Ibrahim' | J11='M-Pesa' | L11='Mobile Money'
+B12='Monnaie' | D12='FCFA' | F12='KOFFI Adjoua' | J12='Carte Visa / Mastercard' | L12='Carte / Banque'
+B13='Début de période ⚙' | D13=datetime.datetime(2026, 10, 1, 0, 0) | F13='COULIBALY Seydou' | J13='Virement bancaire' | L13='Carte / Banque'
+B14='Fin de période ⚙' | D14=datetime.datetime(2026, 10, 31, 0, 0) | J14='Chèque' | L14='Carte / Banque'
+B15="N° d'agrément acheteur"
+B16='NIF / IFU' | D16='M052517855075A'
+B17='Mention en bas du reçu' | D17='Reçu interne, ne vaut pas facture — SOPROCACAM COOP-CA · BP 1030 Akwa, Douala · info@soprocacam.com'
+B19='D — PRODUITS & PRIX PLANCHER (FCFA / kg)'
+B20='Anacarde' | D20=400 | F20="F — MOTIFS D'AVANCE"
+B21='Cacao' | D21=2000 | F21='Intrants (engrais, produits)'
+F22='Scolarité / rentrée'
+F23='Santé / urgence' | J23='Ajouter un moyen de paiement : remplir une ligne vide (nom + type). Retirer : effacer le nom et le type de la ligne. Les moyens de type « Mobile Money » alimentent la part Mobile Money du TABLEAU DE BORD.'
+F24='Préfinancement de récolte'
+F25='Dépannage'
+B27='Prix plancher : saisis le prix annoncé pour ta campagne (à vérifier auprès de ta filière ; il change selon le produit et la campagne). Les prix de la version démo sont des exemples. Vide = pas de contrôle. Ajouter un produit : remplir une ligne vide.'
+J28='MOIS (liste fixe, ne pas modifier)'
+J29='Janvier' | L29=1
+F30='G — CATÉGORIES DE CHARGES' | J30='Février' | L30=2
+F31='Sacs & emballages' | J31='Mars' | L31=3
+F32='Transport & portage' | J32='Avril' | L32=4
+F33="Main-d'œuvre (journaliers)" | J33='Mai' | L33=5
+F34='Carburant groupe électrogène' | J34='Juin' | L34=6
+F35='Frais de transaction Mobile Money' | J35='Juillet' | L35=7
+F36="Crédit d'appel & data" | J36='Août' | L36=8
+F37='Magasin & loyer' | J37='Septembre' | L37=9
+F38='Taxes & patente' | J38='Octobre' | L38=10
+F39='Entretien (bascule, bâches)' | J39='Novembre' | L39=11
+F40='Pertes & freinte' | J40='Décembre' | L40=12
+F41='Autres'
+J42='ANNÉES (SÉLECTEUR)'
+J43=2025
+J44=2026
+F45='Listes E, F, G : ajouter = ligne vide ; retirer = effacer.' | J45=2027
+J46=2028
+J47=2029
+J48=2030
+J49=2031
+J50=2032
+J51=2033
+J52=2034
+J59="Ajouter une année : taper dans une ligne vide. Elle apparaît dans la liste du TABLEAU DE BORD (et dans l'onglet ANNEES). Effacer une année la retire de la liste ; les saisies restent."
+B61='© SOPROCACAM COOP-CA  ·  www.soprocacam.com  ·  Progiciel de Gestion Achats Bord-Champ'
+

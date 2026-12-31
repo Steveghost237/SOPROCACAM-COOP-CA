@@ -1,0 +1,3334 @@
+{
+ "PRODUCTEURS": {
+  "B": {
+   "header": "TOTAL",
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "PR-001",
+     "cached": "PR-001"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "PR-002",
+     "cached": "PR-002"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "PR-003",
+     "cached": "PR-003"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "PR-004",
+     "cached": "PR-004"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "PR-005",
+     "cached": "PR-005"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "PR-006",
+     "cached": "PR-006"
+    }
+   ]
+  },
+  "C": {
+   "header": "10 producteurs",
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "KONÉ Mamadou",
+     "cached": "KONÉ Mamadou"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "OUATTARA Awa",
+     "cached": "OUATTARA Awa"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "SORO Lacina",
+     "cached": "SORO Lacina"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "YAO Konan",
+     "cached": "YAO Konan"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "N'GUESSAN Akissi",
+     "cached": "N'GUESSAN Akissi"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "KOUAMÉ Affoué",
+     "cached": "KOUAMÉ Affoué"
+    }
+   ]
+  },
+  "D": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Boundiali",
+     "cached": "Boundiali"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Korhogo",
+     "cached": "Korhogo"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Ferkessédougou",
+     "cached": "Ferkessédougou"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Daloa",
+     "cached": "Daloa"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Gagnoa",
+     "cached": "Gagnoa"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "Soubré",
+     "cached": "Soubré"
+    }
+   ]
+  },
+  "E": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "+225 07 48 12 90 33",
+     "cached": "+225 07 48 12 90 33"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "+225 05 06 33 41 87",
+     "cached": "+225 05 06 33 41 87"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "+225 01 40 22 18 65",
+     "cached": "+225 01 40 22 18 65"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "+225 07 59 74 02 18",
+     "cached": "+225 07 59 74 02 18"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "+225 05 45 63 20 71",
+     "cached": "+225 05 45 63 20 71"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "+225 07 08 55 91 36",
+     "cached": "+225 07 08 55 91 36"
+    }
+   ]
+  },
+  "F": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "CI-0458231",
+     "cached": "CI-0458231"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "CI-0459870",
+     "cached": "CI-0459870"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "CI-0461122",
+     "cached": "CI-0461122"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "CI-0390447",
+     "cached": "CI-0390447"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "CI-0391882",
+     "cached": "CI-0391882"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "CI-0392650",
+     "cached": "CI-0392650"
+    }
+   ]
+  },
+  "G": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "TRAORÉ Ibrahim",
+     "cached": "TRAORÉ Ibrahim"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "TRAORÉ Ibrahim",
+     "cached": "TRAORÉ Ibrahim"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "TRAORÉ Ibrahim",
+     "cached": "TRAORÉ Ibrahim"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "KOFFI Adjoua",
+     "cached": "KOFFI Adjoua"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "KOFFI Adjoua",
+     "cached": "KOFFI Adjoua"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "KOFFI Adjoua",
+     "cached": "KOFFI Adjoua"
+    }
+   ]
+  },
+  "H": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "GVC Boundiali",
+     "cached": "GVC Boundiali"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "GVC Korhogo",
+     "cached": "GVC Korhogo"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "SCOOP Daloa",
+     "cached": "SCOOP Daloa"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "SCOOP Gagnoa",
+     "cached": "SCOOP Gagnoa"
+    }
+   ]
+  },
+  "I": {
+   "header": 8628.5,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($B7=\"\",\"\",IFERROR(SUMIFS(PESEES!$K$7:$K$1006,PESEES!$D$7:$D$1006,$B7,PESEES!$R$7:$R$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 1593
+    },
+    {
+     "row": 8,
+     "formula": "=IF($B8=\"\",\"\",IFERROR(SUMIFS(PESEES!$K$7:$K$1006,PESEES!$D$7:$D$1006,$B8,PESEES!$R$7:$R$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 800
+    },
+    {
+     "row": 9,
+     "formula": "=IF($B9=\"\",\"\",IFERROR(SUMIFS(PESEES!$K$7:$K$1006,PESEES!$D$7:$D$1006,$B9,PESEES!$R$7:$R$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 558.5
+    },
+    {
+     "row": 10,
+     "formula": "=IF($B10=\"\",\"\",IFERROR(SUMIFS(PESEES!$K$7:$K$1006,PESEES!$D$7:$D$1006,$B10,PESEES!$R$7:$R$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 1361.5
+    },
+    {
+     "row": 11,
+     "formula": "=IF($B11=\"\",\"\",IFERROR(SUMIFS(PESEES!$K$7:$K$1006,PESEES!$D$7:$D$1006,$B11,PESEES!$R$7:$R$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 880
+    },
+    {
+     "row": 12,
+     "formula": "=IF($B12=\"\",\"\",IFERROR(SUMIFS(PESEES!$K$7:$K$1006,PESEES!$D$7:$D$1006,$B12,PESEES!$R$7:$R$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 1047.5
+    }
+   ]
+  },
+  "J": {
+   "header": 9229235,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($B7=\"\",\"\",IFERROR(SUMIFS(PESEES!$N$7:$N$1006,PESEES!$D$7:$D$1006,$B7,PESEES!$R$7:$R$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 637200
+    },
+    {
+     "row": 8,
+     "formula": "=IF($B8=\"\",\"\",IFERROR(SUMIFS(PESEES!$N$7:$N$1006,PESEES!$D$7:$D$1006,$B8,PESEES!$R$7:$R$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 300000
+    },
+    {
+     "row": 9,
+     "formula": "=IF($B9=\"\",\"\",IFERROR(SUMIFS(PESEES!$N$7:$N$1006,PESEES!$D$7:$D$1006,$B9,PESEES!$R$7:$R$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 228985
+    },
+    {
+     "row": 10,
+     "formula": "=IF($B10=\"\",\"\",IFERROR(SUMIFS(PESEES!$N$7:$N$1006,PESEES!$D$7:$D$1006,$B10,PESEES!$R$7:$R$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 2723000
+    },
+    {
+     "row": 11,
+     "formula": "=IF($B11=\"\",\"\",IFERROR(SUMIFS(PESEES!$N$7:$N$1006,PESEES!$D$7:$D$1006,$B11,PESEES!$R$7:$R$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 1760000
+    },
+    {
+     "row": 12,
+     "formula": "=IF($B12=\"\",\"\",IFERROR(SUMIFS(PESEES!$N$7:$N$1006,PESEES!$D$7:$D$1006,$B12,PESEES!$R$7:$R$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 2119250
+    }
+   ]
+  },
+  "K": {
+   "header": 5065385,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($B7=\"\",\"\",IFERROR(SUMIFS(PAIEMENTS!$G$7:$G$1006,PAIEMENTS!$E$7:$E$1006,$B7,PAIEMENTS!$M$7:$M$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 332400
+    },
+    {
+     "row": 8,
+     "formula": "=IF($B8=\"\",\"\",IFERROR(SUMIFS(PAIEMENTS!$G$7:$G$1006,PAIEMENTS!$E$7:$E$1006,$B8,PAIEMENTS!$M$7:$M$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 200000
+    },
+    {
+     "row": 9,
+     "formula": "=IF($B9=\"\",\"\",IFERROR(SUMIFS(PAIEMENTS!$G$7:$G$1006,PAIEMENTS!$E$7:$E$1006,$B9,PAIEMENTS!$M$7:$M$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 228985
+    },
+    {
+     "row": 10,
+     "formula": "=IF($B10=\"\",\"\",IFERROR(SUMIFS(PAIEMENTS!$G$7:$G$1006,PAIEMENTS!$E$7:$E$1006,$B10,PAIEMENTS!$M$7:$M$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 1282000
+    },
+    {
+     "row": 11,
+     "formula": "=IF($B11=\"\",\"\",IFERROR(SUMIFS(PAIEMENTS!$G$7:$G$1006,PAIEMENTS!$E$7:$E$1006,$B11,PAIEMENTS!$M$7:$M$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 1300000
+    },
+    {
+     "row": 12,
+     "formula": "=IF($B12=\"\",\"\",IFERROR(SUMIFS(PAIEMENTS!$G$7:$G$1006,PAIEMENTS!$E$7:$E$1006,$B12,PAIEMENTS!$M$7:$M$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 600000
+    }
+   ]
+  },
+  "L": {
+   "header": 435000,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($B7=\"\",\"\",IFERROR(SUMIFS(AVANCES!$F$7:$F$406,AVANCES!$D$7:$D$406,$B7,AVANCES!$K$7:$K$406,\"OK\"),0))",
+     "raw": null,
+     "cached": 50000
+    },
+    {
+     "row": 8,
+     "formula": "=IF($B8=\"\",\"\",IFERROR(SUMIFS(AVANCES!$F$7:$F$406,AVANCES!$D$7:$D$406,$B8,AVANCES!$K$7:$K$406,\"OK\"),0))",
+     "raw": null,
+     "cached": 30000
+    },
+    {
+     "row": 9,
+     "formula": "=IF($B9=\"\",\"\",IFERROR(SUMIFS(AVANCES!$F$7:$F$406,AVANCES!$D$7:$D$406,$B9,AVANCES!$K$7:$K$406,\"OK\"),0))",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 10,
+     "formula": "=IF($B10=\"\",\"\",IFERROR(SUMIFS(AVANCES!$F$7:$F$406,AVANCES!$D$7:$D$406,$B10,AVANCES!$K$7:$K$406,\"OK\"),0))",
+     "raw": null,
+     "cached": 100000
+    },
+    {
+     "row": 11,
+     "formula": "=IF($B11=\"\",\"\",IFERROR(SUMIFS(AVANCES!$F$7:$F$406,AVANCES!$D$7:$D$406,$B11,AVANCES!$K$7:$K$406,\"OK\"),0))",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 12,
+     "formula": "=IF($B12=\"\",\"\",IFERROR(SUMIFS(AVANCES!$F$7:$F$406,AVANCES!$D$7:$D$406,$B12,AVANCES!$K$7:$K$406,\"OK\"),0))",
+     "raw": null,
+     "cached": 75000
+    }
+   ]
+  },
+  "M": {
+   "header": 155000,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($B7=\"\",\"\",IFERROR(SUMIFS(PAIEMENTS!$H$7:$H$1006,PAIEMENTS!$E$7:$E$1006,$B7,PAIEMENTS!$M$7:$M$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 50000
+    },
+    {
+     "row": 8,
+     "formula": "=IF($B8=\"\",\"\",IFERROR(SUMIFS(PAIEMENTS!$H$7:$H$1006,PAIEMENTS!$E$7:$E$1006,$B8,PAIEMENTS!$M$7:$M$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 30000
+    },
+    {
+     "row": 9,
+     "formula": "=IF($B9=\"\",\"\",IFERROR(SUMIFS(PAIEMENTS!$H$7:$H$1006,PAIEMENTS!$E$7:$E$1006,$B9,PAIEMENTS!$M$7:$M$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 10,
+     "formula": "=IF($B10=\"\",\"\",IFERROR(SUMIFS(PAIEMENTS!$H$7:$H$1006,PAIEMENTS!$E$7:$E$1006,$B10,PAIEMENTS!$M$7:$M$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 11,
+     "formula": "=IF($B11=\"\",\"\",IFERROR(SUMIFS(PAIEMENTS!$H$7:$H$1006,PAIEMENTS!$E$7:$E$1006,$B11,PAIEMENTS!$M$7:$M$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 12,
+     "formula": "=IF($B12=\"\",\"\",IFERROR(SUMIFS(PAIEMENTS!$H$7:$H$1006,PAIEMENTS!$E$7:$E$1006,$B12,PAIEMENTS!$M$7:$M$1006,\"OK\"),0))",
+     "raw": null,
+     "cached": 75000
+    }
+   ]
+  },
+  "N": {
+   "header": 280000,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($B7=\"\",\"\",$L7-$M7)",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 8,
+     "formula": "=IF($B8=\"\",\"\",$L8-$M8)",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 9,
+     "formula": "=IF($B9=\"\",\"\",$L9-$M9)",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 10,
+     "formula": "=IF($B10=\"\",\"\",$L10-$M10)",
+     "raw": null,
+     "cached": 100000
+    },
+    {
+     "row": 11,
+     "formula": "=IF($B11=\"\",\"\",$L11-$M11)",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 12,
+     "formula": "=IF($B12=\"\",\"\",$L12-$M12)",
+     "raw": null,
+     "cached": 0
+    }
+   ]
+  },
+  "O": {
+   "header": 4008850,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($B7=\"\",\"\",$J7-$K7-$M7)",
+     "raw": null,
+     "cached": 254800
+    },
+    {
+     "row": 8,
+     "formula": "=IF($B8=\"\",\"\",$J8-$K8-$M8)",
+     "raw": null,
+     "cached": 70000
+    },
+    {
+     "row": 9,
+     "formula": "=IF($B9=\"\",\"\",$J9-$K9-$M9)",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 10,
+     "formula": "=IF($B10=\"\",\"\",$J10-$K10-$M10)",
+     "raw": null,
+     "cached": 1441000
+    },
+    {
+     "row": 11,
+     "formula": "=IF($B11=\"\",\"\",$J11-$K11-$M11)",
+     "raw": null,
+     "cached": 460000
+    },
+    {
+     "row": 12,
+     "formula": "=IF($B12=\"\",\"\",$J12-$K12-$M12)",
+     "raw": null,
+     "cached": 1444250
+    }
+   ]
+  },
+  "P": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($B7=\"\",\"\",IF(NOT(ISNUMBER($O7)),\"\",IF($O7<0,\"Trop payé\",IF(AND(N(PARAMETRES!$H$6)>0,$N7>N(PARAMETRES!$H$6)),\"Plafond dépassé\",IF($O7>0,\"À payer\",IF($N7>0,\"Avance en cours\",\"Soldé\"))))))",
+     "raw": null,
+     "cached": "À payer"
+    },
+    {
+     "row": 8,
+     "formula": "=IF($B8=\"\",\"\",IF(NOT(ISNUMBER($O8)),\"\",IF($O8<0,\"Trop payé\",IF(AND(N(PARAMETRES!$H$6)>0,$N8>N(PARAMETRES!$H$6)),\"Plafond dépassé\",IF($O8>0,\"À payer\",IF($N8>0,\"Avance en cours\",\"Soldé\"))))))",
+     "raw": null,
+     "cached": "À payer"
+    },
+    {
+     "row": 9,
+     "formula": "=IF($B9=\"\",\"\",IF(NOT(ISNUMBER($O9)),\"\",IF($O9<0,\"Trop payé\",IF(AND(N(PARAMETRES!$H$6)>0,$N9>N(PARAMETRES!$H$6)),\"Plafond dépassé\",IF($O9>0,\"À payer\",IF($N9>0,\"Avance en cours\",\"Soldé\"))))))",
+     "raw": null,
+     "cached": "Soldé"
+    },
+    {
+     "row": 10,
+     "formula": "=IF($B10=\"\",\"\",IF(NOT(ISNUMBER($O10)),\"\",IF($O10<0,\"Trop payé\",IF(AND(N(PARAMETRES!$H$6)>0,$N10>N(PARAMETRES!$H$6)),\"Plafond dépassé\",IF($O10>0,\"À payer\",IF($N10>0,\"Avance en cours\",\"Soldé\"))))))",
+     "raw": null,
+     "cached": "À payer"
+    },
+    {
+     "row": 11,
+     "formula": "=IF($B11=\"\",\"\",IF(NOT(ISNUMBER($O11)),\"\",IF($O11<0,\"Trop payé\",IF(AND(N(PARAMETRES!$H$6)>0,$N11>N(PARAMETRES!$H$6)),\"Plafond dépassé\",IF($O11>0,\"À payer\",IF($N11>0,\"Avance en cours\",\"Soldé\"))))))",
+     "raw": null,
+     "cached": "À payer"
+    },
+    {
+     "row": 12,
+     "formula": "=IF($B12=\"\",\"\",IF(NOT(ISNUMBER($O12)),\"\",IF($O12<0,\"Trop payé\",IF(AND(N(PARAMETRES!$H$6)>0,$N12>N(PARAMETRES!$H$6)),\"Plafond dépassé\",IF($O12>0,\"À payer\",IF($N12>0,\"Avance en cours\",\"Soldé\"))))))",
+     "raw": null,
+     "cached": "À payer"
+    }
+   ]
+  },
+  "Q": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF(COUNTA($B7,$C7)=0,\"\",IF(OR($B7=\"\",$C7=\"\"),\"À compléter\",IF(NOT(ISNUMBER($O7)),\"Montant invalide\",IF(COUNTIF($B$7:$B$306,$B7)>1,\"Code en double\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 8,
+     "formula": "=IF(COUNTA($B8,$C8)=0,\"\",IF(OR($B8=\"\",$C8=\"\"),\"À compléter\",IF(NOT(ISNUMBER($O8)),\"Montant invalide\",IF(COUNTIF($B$7:$B$306,$B8)>1,\"Code en double\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 9,
+     "formula": "=IF(COUNTA($B9,$C9)=0,\"\",IF(OR($B9=\"\",$C9=\"\"),\"À compléter\",IF(NOT(ISNUMBER($O9)),\"Montant invalide\",IF(COUNTIF($B$7:$B$306,$B9)>1,\"Code en double\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 10,
+     "formula": "=IF(COUNTA($B10,$C10)=0,\"\",IF(OR($B10=\"\",$C10=\"\"),\"À compléter\",IF(NOT(ISNUMBER($O10)),\"Montant invalide\",IF(COUNTIF($B$7:$B$306,$B10)>1,\"Code en double\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 11,
+     "formula": "=IF(COUNTA($B11,$C11)=0,\"\",IF(OR($B11=\"\",$C11=\"\"),\"À compléter\",IF(NOT(ISNUMBER($O11)),\"Montant invalide\",IF(COUNTIF($B$7:$B$306,$B11)>1,\"Code en double\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 12,
+     "formula": "=IF(COUNTA($B12,$C12)=0,\"\",IF(OR($B12=\"\",$C12=\"\"),\"À compléter\",IF(NOT(ISNUMBER($O12)),\"Montant invalide\",IF(COUNTIF($B$7:$B$306,$B12)>1,\"Code en double\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    }
+   ]
+  }
+ },
+ "PESEES": {
+  "B": {
+   "header": "TOTAL",
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",\"PE-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "PE-0001"
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",\"PE-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "PE-0002"
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",\"PE-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "PE-0003"
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",\"PE-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "PE-0004"
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",\"PE-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "PE-0005"
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",\"PE-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "PE-0006"
+    }
+   ]
+  },
+  "C": {
+   "header": "14 pesées",
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "2026-09-28",
+     "cached": "2026-09-28"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "2026-10-02",
+     "cached": "2026-10-02"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "2026-10-03",
+     "cached": "2026-10-03"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "2026-10-05",
+     "cached": "2026-10-05"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "2026-10-06",
+     "cached": "2026-10-06"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "2026-10-08",
+     "cached": "2026-10-08"
+    }
+   ]
+  },
+  "D": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "PR-001",
+     "cached": "PR-001"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "PR-004",
+     "cached": "PR-004"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "PR-005",
+     "cached": "PR-005"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "PR-002",
+     "cached": "PR-002"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "PR-006",
+     "cached": "PR-006"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "PR-007",
+     "cached": "PR-007"
+    }
+   ]
+  },
+  "E": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$7:$C$306,MATCH($D7,PRODUCTEURS!$B$7:$B$306,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "KONÉ Mamadou"
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$7:$C$306,MATCH($D8,PRODUCTEURS!$B$7:$B$306,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "YAO Konan"
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$7:$C$306,MATCH($D9,PRODUCTEURS!$B$7:$B$306,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "N'GUESSAN Akissi"
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$7:$C$306,MATCH($D10,PRODUCTEURS!$B$7:$B$306,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "OUATTARA Awa"
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$7:$C$306,MATCH($D11,PRODUCTEURS!$B$7:$B$306,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "KOUAMÉ Affoué"
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$7:$C$306,MATCH($D12,PRODUCTEURS!$B$7:$B$306,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "BAMBA Fatoumata"
+    }
+   ]
+  },
+  "F": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Anacarde",
+     "cached": "Anacarde"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Anacarde",
+     "cached": "Anacarde"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "Anacarde",
+     "cached": "Anacarde"
+    }
+   ]
+  },
+  "G": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "TRAORÉ Ibrahim",
+     "cached": "TRAORÉ Ibrahim"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "KOFFI Adjoua",
+     "cached": "KOFFI Adjoua"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "KOFFI Adjoua",
+     "cached": "KOFFI Adjoua"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "TRAORÉ Ibrahim",
+     "cached": "TRAORÉ Ibrahim"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "KOFFI Adjoua",
+     "cached": "KOFFI Adjoua"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "COULIBALY Seydou",
+     "cached": "COULIBALY Seydou"
+    }
+   ]
+  },
+  "H": {
+   "header": 108,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 12,
+     "cached": 12
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 8,
+     "cached": 8
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 5,
+     "cached": 5
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 10,
+     "cached": 10
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 6,
+     "cached": 6
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": 15,
+     "cached": 15
+    }
+   ]
+  },
+  "I": {
+   "header": 8682.5,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 962,
+     "cached": 962
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 645,
+     "cached": 645
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 402.5,
+     "cached": 402.5
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 805,
+     "cached": 805
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 488,
+     "cached": 488
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": 1205,
+     "cached": 1205
+    }
+   ]
+  },
+  "J": {
+   "header": 54,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 6,
+     "cached": 6
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 4,
+     "cached": 4
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 2.5,
+     "cached": 2.5
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 5,
+     "cached": 5
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 3,
+     "cached": 3
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": 7.5,
+     "cached": 7.5
+    }
+   ]
+  },
+  "K": {
+   "header": 8628.5,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",IF(AND(ISNUMBER($I7),OR($J7=\"\",ISNUMBER($J7))),$I7-N($J7),\"\"))",
+     "raw": null,
+     "cached": 956
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",IF(AND(ISNUMBER($I8),OR($J8=\"\",ISNUMBER($J8))),$I8-N($J8),\"\"))",
+     "raw": null,
+     "cached": 641
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",IF(AND(ISNUMBER($I9),OR($J9=\"\",ISNUMBER($J9))),$I9-N($J9),\"\"))",
+     "raw": null,
+     "cached": 400
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",IF(AND(ISNUMBER($I10),OR($J10=\"\",ISNUMBER($J10))),$I10-N($J10),\"\"))",
+     "raw": null,
+     "cached": 800
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",IF(AND(ISNUMBER($I11),OR($J11=\"\",ISNUMBER($J11))),$I11-N($J11),\"\"))",
+     "raw": null,
+     "cached": 485
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",IF(AND(ISNUMBER($I12),OR($J12=\"\",ISNUMBER($J12))),$I12-N($J12),\"\"))",
+     "raw": null,
+     "cached": 1197.5
+    }
+   ]
+  },
+  "L": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 400,
+     "cached": 400
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 2000,
+     "cached": 2000
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 2000,
+     "cached": 2000
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 375,
+     "cached": 375
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 2050,
+     "cached": 2050
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": 400,
+     "cached": 400
+    }
+   ]
+  },
+  "M": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",IFERROR(IF(AND(ISNUMBER($L7),ISNUMBER(INDEX(PARAMETRES!$D$20:$D$25,MATCH($F7,PARAMETRES!$B$20:$B$25,0))),INDEX(PARAMETRES!$D$20:$D$25,MATCH($F7,PARAMETRES!$B$20:$B$25,0))>0),$L7-INDEX(PARAMETRES!$D$20:$D$25,MATCH($F7,PARAMETRES!$B$20:$B$25,0)),\"\"),\"\"))",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",IFERROR(IF(AND(ISNUMBER($L8),ISNUMBER(INDEX(PARAMETRES!$D$20:$D$25,MATCH($F8,PARAMETRES!$B$20:$B$25,0))),INDEX(PARAMETRES!$D$20:$D$25,MATCH($F8,PARAMETRES!$B$20:$B$25,0))>0),$L8-INDEX(PARAMETRES!$D$20:$D$25,MATCH($F8,PARAMETRES!$B$20:$B$25,0)),\"\"),\"\"))",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",IFERROR(IF(AND(ISNUMBER($L9),ISNUMBER(INDEX(PARAMETRES!$D$20:$D$25,MATCH($F9,PARAMETRES!$B$20:$B$25,0))),INDEX(PARAMETRES!$D$20:$D$25,MATCH($F9,PARAMETRES!$B$20:$B$25,0))>0),$L9-INDEX(PARAMETRES!$D$20:$D$25,MATCH($F9,PARAMETRES!$B$20:$B$25,0)),\"\"),\"\"))",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",IFERROR(IF(AND(ISNUMBER($L10),ISNUMBER(INDEX(PARAMETRES!$D$20:$D$25,MATCH($F10,PARAMETRES!$B$20:$B$25,0))),INDEX(PARAMETRES!$D$20:$D$25,MATCH($F10,PARAMETRES!$B$20:$B$25,0))>0),$L10-INDEX(PARAMETRES!$D$20:$D$25,MATCH($F10,PARAMETRES!$B$20:$B$25,0)),\"\"),\"\"))",
+     "raw": null,
+     "cached": -25
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",IFERROR(IF(AND(ISNUMBER($L11),ISNUMBER(INDEX(PARAMETRES!$D$20:$D$25,MATCH($F11,PARAMETRES!$B$20:$B$25,0))),INDEX(PARAMETRES!$D$20:$D$25,MATCH($F11,PARAMETRES!$B$20:$B$25,0))>0),$L11-INDEX(PARAMETRES!$D$20:$D$25,MATCH($F11,PARAMETRES!$B$20:$B$25,0)),\"\"),\"\"))",
+     "raw": null,
+     "cached": 50
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",IFERROR(IF(AND(ISNUMBER($L12),ISNUMBER(INDEX(PARAMETRES!$D$20:$D$25,MATCH($F12,PARAMETRES!$B$20:$B$25,0))),INDEX(PARAMETRES!$D$20:$D$25,MATCH($F12,PARAMETRES!$B$20:$B$25,0))>0),$L12-INDEX(PARAMETRES!$D$20:$D$25,MATCH($F12,PARAMETRES!$B$20:$B$25,0)),\"\"),\"\"))",
+     "raw": null,
+     "cached": 0
+    }
+   ]
+  },
+  "N": {
+   "header": 9229235,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",IF(AND(ISNUMBER($K7),ISNUMBER($L7)),ROUND($K7*$L7,0),\"\"))",
+     "raw": null,
+     "cached": 382400
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",IF(AND(ISNUMBER($K8),ISNUMBER($L8)),ROUND($K8*$L8,0),\"\"))",
+     "raw": null,
+     "cached": 1282000
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",IF(AND(ISNUMBER($K9),ISNUMBER($L9)),ROUND($K9*$L9,0),\"\"))",
+     "raw": null,
+     "cached": 800000
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",IF(AND(ISNUMBER($K10),ISNUMBER($L10)),ROUND($K10*$L10,0),\"\"))",
+     "raw": null,
+     "cached": 300000
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",IF(AND(ISNUMBER($K11),ISNUMBER($L11)),ROUND($K11*$L11,0),\"\"))",
+     "raw": null,
+     "cached": 994250
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",IF(AND(ISNUMBER($K12),ISNUMBER($L12)),ROUND($K12*$L12,0),\"\"))",
+     "raw": null,
+     "cached": 479000
+    }
+   ]
+  },
+  "O": {
+   "header": 5220385,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",SUMIFS(PAIEMENTS!$G$7:$G$1006,PAIEMENTS!$D$7:$D$1006,$B7,PAIEMENTS!$M$7:$M$1006,\"OK\")+SUMIFS(PAIEMENTS!$H$7:$H$1006,PAIEMENTS!$D$7:$D$1006,$B7,PAIEMENTS!$M$7:$M$1006,\"OK\"))",
+     "raw": null,
+     "cached": 382400
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",SUMIFS(PAIEMENTS!$G$7:$G$1006,PAIEMENTS!$D$7:$D$1006,$B8,PAIEMENTS!$M$7:$M$1006,\"OK\")+SUMIFS(PAIEMENTS!$H$7:$H$1006,PAIEMENTS!$D$7:$D$1006,$B8,PAIEMENTS!$M$7:$M$1006,\"OK\"))",
+     "raw": null,
+     "cached": 1282000
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",SUMIFS(PAIEMENTS!$G$7:$G$1006,PAIEMENTS!$D$7:$D$1006,$B9,PAIEMENTS!$M$7:$M$1006,\"OK\")+SUMIFS(PAIEMENTS!$H$7:$H$1006,PAIEMENTS!$D$7:$D$1006,$B9,PAIEMENTS!$M$7:$M$1006,\"OK\"))",
+     "raw": null,
+     "cached": 800000
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",SUMIFS(PAIEMENTS!$G$7:$G$1006,PAIEMENTS!$D$7:$D$1006,$B10,PAIEMENTS!$M$7:$M$1006,\"OK\")+SUMIFS(PAIEMENTS!$H$7:$H$1006,PAIEMENTS!$D$7:$D$1006,$B10,PAIEMENTS!$M$7:$M$1006,\"OK\"))",
+     "raw": null,
+     "cached": 230000
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",SUMIFS(PAIEMENTS!$G$7:$G$1006,PAIEMENTS!$D$7:$D$1006,$B11,PAIEMENTS!$M$7:$M$1006,\"OK\")+SUMIFS(PAIEMENTS!$H$7:$H$1006,PAIEMENTS!$D$7:$D$1006,$B11,PAIEMENTS!$M$7:$M$1006,\"OK\"))",
+     "raw": null,
+     "cached": 675000
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",SUMIFS(PAIEMENTS!$G$7:$G$1006,PAIEMENTS!$D$7:$D$1006,$B12,PAIEMENTS!$M$7:$M$1006,\"OK\")+SUMIFS(PAIEMENTS!$H$7:$H$1006,PAIEMENTS!$D$7:$D$1006,$B12,PAIEMENTS!$M$7:$M$1006,\"OK\"))",
+     "raw": null,
+     "cached": 300000
+    }
+   ]
+  },
+  "P": {
+   "header": 4008850,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",IF(ISNUMBER($N7),$N7-$O7,\"\"))",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",IF(ISNUMBER($N8),$N8-$O8,\"\"))",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",IF(ISNUMBER($N9),$N9-$O9,\"\"))",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",IF(ISNUMBER($N10),$N10-$O10,\"\"))",
+     "raw": null,
+     "cached": 70000
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",IF(ISNUMBER($N11),$N11-$O11,\"\"))",
+     "raw": null,
+     "cached": 319250
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",IF(ISNUMBER($N12),$N12-$O12,\"\"))",
+     "raw": null,
+     "cached": 179000
+    }
+   ]
+  },
+  "Q": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",IF(NOT(ISNUMBER($N7)),$R7,IF($P7<0,\"Trop payée\",IF($P7=0,\"Payée\",IF($O7>0,\"Partielle\",\"Non payée\")))))",
+     "raw": null,
+     "cached": "Payée"
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",IF(NOT(ISNUMBER($N8)),$R8,IF($P8<0,\"Trop payée\",IF($P8=0,\"Payée\",IF($O8>0,\"Partielle\",\"Non payée\")))))",
+     "raw": null,
+     "cached": "Payée"
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",IF(NOT(ISNUMBER($N9)),$R9,IF($P9<0,\"Trop payée\",IF($P9=0,\"Payée\",IF($O9>0,\"Partielle\",\"Non payée\")))))",
+     "raw": null,
+     "cached": "Payée"
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",IF(NOT(ISNUMBER($N10)),$R10,IF($P10<0,\"Trop payée\",IF($P10=0,\"Payée\",IF($O10>0,\"Partielle\",\"Non payée\")))))",
+     "raw": null,
+     "cached": "Partielle"
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",IF(NOT(ISNUMBER($N11)),$R11,IF($P11<0,\"Trop payée\",IF($P11=0,\"Payée\",IF($O11>0,\"Partielle\",\"Non payée\")))))",
+     "raw": null,
+     "cached": "Partielle"
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",IF(NOT(ISNUMBER($N12)),$R12,IF($P12<0,\"Trop payée\",IF($P12=0,\"Payée\",IF($O12>0,\"Partielle\",\"Non payée\")))))",
+     "raw": null,
+     "cached": "Partielle"
+    }
+   ]
+  },
+  "R": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF(COUNTA($C7,$D7,$F7,$I7,$L7)=0,\"\",IF(OR($C7=\"\",$D7=\"\",$F7=\"\",$I7=\"\",$L7=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C7)),\"Date invalide\",IF(OR(NOT(ISNUMBER($I7)),NOT(ISNUMBER($L7)),AND($J7<>\"\",NOT(ISNUMBER($J7))),AND($H7<>\"\",NOT(ISNUMBER($H7)))),\"Montant invalide\",IF(N($J7)>$I7,\"Montant invalide\",IF($E7=\"Code inconnu\",\"Code inconnu\",IF(ISERROR(MATCH($F7,PARAMETRES!$B$20:$B$25,0)),\"Produit inconnu\",\"OK\")))))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 8,
+     "formula": "=IF(COUNTA($C8,$D8,$F8,$I8,$L8)=0,\"\",IF(OR($C8=\"\",$D8=\"\",$F8=\"\",$I8=\"\",$L8=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C8)),\"Date invalide\",IF(OR(NOT(ISNUMBER($I8)),NOT(ISNUMBER($L8)),AND($J8<>\"\",NOT(ISNUMBER($J8))),AND($H8<>\"\",NOT(ISNUMBER($H8)))),\"Montant invalide\",IF(N($J8)>$I8,\"Montant invalide\",IF($E8=\"Code inconnu\",\"Code inconnu\",IF(ISERROR(MATCH($F8,PARAMETRES!$B$20:$B$25,0)),\"Produit inconnu\",\"OK\")))))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 9,
+     "formula": "=IF(COUNTA($C9,$D9,$F9,$I9,$L9)=0,\"\",IF(OR($C9=\"\",$D9=\"\",$F9=\"\",$I9=\"\",$L9=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C9)),\"Date invalide\",IF(OR(NOT(ISNUMBER($I9)),NOT(ISNUMBER($L9)),AND($J9<>\"\",NOT(ISNUMBER($J9))),AND($H9<>\"\",NOT(ISNUMBER($H9)))),\"Montant invalide\",IF(N($J9)>$I9,\"Montant invalide\",IF($E9=\"Code inconnu\",\"Code inconnu\",IF(ISERROR(MATCH($F9,PARAMETRES!$B$20:$B$25,0)),\"Produit inconnu\",\"OK\")))))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 10,
+     "formula": "=IF(COUNTA($C10,$D10,$F10,$I10,$L10)=0,\"\",IF(OR($C10=\"\",$D10=\"\",$F10=\"\",$I10=\"\",$L10=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C10)),\"Date invalide\",IF(OR(NOT(ISNUMBER($I10)),NOT(ISNUMBER($L10)),AND($J10<>\"\",NOT(ISNUMBER($J10))),AND($H10<>\"\",NOT(ISNUMBER($H10)))),\"Montant invalide\",IF(N($J10)>$I10,\"Montant invalide\",IF($E10=\"Code inconnu\",\"Code inconnu\",IF(ISERROR(MATCH($F10,PARAMETRES!$B$20:$B$25,0)),\"Produit inconnu\",\"OK\")))))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 11,
+     "formula": "=IF(COUNTA($C11,$D11,$F11,$I11,$L11)=0,\"\",IF(OR($C11=\"\",$D11=\"\",$F11=\"\",$I11=\"\",$L11=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C11)),\"Date invalide\",IF(OR(NOT(ISNUMBER($I11)),NOT(ISNUMBER($L11)),AND($J11<>\"\",NOT(ISNUMBER($J11))),AND($H11<>\"\",NOT(ISNUMBER($H11)))),\"Montant invalide\",IF(N($J11)>$I11,\"Montant invalide\",IF($E11=\"Code inconnu\",\"Code inconnu\",IF(ISERROR(MATCH($F11,PARAMETRES!$B$20:$B$25,0)),\"Produit inconnu\",\"OK\")))))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 12,
+     "formula": "=IF(COUNTA($C12,$D12,$F12,$I12,$L12)=0,\"\",IF(OR($C12=\"\",$D12=\"\",$F12=\"\",$I12=\"\",$L12=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C12)),\"Date invalide\",IF(OR(NOT(ISNUMBER($I12)),NOT(ISNUMBER($L12)),AND($J12<>\"\",NOT(ISNUMBER($J12))),AND($H12<>\"\",NOT(ISNUMBER($H12)))),\"Montant invalide\",IF(N($J12)>$I12,\"Montant invalide\",IF($E12=\"Code inconnu\",\"Code inconnu\",IF(ISERROR(MATCH($F12,PARAMETRES!$B$20:$B$25,0)),\"Produit inconnu\",\"OK\")))))))",
+     "raw": null,
+     "cached": "OK"
+    }
+   ]
+  }
+ },
+ "PAIEMENTS": {
+  "B": {
+   "header": "TOTAL",
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",\"RG-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "RG-0001"
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",\"RG-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "RG-0002"
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",\"RG-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "RG-0003"
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",\"RG-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "RG-0004"
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",\"RG-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "RG-0005"
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",\"RG-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "RG-0006"
+    }
+   ]
+  },
+  "C": {
+   "header": "11 règlements",
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "2026-10-02",
+     "cached": "2026-10-02"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "2026-10-03",
+     "cached": "2026-10-03"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "2026-10-04",
+     "cached": "2026-10-04"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "2026-10-05",
+     "cached": "2026-10-05"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "2026-10-06",
+     "cached": "2026-10-06"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "2026-10-08",
+     "cached": "2026-10-08"
+    }
+   ]
+  },
+  "D": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "PE-0002",
+     "cached": "PE-0002"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "PE-0003",
+     "cached": "PE-0003"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "PE-0003",
+     "cached": "PE-0003"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "PE-0004",
+     "cached": "PE-0004"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "PE-0005",
+     "cached": "PE-0005"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "PE-0006",
+     "cached": "PE-0006"
+    }
+   ]
+  },
+  "E": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",IFERROR(INDEX(PESEES!$D$7:$D$1006,MATCH($D7,PESEES!$B$7:$B$1006,0)),\"Pesée inconnue\"))",
+     "raw": null,
+     "cached": "PR-004"
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",IFERROR(INDEX(PESEES!$D$7:$D$1006,MATCH($D8,PESEES!$B$7:$B$1006,0)),\"Pesée inconnue\"))",
+     "raw": null,
+     "cached": "PR-005"
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",IFERROR(INDEX(PESEES!$D$7:$D$1006,MATCH($D9,PESEES!$B$7:$B$1006,0)),\"Pesée inconnue\"))",
+     "raw": null,
+     "cached": "PR-005"
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",IFERROR(INDEX(PESEES!$D$7:$D$1006,MATCH($D10,PESEES!$B$7:$B$1006,0)),\"Pesée inconnue\"))",
+     "raw": null,
+     "cached": "PR-002"
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",IFERROR(INDEX(PESEES!$D$7:$D$1006,MATCH($D11,PESEES!$B$7:$B$1006,0)),\"Pesée inconnue\"))",
+     "raw": null,
+     "cached": "PR-006"
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",IFERROR(INDEX(PESEES!$D$7:$D$1006,MATCH($D12,PESEES!$B$7:$B$1006,0)),\"Pesée inconnue\"))",
+     "raw": null,
+     "cached": "PR-007"
+    }
+   ]
+  },
+  "F": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",IFERROR(INDEX(PESEES!$E$7:$E$1006,MATCH($D7,PESEES!$B$7:$B$1006,0)),\"Pesée inconnue\"))",
+     "raw": null,
+     "cached": "YAO Konan"
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",IFERROR(INDEX(PESEES!$E$7:$E$1006,MATCH($D8,PESEES!$B$7:$B$1006,0)),\"Pesée inconnue\"))",
+     "raw": null,
+     "cached": "N'GUESSAN Akissi"
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",IFERROR(INDEX(PESEES!$E$7:$E$1006,MATCH($D9,PESEES!$B$7:$B$1006,0)),\"Pesée inconnue\"))",
+     "raw": null,
+     "cached": "N'GUESSAN Akissi"
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",IFERROR(INDEX(PESEES!$E$7:$E$1006,MATCH($D10,PESEES!$B$7:$B$1006,0)),\"Pesée inconnue\"))",
+     "raw": null,
+     "cached": "OUATTARA Awa"
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",IFERROR(INDEX(PESEES!$E$7:$E$1006,MATCH($D11,PESEES!$B$7:$B$1006,0)),\"Pesée inconnue\"))",
+     "raw": null,
+     "cached": "KOUAMÉ Affoué"
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",IFERROR(INDEX(PESEES!$E$7:$E$1006,MATCH($D12,PESEES!$B$7:$B$1006,0)),\"Pesée inconnue\"))",
+     "raw": null,
+     "cached": "BAMBA Fatoumata"
+    }
+   ]
+  },
+  "G": {
+   "header": 5065385,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 1282000,
+     "cached": 1282000
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 500000,
+     "cached": 500000
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 300000,
+     "cached": 300000
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 200000,
+     "cached": 200000
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 600000,
+     "cached": 600000
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": 300000,
+     "cached": 300000
+    }
+   ]
+  },
+  "H": {
+   "header": 155000,
+   "samples": [
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 30000,
+     "cached": 30000
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 75000,
+     "cached": 75000
+    }
+   ]
+  },
+  "I": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Wave",
+     "cached": "Wave"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Orange Money",
+     "cached": "Orange Money"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Espèces",
+     "cached": "Espèces"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Espèces",
+     "cached": "Espèces"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "MTN MoMo",
+     "cached": "MTN MoMo"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "Moov Money",
+     "cached": "Moov Money"
+    }
+   ]
+  },
+  "J": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "T_3PD8W15KE",
+     "cached": "T_3PD8W15KE"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "MP261003.0912.C55120",
+     "cached": "MP261003.0912.C55120"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "1561234890",
+     "cached": "1561234890"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "MV261008.1112.E40871",
+     "cached": "MV261008.1112.E40871"
+    }
+   ]
+  },
+  "K": {
+   "header": null,
+   "samples": [
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "KOFFI Adjoua",
+     "cached": "KOFFI Adjoua"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "KOFFI Adjoua",
+     "cached": "KOFFI Adjoua"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "TRAORÉ Ibrahim",
+     "cached": "TRAORÉ Ibrahim"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "KOFFI Adjoua",
+     "cached": "KOFFI Adjoua"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "COULIBALY Seydou",
+     "cached": "COULIBALY Seydou"
+    }
+   ]
+  },
+  "L": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",$D7&\"/\"&COUNTIF($D$7:$D7,$D7))",
+     "raw": null,
+     "cached": "PE-0002/1"
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",$D8&\"/\"&COUNTIF($D$7:$D8,$D8))",
+     "raw": null,
+     "cached": "PE-0003/1"
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",$D9&\"/\"&COUNTIF($D$7:$D9,$D9))",
+     "raw": null,
+     "cached": "PE-0003/2"
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",$D10&\"/\"&COUNTIF($D$7:$D10,$D10))",
+     "raw": null,
+     "cached": "PE-0004/1"
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",$D11&\"/\"&COUNTIF($D$7:$D11,$D11))",
+     "raw": null,
+     "cached": "PE-0005/1"
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",$D12&\"/\"&COUNTIF($D$7:$D12,$D12))",
+     "raw": null,
+     "cached": "PE-0006/1"
+    }
+   ]
+  },
+  "M": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF(COUNTA($C7,$D7,$G7,$H7)=0,\"\",IF(OR($C7=\"\",$D7=\"\",AND($G7=\"\",$H7=\"\"),AND(N($G7)<>0,$I7=\"\")),\"À compléter\",IF(NOT(ISNUMBER($C7)),\"Date invalide\",IF(OR(AND($G7<>\"\",NOT(ISNUMBER($G7))),AND($H7<>\"\",NOT(ISNUMBER($H7)))),\"Montant invalide\",IF($F7=\"Pesée inconnue\",\"Pesée inconnue\",\"OK\")))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 8,
+     "formula": "=IF(COUNTA($C8,$D8,$G8,$H8)=0,\"\",IF(OR($C8=\"\",$D8=\"\",AND($G8=\"\",$H8=\"\"),AND(N($G8)<>0,$I8=\"\")),\"À compléter\",IF(NOT(ISNUMBER($C8)),\"Date invalide\",IF(OR(AND($G8<>\"\",NOT(ISNUMBER($G8))),AND($H8<>\"\",NOT(ISNUMBER($H8)))),\"Montant invalide\",IF($F8=\"Pesée inconnue\",\"Pesée inconnue\",\"OK\")))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 9,
+     "formula": "=IF(COUNTA($C9,$D9,$G9,$H9)=0,\"\",IF(OR($C9=\"\",$D9=\"\",AND($G9=\"\",$H9=\"\"),AND(N($G9)<>0,$I9=\"\")),\"À compléter\",IF(NOT(ISNUMBER($C9)),\"Date invalide\",IF(OR(AND($G9<>\"\",NOT(ISNUMBER($G9))),AND($H9<>\"\",NOT(ISNUMBER($H9)))),\"Montant invalide\",IF($F9=\"Pesée inconnue\",\"Pesée inconnue\",\"OK\")))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 10,
+     "formula": "=IF(COUNTA($C10,$D10,$G10,$H10)=0,\"\",IF(OR($C10=\"\",$D10=\"\",AND($G10=\"\",$H10=\"\"),AND(N($G10)<>0,$I10=\"\")),\"À compléter\",IF(NOT(ISNUMBER($C10)),\"Date invalide\",IF(OR(AND($G10<>\"\",NOT(ISNUMBER($G10))),AND($H10<>\"\",NOT(ISNUMBER($H10)))),\"Montant invalide\",IF($F10=\"Pesée inconnue\",\"Pesée inconnue\",\"OK\")))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 11,
+     "formula": "=IF(COUNTA($C11,$D11,$G11,$H11)=0,\"\",IF(OR($C11=\"\",$D11=\"\",AND($G11=\"\",$H11=\"\"),AND(N($G11)<>0,$I11=\"\")),\"À compléter\",IF(NOT(ISNUMBER($C11)),\"Date invalide\",IF(OR(AND($G11<>\"\",NOT(ISNUMBER($G11))),AND($H11<>\"\",NOT(ISNUMBER($H11)))),\"Montant invalide\",IF($F11=\"Pesée inconnue\",\"Pesée inconnue\",\"OK\")))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 12,
+     "formula": "=IF(COUNTA($C12,$D12,$G12,$H12)=0,\"\",IF(OR($C12=\"\",$D12=\"\",AND($G12=\"\",$H12=\"\"),AND(N($G12)<>0,$I12=\"\")),\"À compléter\",IF(NOT(ISNUMBER($C12)),\"Date invalide\",IF(OR(AND($G12<>\"\",NOT(ISNUMBER($G12))),AND($H12<>\"\",NOT(ISNUMBER($H12)))),\"Montant invalide\",IF($F12=\"Pesée inconnue\",\"Pesée inconnue\",\"OK\")))))",
+     "raw": null,
+     "cached": "OK"
+    }
+   ]
+  }
+ },
+ "AVANCES": {
+  "B": {
+   "header": "TOTAL",
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",\"AV-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "AV-0001"
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",\"AV-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "AV-0002"
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",\"AV-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "AV-0003"
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",\"AV-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "AV-0004"
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",\"AV-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "AV-0005"
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",\"AV-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": null
+    }
+   ]
+  },
+  "C": {
+   "header": "5 avances",
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "2026-09-15",
+     "cached": "2026-09-15"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "2026-10-01",
+     "cached": "2026-10-01"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "2026-10-04",
+     "cached": "2026-10-04"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "2026-10-07",
+     "cached": "2026-10-07"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "2026-10-04",
+     "cached": "2026-10-04"
+    }
+   ]
+  },
+  "D": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "PR-001",
+     "cached": "PR-001"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "PR-004",
+     "cached": "PR-004"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "PR-006",
+     "cached": "PR-006"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "PR-007",
+     "cached": "PR-007"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "PR-002",
+     "cached": "PR-002"
+    }
+   ]
+  },
+  "E": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$7:$C$306,MATCH($D7,PRODUCTEURS!$B$7:$B$306,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "KONÉ Mamadou"
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$7:$C$306,MATCH($D8,PRODUCTEURS!$B$7:$B$306,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "YAO Konan"
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$7:$C$306,MATCH($D9,PRODUCTEURS!$B$7:$B$306,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "KOUAMÉ Affoué"
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$7:$C$306,MATCH($D10,PRODUCTEURS!$B$7:$B$306,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "BAMBA Fatoumata"
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$7:$C$306,MATCH($D11,PRODUCTEURS!$B$7:$B$306,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": "OUATTARA Awa"
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",IFERROR(INDEX(PRODUCTEURS!$C$7:$C$306,MATCH($D12,PRODUCTEURS!$B$7:$B$306,0)),\"Code inconnu\"))",
+     "raw": null,
+     "cached": null
+    }
+   ]
+  },
+  "F": {
+   "header": 435000,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 50000,
+     "cached": 50000
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 100000,
+     "cached": 100000
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 75000,
+     "cached": 75000
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 180000,
+     "cached": 180000
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 30000,
+     "cached": 30000
+    }
+   ]
+  },
+  "G": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Orange Money",
+     "cached": "Orange Money"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Wave",
+     "cached": "Wave"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Espèces",
+     "cached": "Espèces"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "MTN MoMo",
+     "cached": "MTN MoMo"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Espèces",
+     "cached": "Espèces"
+    }
+   ]
+  },
+  "H": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "MP260915.1142.A73921",
+     "cached": "MP260915.1142.A73921"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "T_2NF6Z90QA",
+     "cached": "T_2NF6Z90QA"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "1561207815",
+     "cached": "1561207815"
+    }
+   ]
+  },
+  "I": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Intrants (engrais, produits)",
+     "cached": "Intrants (engrais, produits)"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Préfinancement de récolte",
+     "cached": "Préfinancement de récolte"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Scolarité / rentrée",
+     "cached": "Scolarité / rentrée"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Intrants (engrais, produits)",
+     "cached": "Intrants (engrais, produits)"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Santé / urgence",
+     "cached": "Santé / urgence"
+    }
+   ]
+  },
+  "J": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "TRAORÉ Ibrahim",
+     "cached": "TRAORÉ Ibrahim"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "KOFFI Adjoua",
+     "cached": "KOFFI Adjoua"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "KOFFI Adjoua",
+     "cached": "KOFFI Adjoua"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "COULIBALY Seydou",
+     "cached": "COULIBALY Seydou"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "TRAORÉ Ibrahim",
+     "cached": "TRAORÉ Ibrahim"
+    }
+   ]
+  },
+  "K": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF(COUNTA($C7,$D7,$F7)=0,\"\",IF(OR($C7=\"\",$D7=\"\",$F7=\"\",$G7=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C7)),\"Date invalide\",IF(NOT(ISNUMBER($F7)),\"Montant invalide\",IF($E7=\"Code inconnu\",\"Code inconnu\",\"OK\")))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 8,
+     "formula": "=IF(COUNTA($C8,$D8,$F8)=0,\"\",IF(OR($C8=\"\",$D8=\"\",$F8=\"\",$G8=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C8)),\"Date invalide\",IF(NOT(ISNUMBER($F8)),\"Montant invalide\",IF($E8=\"Code inconnu\",\"Code inconnu\",\"OK\")))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 9,
+     "formula": "=IF(COUNTA($C9,$D9,$F9)=0,\"\",IF(OR($C9=\"\",$D9=\"\",$F9=\"\",$G9=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C9)),\"Date invalide\",IF(NOT(ISNUMBER($F9)),\"Montant invalide\",IF($E9=\"Code inconnu\",\"Code inconnu\",\"OK\")))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 10,
+     "formula": "=IF(COUNTA($C10,$D10,$F10)=0,\"\",IF(OR($C10=\"\",$D10=\"\",$F10=\"\",$G10=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C10)),\"Date invalide\",IF(NOT(ISNUMBER($F10)),\"Montant invalide\",IF($E10=\"Code inconnu\",\"Code inconnu\",\"OK\")))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 11,
+     "formula": "=IF(COUNTA($C11,$D11,$F11)=0,\"\",IF(OR($C11=\"\",$D11=\"\",$F11=\"\",$G11=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C11)),\"Date invalide\",IF(NOT(ISNUMBER($F11)),\"Montant invalide\",IF($E11=\"Code inconnu\",\"Code inconnu\",\"OK\")))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 12,
+     "formula": "=IF(COUNTA($C12,$D12,$F12)=0,\"\",IF(OR($C12=\"\",$D12=\"\",$F12=\"\",$G12=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C12)),\"Date invalide\",IF(NOT(ISNUMBER($F12)),\"Montant invalide\",IF($E12=\"Code inconnu\",\"Code inconnu\",\"OK\")))))",
+     "raw": null,
+     "cached": null
+    }
+   ]
+  }
+ },
+ "FONDS PISTEURS": {
+  "B": {
+   "header": "TOTAL",
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",\"FP-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "FP-0001"
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",\"FP-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "FP-0002"
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",\"FP-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "FP-0003"
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",\"FP-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "FP-0004"
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",\"FP-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "FP-0005"
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",\"FP-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "FP-0006"
+    }
+   ]
+  },
+  "C": {
+   "header": "6 remises",
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "2026-09-26",
+     "cached": "2026-09-26"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "2026-10-01",
+     "cached": "2026-10-01"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "2026-10-06",
+     "cached": "2026-10-06"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "2026-10-12",
+     "cached": "2026-10-12"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "2026-10-16",
+     "cached": "2026-10-16"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "2026-10-20",
+     "cached": "2026-10-20"
+    }
+   ]
+  },
+  "D": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "TRAORÉ Ibrahim",
+     "cached": "TRAORÉ Ibrahim"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "KOFFI Adjoua",
+     "cached": "KOFFI Adjoua"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "COULIBALY Seydou",
+     "cached": "COULIBALY Seydou"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "KOFFI Adjoua",
+     "cached": "KOFFI Adjoua"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "TRAORÉ Ibrahim",
+     "cached": "TRAORÉ Ibrahim"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "COULIBALY Seydou",
+     "cached": "COULIBALY Seydou"
+    }
+   ]
+  },
+  "E": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Fonds remis",
+     "cached": "Fonds remis"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Fonds remis",
+     "cached": "Fonds remis"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Fonds remis",
+     "cached": "Fonds remis"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Fonds remis",
+     "cached": "Fonds remis"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Fonds remis",
+     "cached": "Fonds remis"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "Fonds restitué",
+     "cached": "Fonds restitué"
+    }
+   ]
+  },
+  "F": {
+   "header": 4150000,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 600000,
+     "cached": 600000
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 2000000,
+     "cached": 2000000
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 700000,
+     "cached": 700000
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 500000,
+     "cached": 500000
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 400000,
+     "cached": 400000
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": 50000,
+     "cached": 50000
+    }
+   ]
+  },
+  "G": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Espèces",
+     "cached": "Espèces"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Wave",
+     "cached": "Wave"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Moov Money",
+     "cached": "Moov Money"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Orange Money",
+     "cached": "Orange Money"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Espèces",
+     "cached": "Espèces"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "Espèces",
+     "cached": "Espèces"
+    }
+   ]
+  },
+  "H": {
+   "header": null,
+   "samples": [
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "T_8KD2L77RV",
+     "cached": "T_8KD2L77RV"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "MV261006.0930.E11876",
+     "cached": "MV261006.0930.E11876"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "MP261012.1015.G70211",
+     "cached": "MP261012.1015.G70211"
+    }
+   ]
+  },
+  "I": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF(COUNTA($C7,$D7,$F7)=0,\"\",IF(OR($C7=\"\",$D7=\"\",$E7=\"\",$F7=\"\",$G7=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C7)),\"Date invalide\",IF(NOT(ISNUMBER($F7)),\"Montant invalide\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 8,
+     "formula": "=IF(COUNTA($C8,$D8,$F8)=0,\"\",IF(OR($C8=\"\",$D8=\"\",$E8=\"\",$F8=\"\",$G8=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C8)),\"Date invalide\",IF(NOT(ISNUMBER($F8)),\"Montant invalide\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 9,
+     "formula": "=IF(COUNTA($C9,$D9,$F9)=0,\"\",IF(OR($C9=\"\",$D9=\"\",$E9=\"\",$F9=\"\",$G9=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C9)),\"Date invalide\",IF(NOT(ISNUMBER($F9)),\"Montant invalide\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 10,
+     "formula": "=IF(COUNTA($C10,$D10,$F10)=0,\"\",IF(OR($C10=\"\",$D10=\"\",$E10=\"\",$F10=\"\",$G10=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C10)),\"Date invalide\",IF(NOT(ISNUMBER($F10)),\"Montant invalide\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 11,
+     "formula": "=IF(COUNTA($C11,$D11,$F11)=0,\"\",IF(OR($C11=\"\",$D11=\"\",$E11=\"\",$F11=\"\",$G11=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C11)),\"Date invalide\",IF(NOT(ISNUMBER($F11)),\"Montant invalide\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 12,
+     "formula": "=IF(COUNTA($C12,$D12,$F12)=0,\"\",IF(OR($C12=\"\",$D12=\"\",$E12=\"\",$F12=\"\",$G12=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C12)),\"Date invalide\",IF(NOT(ISNUMBER($F12)),\"Montant invalide\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    }
+   ]
+  }
+ },
+ "VENTES": {
+  "B": {
+   "header": "TOTAL",
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",\"LV-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "LV-0001"
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",\"LV-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "LV-0002"
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",\"LV-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "LV-0003"
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",\"LV-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "LV-0004"
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",\"LV-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "LV-0005"
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",\"LV-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "LV-0006"
+    }
+   ]
+  },
+  "C": {
+   "header": "7 livraisons",
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "2026-10-10",
+     "cached": "2026-10-10"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "2026-10-13",
+     "cached": "2026-10-13"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "2026-10-18",
+     "cached": "2026-10-18"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "2026-10-19",
+     "cached": "2026-10-19"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "2026-10-21",
+     "cached": "2026-10-21"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "2026-10-22",
+     "cached": "2026-10-22"
+    }
+   ]
+  },
+  "D": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Anacarde",
+     "cached": "Anacarde"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Anacarde",
+     "cached": "Anacarde"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "Cacao",
+     "cached": "Cacao"
+    }
+   ]
+  },
+  "E": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Exportateur, Abidjan Vridi",
+     "cached": "Exportateur, Abidjan Vridi"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Usine de transformation, Bouaké",
+     "cached": "Usine de transformation, Bouaké"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Exportateur, San Pedro",
+     "cached": "Exportateur, San Pedro"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Exportateur, San Pedro",
+     "cached": "Exportateur, San Pedro"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Exportateur, San Pedro",
+     "cached": "Exportateur, San Pedro"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "Exportateur, San Pedro",
+     "cached": "Exportateur, San Pedro"
+    }
+   ]
+  },
+  "F": {
+   "header": 101,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 28,
+     "cached": 28
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 25,
+     "cached": 25
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 23,
+     "cached": 23
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 6,
+     "cached": 6
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 13,
+     "cached": 13
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": 8,
+     "cached": 8
+    }
+   ]
+  },
+  "G": {
+   "header": 7900,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 2200,
+     "cached": 2200
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 2000,
+     "cached": 2000
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 1800,
+     "cached": 1800
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 450,
+     "cached": 450
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 1000,
+     "cached": 1000
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": 600,
+     "cached": 600
+    }
+   ]
+  },
+  "H": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 560,
+     "cached": 560
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 555,
+     "cached": 555
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 2400,
+     "cached": 2400
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 2400,
+     "cached": 2400
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 2400,
+     "cached": 2400
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": 2400,
+     "cached": 2400
+    }
+   ]
+  },
+  "I": {
+   "header": 10668500,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",IF(AND(ISNUMBER($G7),ISNUMBER($H7)),ROUND($G7*$H7,0),\"\"))",
+     "raw": null,
+     "cached": 1232000
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",IF(AND(ISNUMBER($G8),ISNUMBER($H8)),ROUND($G8*$H8,0),\"\"))",
+     "raw": null,
+     "cached": 1110000
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",IF(AND(ISNUMBER($G9),ISNUMBER($H9)),ROUND($G9*$H9,0),\"\"))",
+     "raw": null,
+     "cached": 4320000
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",IF(AND(ISNUMBER($G10),ISNUMBER($H10)),ROUND($G10*$H10,0),\"\"))",
+     "raw": null,
+     "cached": 1080000
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",IF(AND(ISNUMBER($G11),ISNUMBER($H11)),ROUND($G11*$H11,0),\"\"))",
+     "raw": null,
+     "cached": 2400000
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",IF(AND(ISNUMBER($G12),ISNUMBER($H12)),ROUND($G12*$H12,0),\"\"))",
+     "raw": null,
+     "cached": 1440000
+    }
+   ]
+  },
+  "J": {
+   "header": 0,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF(NOT(ISNUMBER($I7)),\"\",IF(ISNUMBER(PARAMETRES!$H$9),ROUND($I7*PARAMETRES!$H$9,0),0))",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 8,
+     "formula": "=IF(NOT(ISNUMBER($I8)),\"\",IF(ISNUMBER(PARAMETRES!$H$9),ROUND($I8*PARAMETRES!$H$9,0),0))",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 9,
+     "formula": "=IF(NOT(ISNUMBER($I9)),\"\",IF(ISNUMBER(PARAMETRES!$H$9),ROUND($I9*PARAMETRES!$H$9,0),0))",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 10,
+     "formula": "=IF(NOT(ISNUMBER($I10)),\"\",IF(ISNUMBER(PARAMETRES!$H$9),ROUND($I10*PARAMETRES!$H$9,0),0))",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 11,
+     "formula": "=IF(NOT(ISNUMBER($I11)),\"\",IF(ISNUMBER(PARAMETRES!$H$9),ROUND($I11*PARAMETRES!$H$9,0),0))",
+     "raw": null,
+     "cached": 0
+    },
+    {
+     "row": 12,
+     "formula": "=IF(NOT(ISNUMBER($I12)),\"\",IF(ISNUMBER(PARAMETRES!$H$9),ROUND($I12*PARAMETRES!$H$9,0),0))",
+     "raw": null,
+     "cached": 0
+    }
+   ]
+  },
+  "K": {
+   "header": 10668500,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF(NOT(ISNUMBER($I7)),\"\",$I7+N($J7))",
+     "raw": null,
+     "cached": 1232000
+    },
+    {
+     "row": 8,
+     "formula": "=IF(NOT(ISNUMBER($I8)),\"\",$I8+N($J8))",
+     "raw": null,
+     "cached": 1110000
+    },
+    {
+     "row": 9,
+     "formula": "=IF(NOT(ISNUMBER($I9)),\"\",$I9+N($J9))",
+     "raw": null,
+     "cached": 4320000
+    },
+    {
+     "row": 10,
+     "formula": "=IF(NOT(ISNUMBER($I10)),\"\",$I10+N($J10))",
+     "raw": null,
+     "cached": 1080000
+    },
+    {
+     "row": 11,
+     "formula": "=IF(NOT(ISNUMBER($I11)),\"\",$I11+N($J11))",
+     "raw": null,
+     "cached": 2400000
+    },
+    {
+     "row": 12,
+     "formula": "=IF(NOT(ISNUMBER($I12)),\"\",$I12+N($J12))",
+     "raw": null,
+     "cached": 1440000
+    }
+   ]
+  },
+  "L": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Virement bancaire",
+     "cached": "Virement bancaire"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Virement bancaire",
+     "cached": "Virement bancaire"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Virement bancaire",
+     "cached": "Virement bancaire"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Virement bancaire",
+     "cached": "Virement bancaire"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Virement bancaire",
+     "cached": "Virement bancaire"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "Virement bancaire",
+     "cached": "Virement bancaire"
+    }
+   ]
+  },
+  "M": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Payée",
+     "cached": "Payée"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Payée",
+     "cached": "Payée"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Payée",
+     "cached": "Payée"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Annulée",
+     "cached": "Annulée"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Payée",
+     "cached": "Payée"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "Payée",
+     "cached": "Payée"
+    }
+   ]
+  },
+  "N": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF(COUNTA($C7,$D7,$G7,$H7)=0,\"\",IF(OR($C7=\"\",$D7=\"\",$E7=\"\",$G7=\"\",$H7=\"\",$M7=\"\",AND($M7=\"Payée\",$L7=\"\")),\"À compléter\",IF(NOT(ISNUMBER($C7)),\"Date invalide\",IF(OR(NOT(ISNUMBER($G7)),NOT(ISNUMBER($H7)),AND($F7<>\"\",NOT(ISNUMBER($F7)))),\"Montant invalide\",IF(ISERROR(MATCH($D7,PARAMETRES!$B$20:$B$25,0)),\"Produit inconnu\",\"OK\")))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 8,
+     "formula": "=IF(COUNTA($C8,$D8,$G8,$H8)=0,\"\",IF(OR($C8=\"\",$D8=\"\",$E8=\"\",$G8=\"\",$H8=\"\",$M8=\"\",AND($M8=\"Payée\",$L8=\"\")),\"À compléter\",IF(NOT(ISNUMBER($C8)),\"Date invalide\",IF(OR(NOT(ISNUMBER($G8)),NOT(ISNUMBER($H8)),AND($F8<>\"\",NOT(ISNUMBER($F8)))),\"Montant invalide\",IF(ISERROR(MATCH($D8,PARAMETRES!$B$20:$B$25,0)),\"Produit inconnu\",\"OK\")))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 9,
+     "formula": "=IF(COUNTA($C9,$D9,$G9,$H9)=0,\"\",IF(OR($C9=\"\",$D9=\"\",$E9=\"\",$G9=\"\",$H9=\"\",$M9=\"\",AND($M9=\"Payée\",$L9=\"\")),\"À compléter\",IF(NOT(ISNUMBER($C9)),\"Date invalide\",IF(OR(NOT(ISNUMBER($G9)),NOT(ISNUMBER($H9)),AND($F9<>\"\",NOT(ISNUMBER($F9)))),\"Montant invalide\",IF(ISERROR(MATCH($D9,PARAMETRES!$B$20:$B$25,0)),\"Produit inconnu\",\"OK\")))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 10,
+     "formula": "=IF(COUNTA($C10,$D10,$G10,$H10)=0,\"\",IF(OR($C10=\"\",$D10=\"\",$E10=\"\",$G10=\"\",$H10=\"\",$M10=\"\",AND($M10=\"Payée\",$L10=\"\")),\"À compléter\",IF(NOT(ISNUMBER($C10)),\"Date invalide\",IF(OR(NOT(ISNUMBER($G10)),NOT(ISNUMBER($H10)),AND($F10<>\"\",NOT(ISNUMBER($F10)))),\"Montant invalide\",IF(ISERROR(MATCH($D10,PARAMETRES!$B$20:$B$25,0)),\"Produit inconnu\",\"OK\")))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 11,
+     "formula": "=IF(COUNTA($C11,$D11,$G11,$H11)=0,\"\",IF(OR($C11=\"\",$D11=\"\",$E11=\"\",$G11=\"\",$H11=\"\",$M11=\"\",AND($M11=\"Payée\",$L11=\"\")),\"À compléter\",IF(NOT(ISNUMBER($C11)),\"Date invalide\",IF(OR(NOT(ISNUMBER($G11)),NOT(ISNUMBER($H11)),AND($F11<>\"\",NOT(ISNUMBER($F11)))),\"Montant invalide\",IF(ISERROR(MATCH($D11,PARAMETRES!$B$20:$B$25,0)),\"Produit inconnu\",\"OK\")))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 12,
+     "formula": "=IF(COUNTA($C12,$D12,$G12,$H12)=0,\"\",IF(OR($C12=\"\",$D12=\"\",$E12=\"\",$G12=\"\",$H12=\"\",$M12=\"\",AND($M12=\"Payée\",$L12=\"\")),\"À compléter\",IF(NOT(ISNUMBER($C12)),\"Date invalide\",IF(OR(NOT(ISNUMBER($G12)),NOT(ISNUMBER($H12)),AND($F12<>\"\",NOT(ISNUMBER($F12)))),\"Montant invalide\",IF(ISERROR(MATCH($D12,PARAMETRES!$B$20:$B$25,0)),\"Produit inconnu\",\"OK\")))))",
+     "raw": null,
+     "cached": "OK"
+    }
+   ]
+  }
+ },
+ "CHARGES": {
+  "B": {
+   "header": "TOTAL",
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF($D7=\"\",\"\",\"CH-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "CH-0001"
+    },
+    {
+     "row": 8,
+     "formula": "=IF($D8=\"\",\"\",\"CH-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "CH-0002"
+    },
+    {
+     "row": 9,
+     "formula": "=IF($D9=\"\",\"\",\"CH-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "CH-0003"
+    },
+    {
+     "row": 10,
+     "formula": "=IF($D10=\"\",\"\",\"CH-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "CH-0004"
+    },
+    {
+     "row": 11,
+     "formula": "=IF($D11=\"\",\"\",\"CH-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "CH-0005"
+    },
+    {
+     "row": 12,
+     "formula": "=IF($D12=\"\",\"\",\"CH-\"&TEXT(ROW()-6,\"0000\"))",
+     "raw": null,
+     "cached": "CH-0006"
+    }
+   ]
+  },
+  "C": {
+   "header": "9 dépenses",
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "2026-10-02",
+     "cached": "2026-10-02"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "2026-10-05",
+     "cached": "2026-10-05"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "2026-10-06",
+     "cached": "2026-10-06"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "2026-10-08",
+     "cached": "2026-10-08"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "2026-10-10",
+     "cached": "2026-10-10"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "2026-10-12",
+     "cached": "2026-10-12"
+    }
+   ]
+  },
+  "D": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Sacs & emballages",
+     "cached": "Sacs & emballages"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Transport & portage",
+     "cached": "Transport & portage"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Main-d'œuvre (journaliers)",
+     "cached": "Main-d'œuvre (journaliers)"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Carburant groupe électrogène",
+     "cached": "Carburant groupe électrogène"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Frais de transaction Mobile Money",
+     "cached": "Frais de transaction Mobile Money"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "Magasin & loyer",
+     "cached": "Magasin & loyer"
+    }
+   ]
+  },
+  "E": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Achat de 200 sacs de jute",
+     "cached": "Achat de 200 sacs de jute"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Camion Boundiali – Korhogo",
+     "cached": "Camion Boundiali – Korhogo"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Manutention, 4 journaliers",
+     "cached": "Manutention, 4 journaliers"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Gasoil du groupe, magasin",
+     "cached": "Gasoil du groupe, magasin"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Frais de retrait Wave / Orange",
+     "cached": "Frais de retrait Wave / Orange"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "Loyer du magasin, octobre",
+     "cached": "Loyer du magasin, octobre"
+    }
+   ]
+  },
+  "F": {
+   "header": 680500,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": 150000,
+     "cached": 150000
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": 90000,
+     "cached": 90000
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": 40000,
+     "cached": 40000
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": 25000,
+     "cached": 25000
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": 18500,
+     "cached": 18500
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": 120000,
+     "cached": 120000
+    }
+   ]
+  },
+  "G": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Espèces",
+     "cached": "Espèces"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Espèces",
+     "cached": "Espèces"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Espèces",
+     "cached": "Espèces"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Espèces",
+     "cached": "Espèces"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Orange Money",
+     "cached": "Orange Money"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "Virement bancaire",
+     "cached": "Virement bancaire"
+    }
+   ]
+  },
+  "H": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": null,
+     "raw": "Ponctuel",
+     "cached": "Ponctuel"
+    },
+    {
+     "row": 8,
+     "formula": null,
+     "raw": "Ponctuel",
+     "cached": "Ponctuel"
+    },
+    {
+     "row": 9,
+     "formula": null,
+     "raw": "Hebdomadaire",
+     "cached": "Hebdomadaire"
+    },
+    {
+     "row": 10,
+     "formula": null,
+     "raw": "Hebdomadaire",
+     "cached": "Hebdomadaire"
+    },
+    {
+     "row": 11,
+     "formula": null,
+     "raw": "Ponctuel",
+     "cached": "Ponctuel"
+    },
+    {
+     "row": 12,
+     "formula": null,
+     "raw": "Mensuel",
+     "cached": "Mensuel"
+    }
+   ]
+  },
+  "I": {
+   "header": null,
+   "samples": [
+    {
+     "row": 7,
+     "formula": "=IF(COUNTA($C7,$D7,$F7)=0,\"\",IF(OR($C7=\"\",$D7=\"\",$F7=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C7)),\"Date invalide\",IF(NOT(ISNUMBER($F7)),\"Montant invalide\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 8,
+     "formula": "=IF(COUNTA($C8,$D8,$F8)=0,\"\",IF(OR($C8=\"\",$D8=\"\",$F8=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C8)),\"Date invalide\",IF(NOT(ISNUMBER($F8)),\"Montant invalide\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 9,
+     "formula": "=IF(COUNTA($C9,$D9,$F9)=0,\"\",IF(OR($C9=\"\",$D9=\"\",$F9=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C9)),\"Date invalide\",IF(NOT(ISNUMBER($F9)),\"Montant invalide\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 10,
+     "formula": "=IF(COUNTA($C10,$D10,$F10)=0,\"\",IF(OR($C10=\"\",$D10=\"\",$F10=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C10)),\"Date invalide\",IF(NOT(ISNUMBER($F10)),\"Montant invalide\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 11,
+     "formula": "=IF(COUNTA($C11,$D11,$F11)=0,\"\",IF(OR($C11=\"\",$D11=\"\",$F11=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C11)),\"Date invalide\",IF(NOT(ISNUMBER($F11)),\"Montant invalide\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    },
+    {
+     "row": 12,
+     "formula": "=IF(COUNTA($C12,$D12,$F12)=0,\"\",IF(OR($C12=\"\",$D12=\"\",$F12=\"\"),\"À compléter\",IF(NOT(ISNUMBER($C12)),\"Date invalide\",IF(NOT(ISNUMBER($F12)),\"Montant invalide\",\"OK\"))))",
+     "raw": null,
+     "cached": "OK"
+    }
+   ]
+  }
+ }
+}

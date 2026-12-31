@@ -1,0 +1,42 @@
+============ PRODUCTEURS
+I [8628.5] :: =IF($B7="","",IFERROR(SUMIFS(PESEES!$K$7:$K$1006,PESEES!$D$7:$D$1006,$B7,PESEES!$R$7:$R$1006,"OK"),0))
+J [9229235] :: =IF($B7="","",IFERROR(SUMIFS(PESEES!$N$7:$N$1006,PESEES!$D$7:$D$1006,$B7,PESEES!$R$7:$R$1006,"OK"),0))
+K [5065385] :: =IF($B7="","",IFERROR(SUMIFS(PAIEMENTS!$G$7:$G$1006,PAIEMENTS!$E$7:$E$1006,$B7,PAIEMENTS!$M$7:$M$1006,"OK"),0))
+L [435000] :: =IF($B7="","",IFERROR(SUMIFS(AVANCES!$F$7:$F$406,AVANCES!$D$7:$D$406,$B7,AVANCES!$K$7:$K$406,"OK"),0))
+M [155000] :: =IF($B7="","",IFERROR(SUMIFS(PAIEMENTS!$H$7:$H$1006,PAIEMENTS!$E$7:$E$1006,$B7,PAIEMENTS!$M$7:$M$1006,"OK"),0))
+N [280000] :: =IF($B7="","",$L7-$M7)
+O [4008850] :: =IF($B7="","",$J7-$K7-$M7)
+P [None] :: =IF($B7="","",IF(NOT(ISNUMBER($O7)),"",IF($O7<0,"Trop payé",IF(AND(N(PARAMETRES!$H$6)>0,$N7>N(PARAMETRES!$H$6)),"Plafond dépassé",IF($O7>0,"À payer",IF($N7>0,"Avance en cours","Soldé"))))))
+Q [None] :: =IF(COUNTA($B7,$C7)=0,"",IF(OR($B7="",$C7=""),"À compléter",IF(NOT(ISNUMBER($O7)),"Montant invalide",IF(COUNTIF($B$7:$B$306,$B7)>1,"Code en double","OK"))))
+============ PESEES
+B [TOTAL] :: =IF($D7="","","PE-"&TEXT(ROW()-6,"0000"))
+E [None] :: =IF($D7="","",IFERROR(INDEX(PRODUCTEURS!$C$7:$C$306,MATCH($D7,PRODUCTEURS!$B$7:$B$306,0)),"Code inconnu"))
+K [8628.5] :: =IF($D7="","",IF(AND(ISNUMBER($I7),OR($J7="",ISNUMBER($J7))),$I7-N($J7),""))
+M [None] :: =IF($D7="","",IFERROR(IF(AND(ISNUMBER($L7),ISNUMBER(INDEX(PARAMETRES!$D$20:$D$25,MATCH($F7,PARAMETRES!$B$20:$B$25,0))),INDEX(PARAMETRES!$D$20:$D$25,MATCH($F7,PARAMETRES!$B$20:$B$25,0))>0),$L7-INDEX(PARAMETRES!$D$20:$D$25,MATCH($F7,PARAMETRES!$B$20:$B$25,0)),""),""))
+N [9229235] :: =IF($D7="","",IF(AND(ISNUMBER($K7),ISNUMBER($L7)),ROUND($K7*$L7,0),""))
+O [5220385] :: =IF($D7="","",SUMIFS(PAIEMENTS!$G$7:$G$1006,PAIEMENTS!$D$7:$D$1006,$B7,PAIEMENTS!$M$7:$M$1006,"OK")+SUMIFS(PAIEMENTS!$H$7:$H$1006,PAIEMENTS!$D$7:$D$1006,$B7,PAIEMENTS!$M$7:$M$1006,"OK"))
+P [4008850] :: =IF($D7="","",IF(ISNUMBER($N7),$N7-$O7,""))
+Q [None] :: =IF($D7="","",IF(NOT(ISNUMBER($N7)),$R7,IF($P7<0,"Trop payée",IF($P7=0,"Payée",IF($O7>0,"Partielle","Non payée")))))
+R [None] :: =IF(COUNTA($C7,$D7,$F7,$I7,$L7)=0,"",IF(OR($C7="",$D7="",$F7="",$I7="",$L7=""),"À compléter",IF(NOT(ISNUMBER($C7)),"Date invalide",IF(OR(NOT(ISNUMBER($I7)),NOT(ISNUMBER($L7)),AND($J7<>"",NOT(ISNUMBER($J7))),AND($H7<>"",NOT(ISNUMBER($H7)))),"Montant invalide",IF(N($J7)>$I7,"Montant invalide",IF($E7="Code inconnu","Code inconnu",IF(ISERROR(MATCH($F7,PARAMETRES!$B$20:$B$25,0)),"Produit inconnu","OK")))))))
+============ PAIEMENTS
+B [TOTAL] :: =IF($D7="","","RG-"&TEXT(ROW()-6,"0000"))
+E [None] :: =IF($D7="","",IFERROR(INDEX(PESEES!$D$7:$D$1006,MATCH($D7,PESEES!$B$7:$B$1006,0)),"Pesée inconnue"))
+F [None] :: =IF($D7="","",IFERROR(INDEX(PESEES!$E$7:$E$1006,MATCH($D7,PESEES!$B$7:$B$1006,0)),"Pesée inconnue"))
+L [None] :: =IF($D7="","",$D7&"/"&COUNTIF($D$7:$D7,$D7))
+M [None] :: =IF(COUNTA($C7,$D7,$G7,$H7)=0,"",IF(OR($C7="",$D7="",AND($G7="",$H7=""),AND(N($G7)<>0,$I7="")),"À compléter",IF(NOT(ISNUMBER($C7)),"Date invalide",IF(OR(AND($G7<>"",NOT(ISNUMBER($G7))),AND($H7<>"",NOT(ISNUMBER($H7)))),"Montant invalide",IF($F7="Pesée inconnue","Pesée inconnue","OK")))))
+============ AVANCES
+B [TOTAL] :: =IF($D7="","","AV-"&TEXT(ROW()-6,"0000"))
+E [None] :: =IF($D7="","",IFERROR(INDEX(PRODUCTEURS!$C$7:$C$306,MATCH($D7,PRODUCTEURS!$B$7:$B$306,0)),"Code inconnu"))
+K [None] :: =IF(COUNTA($C7,$D7,$F7)=0,"",IF(OR($C7="",$D7="",$F7="",$G7=""),"À compléter",IF(NOT(ISNUMBER($C7)),"Date invalide",IF(NOT(ISNUMBER($F7)),"Montant invalide",IF($E7="Code inconnu","Code inconnu","OK")))))
+============ FONDS PISTEURS
+B [TOTAL] :: =IF($D7="","","FP-"&TEXT(ROW()-6,"0000"))
+I [None] :: =IF(COUNTA($C7,$D7,$F7)=0,"",IF(OR($C7="",$D7="",$E7="",$F7="",$G7=""),"À compléter",IF(NOT(ISNUMBER($C7)),"Date invalide",IF(NOT(ISNUMBER($F7)),"Montant invalide","OK"))))
+============ VENTES
+B [TOTAL] :: =IF($D7="","","LV-"&TEXT(ROW()-6,"0000"))
+I [10668500] :: =IF($D7="","",IF(AND(ISNUMBER($G7),ISNUMBER($H7)),ROUND($G7*$H7,0),""))
+J [0] :: =IF(NOT(ISNUMBER($I7)),"",IF(ISNUMBER(PARAMETRES!$H$9),ROUND($I7*PARAMETRES!$H$9,0),0))
+K [10668500] :: =IF(NOT(ISNUMBER($I7)),"",$I7+N($J7))
+N [None] :: =IF(COUNTA($C7,$D7,$G7,$H7)=0,"",IF(OR($C7="",$D7="",$E7="",$G7="",$H7="",$M7="",AND($M7="Payée",$L7="")),"À compléter",IF(NOT(ISNUMBER($C7)),"Date invalide",IF(OR(NOT(ISNUMBER($G7)),NOT(ISNUMBER($H7)),AND($F7<>"",NOT(ISNUMBER($F7)))),"Montant invalide",IF(ISERROR(MATCH($D7,PARAMETRES!$B$20:$B$25,0)),"Produit inconnu","OK")))))
+============ CHARGES
+B [TOTAL] :: =IF($D7="","","CH-"&TEXT(ROW()-6,"0000"))
+I [None] :: =IF(COUNTA($C7,$D7,$F7)=0,"",IF(OR($C7="",$D7="",$F7=""),"À compléter",IF(NOT(ISNUMBER($C7)),"Date invalide",IF(NOT(ISNUMBER($F7)),"Montant invalide","OK"))))
